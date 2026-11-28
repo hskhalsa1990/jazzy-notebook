@@ -1,0 +1,3317 @@
+mol,Name,MW,value1,dimension1,process
+CC(C)(C)C,"2,2-dimethylpropane",72.151,6.78,kcal/mol,DGTX
+CC(C)C,2-methylpropane,58.12,6.59,kcal/mol,DGTX
+C(CC)(CC)(CC)CC,"3,3-diethylpentane",128.26,6.5,kcal/mol,DGTX
+[Ar],Argon,39.95,6.27,kcal/mol,DGTX
+CCCC,butane,58.12,6.35,kcal/mol,DGTX
+[O+]#[C-],Carbon monoxide,28.01,6.5,kcal/mol,DGTX
+C1CCCCC1,cyclohexane,84.16,5.5,kcal/mol,DGTX
+C1CCCC1,cyclopentane,70.14,5.48,kcal/mol,DGTX
+[H][H],dihydrogen,2.02,6.62,kcal/mol,DGTX
+N#N,dinitrogen,32.048,6.73,kcal/mol,DGTX
+O=O,dioxygen,32.0,6.33,kcal/mol,DGTX
+CC,ethane,30.07,6.11,kcal/mol,DGTX
+[He],Helium,4.0,7.03,kcal/mol,DGTX
+CCCCCCC,heptane,100.2,6.9,kcal/mol,DGTX
+CCCCCC,hexane,86.18,6.82,kcal/mol,DGTX
+[Kr],Krypton,83.8,5.93,kcal/mol,DGTX
+C,methane,16.04,6.28,kcal/mol,DGTX
+[Ne],Neon,20.183,6.94,kcal/mol,DGTX
+CCCCCCCC,octane,114.23,7.16,kcal/mol,DGTX
+CCCCC,pentane,72.15,6.61,kcal/mol,DGTX
+CCC,propane,44.1,6.23,kcal/mol,DGTX
+[Rn],Radon ,222.02,5.15,kcal/mol,DGTX
+S(F)(F)(F)(F)(F)F,sulfur hexafluoride,148.07,7.31,kcal/mol,DGTX
+FC(F)C(F)F,tetrafluoroethane,102.038,7.39,kcal/mol,DGTX
+[Sn](C)(C)(C)C,tetramethyltin,178.85,6.48,kcal/mol,DGTX
+[Xe],Xenon,131.29,5.6,kcal/mol,DGTX
+BrCCCC,1-bromobutane,137.02,3.87,kcal/mol,DGTX
+BrCCCCCCC,1-bromoheptane,179.1,4.61,kcal/mol,DGTX
+BrCCCCCC,1-bromohexane,165.07,4.45,kcal/mol,DGTX
+BrCCCCCCCC,1-bromooctane,193.13,4.79,kcal/mol,DGTX
+BrCCCCC,1-bromopentane,151.05,4.18,kcal/mol,DGTX
+BrCCC,1-bromopropane,122.99,3.71,kcal/mol,DGTX
+OCCCC,1-butanol,74.12,-0.45,kcal/mol,DGTX
+C=CCC,1-butene,56.11,5.65,kcal/mol,DGTX
+C#CCC,1-butyne,54.09,4.11,kcal/mol,DGTX
+ClCCCC,1-chlorobutane,92.57,4.11,kcal/mol,DGTX
+ClCCCC,1-chlorobutane,92.57,4.05,kcal/mol,DGTX
+ClCCCCCCC,1-chloroheptane,134.65,4.56,kcal/mol,DGTX
+ClCCCCCC,1-chlorohexane,120.62,4.27,kcal/mol,DGTX
+ClCCCCC,1-chloropentane,106.6,4.21,kcal/mol,DGTX
+ClCCCCC,1-chloropentane,106.6,4.26,kcal/mol,DGTX
+ClCCC,1-chloropropane,78.54,3.94,kcal/mol,DGTX
+OCCCCCCCCCC,1-decanol,158.29,0.63,kcal/mol,DGTX
+OCCCCCCCCCCCC,1-dodecanol,186.34,0.81,kcal/mol,DGTX
+OCCCCCCC,1-heptanol,116.2,0.06,kcal/mol,DGTX
+C=CCCCCC,1-heptene,98.19,5.93,kcal/mol,DGTX
+C#CCCCCC,1-heptyne,96.17,4.87,kcal/mol,DGTX
+OCCCCCCCCCCCCCCCC,1-hexadecanol,242.45,0.27,kcal/mol,DGTX
+OCCCCCC,1-hexanol,102.18,-0.14,kcal/mol,DGTX
+C=CCCCC,1-hexene,84.16,5.85,kcal/mol,DGTX
+NCCCCCC,1-hexylamine,101.19,0.32,kcal/mol,DGTX
+NCCCCCC,1-hexylamine,101.19,0.24,kcal/mol,DGTX
+C#CCCCC,1-hexyne,82.15,4.56,kcal/mol,DGTX
+ICCCC,1-iodobutane,184.02,4.03,kcal/mol,DGTX
+ICCCCCCC,1-iodoheptane,226.1,4.54,kcal/mol,DGTX
+ICCC,1-iodopropane,169.99,3.74,kcal/mol,DGTX
+OCCCCCCCCC,1-nonanol,144.26,0.39,kcal/mol,DGTX
+C=CCCCCCCC,1-nonene,126.24,6.33,kcal/mol,DGTX
+C#CCCCCCCC,1-nonyne,124.23,5.32,kcal/mol,DGTX
+OCCCCCCCCCCCCCCCCCC,1-octadecanol,270.5,0.21,kcal/mol,DGTX
+OCCCCCCCC,1-octanol,130.23,0.18,kcal/mol,DGTX
+C=CCCCCCC,1-octene,112.22,6.19,kcal/mol,DGTX
+C#CCCCCCC,1-octyne,110.2,4.98,kcal/mol,DGTX
+OCCCCCCCCCCCCCCC,1-pentadecanol,228.42,0.53,kcal/mol,DGTX
+OCCCCC,1-pentanol,88.15,-0.3,kcal/mol,DGTX
+C=CCCC,1-pentene,70.14,5.94,kcal/mol,DGTX
+C#CCCC,1-pentyne,68.12,4.29,kcal/mol,DGTX
+OCCC,1-propanol,60.1,-0.58,kcal/mol,DGTX
+OCCCCCCCCCCCCCC,1-tetradecanol,214.39,0.54,kcal/mol,DGTX
+O=C(CC)C,2-butanone,72.11,0.56,kcal/mol,DGTX
+CC(=O)CCCCCCCC,2-decanone,156.27,1.92,kcal/mol,DGTX
+O=C(CCCCC)C,2-heptanone,114.19,1.23,kcal/mol,DGTX
+O=C(CCCC)C,2-hexanone,100.16,0.98,kcal/mol,DGTX
+CC(=O)CCCCCCC,2-nonanone,142.24,1.78,kcal/mol,DGTX
+CC(=O)CCCCCC,2-octanone,128.22,1.39,kcal/mol,DGTX
+O=C(CCC)C,2-pentanone,86.13,0.75,kcal/mol,DGTX
+CC(=O)CCCCCCCCC,2-undecanone,170.3,2.11,kcal/mol,DGTX
+O=C(C)C,acetone,58.08,0.46,kcal/mol,DGTX
+c1ccccc1,benzene,78.11,3.39,kcal/mol,DGTX
+BrCC,bromoethane,108.97,3.54,kcal/mol,DGTX
+BrC,bromomethane,94.94,3.46,kcal/mol,DGTX
+CCCC,butane,58.12,6.35,kcal/mol,DGTX
+O(C(=O)C)CCCC,butyl acetate,116.16,1.63,kcal/mol,DGTX
+NCCCC,butylamine,73.14,0.03,kcal/mol,DGTX
+NCCCC,butylamine,73.14,-0.02,kcal/mol,DGTX
+c1ccccc1CCCC,butylbenzene,134.22,3.91,kcal/mol,DGTX
+ClCC,chloroethane,64.51,3.64,kcal/mol,DGTX
+ClC,chloromethane,50.49,3.72,kcal/mol,DGTX
+CCCCCCCCCC,decane,142.29,7.44,kcal/mol,DGTX
+CCCCCCCCCCCC,dodecane,170.34,7.72,kcal/mol,DGTX
+C(CCCCCCCCCC)CCCCCCCCC,eicosane,282.56,2.19,kcal/mol,DGTX
+CC,ethane,30.07,6.11,kcal/mol,DGTX
+OCC,ethanol,46.07,-0.73,kcal/mol,DGTX
+C=C,ethene,28.05,5.55,kcal/mol,DGTX
+O(C(=O)C)CC,ethyl acetate,88.11,1.33,kcal/mol,DGTX
+O(C(=O)C)CC,ethyl acetate,88.11,1.33,kcal/mol,DGTX
+O(C(=O)CCC)CC,ethyl butanoate,116.16,1.77,kcal/mol,DGTX
+O(C(=O)CCCCCCCCC)CC,ethyl decanoate,200.32,2.04,kcal/mol,DGTX
+O(CC)C=O,ethyl formate,74.08,1.7,kcal/mol,DGTX
+O(C(=O)CCCCCC)CC,ethyl heptanoate,158.24,1.95,kcal/mol,DGTX
+O(C(=O)CCCCC)CC,ethyl hexanoate,144.21,2.03,kcal/mol,DGTX
+O(C(=O)CCCCCCCC)CC,ethyl nonanoate,186.3,2.23,kcal/mol,DGTX
+O(C(=O)CCCCCCC)CC,ethyl octanoate,172.27,2.26,kcal/mol,DGTX
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,1.77,kcal/mol,DGTX
+O(C(=O)CC)CC,ethyl propanoate,102.13,1.59,kcal/mol,DGTX
+O(C(=O)CC)CC,ethyl propanoate,102.13,1.59,kcal/mol,DGTX
+NCC,ethylamine,45.08,-0.23,kcal/mol,DGTX
+c1ccccc1CC,ethylbenzene,106.17,3.61,kcal/mol,DGTX
+C#C,ethyne,26.04,4.26,kcal/mol,DGTX
+CCCCCCC,heptane,100.2,6.9,kcal/mol,DGTX
+NCCCCCCC,heptylamine,115.22,0.48,kcal/mol,DGTX
+CCCCCCCCCCCCCCCCCCCCCCCCCC,hexacosane,366.72,-3.25,kcal/mol,DGTX
+CCCCCCCCCCCCCCCC,hexadecane,226.45,5.881,kcal/mol,DGTX
+CCCCCC,hexane,86.18,6.82,kcal/mol,DGTX
+C(CCCCCCCCCCCCCCCCCC)CCCCCCCCCCCCCCCCC,hexatriacontane,506.99,-12.55,kcal/mol,DGTX
+c1ccccc1CCCCCC,hexylbenzene,162.28,4.21,kcal/mol,DGTX
+ICC,iodoethane,155.97,3.54,kcal/mol,DGTX
+IC,iodomethane,141.94,3.37,kcal/mol,DGTX
+C,methane,16.04,6.28,kcal/mol,DGTX
+OC,methanol,32.04,-0.83,kcal/mol,DGTX
+O(C(=O)C)C,methyl acetate,74.08,1.1,kcal/mol,DGTX
+O(C(=O)C)C,methyl acetate,74.08,1.16,kcal/mol,DGTX
+O(C(=O)CCC)C,methyl butanoate,102.13,1.44,kcal/mol,DGTX
+O(C(=O)CCCCCCCCC)C,methyl decanoate,186.3,3.05,kcal/mol,DGTX
+O(C=O)C,methyl formate,60.05,1.49,kcal/mol,DGTX
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,1.78,kcal/mol,DGTX
+O(C(=O)CCCCCCCC)C,methyl nonanoate,172.27,2.58,kcal/mol,DGTX
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,2.23,kcal/mol,DGTX
+COC(=O)CCCC,methyl pentanoate,116.16,1.7,kcal/mol,DGTX
+O(C(=O)CC)C,methyl propanoate,88.11,1.34,kcal/mol,DGTX
+O(C(=O)CC)C,methyl propanoate,88.11,1.34,kcal/mol,DGTX
+NC,methylamine,31.06,-0.29,kcal/mol,DGTX
+CCCCCCCCC,nonane,128.26,7.42,kcal/mol,DGTX
+CCCCCCCCCCCCCCCCCC,octadecane,254.5,3.88,kcal/mol,DGTX
+CCCCCCCC,octane,114.23,7.16,kcal/mol,DGTX
+NCCCCCCCC,octylamine,129.25,0.62,kcal/mol,DGTX
+CCCCC,pentane,72.15,6.61,kcal/mol,DGTX
+C(=O)(C)OCCCCC,pentyl acetate,130.19,1.76,kcal/mol,DGTX
+O(C(=O)CC)CCCCC,pentyl propanoate,144.21,2.16,kcal/mol,DGTX
+NCCCCC,pentylamine,87.17,0.18,kcal/mol,DGTX
+NCCCCC,pentylamine,87.17,0.18,kcal/mol,DGTX
+c1ccccc1CCCCC,pentylbenzene,148.25,4.04,kcal/mol,DGTX
+CCC,propane,44.1,6.23,kcal/mol,DGTX
+C=CC,Propene,42.08,5.59,kcal/mol,DGTX
+O(C(=O)C)CCC,propyl acetate,102.13,1.48,kcal/mol,DGTX
+O(C(=O)CC)CCC,propyl propanoate,116.16,1.83,kcal/mol,DGTX
+NCCC,propylamine,59.11,-0.12,kcal/mol,DGTX
+c1ccccc1CCC,propylbenzene,120.2,3.75,kcal/mol,DGTX
+C#CC,propyne,40.06,3.79,kcal/mol,DGTX
+CCCCCCCCCCCCCC,tetradecane,198.39,6.64,kcal/mol,DGTX
+c1ccccc1C,toluene,92.14,3.48,kcal/mol,DGTX
+CCCCCCCCCCC,undecane,156.31,8.25,kcal/mol,DGTX
+CN1CCCCC1,1-methylpiperidine,99.18,0.38,kcal/mol,DGT
+CN1CCCC1,1-methylpyrrolidine,85.15,0.3,kcal/mol,DGT
+N,Ammonia,17.03,-2.41,kcal/mol,DGT
+NCCCC,butylamine,73.14,-2.41,kcal/mol,DGT
+N(CCCC)CCCC,dibutylamine,129.25,-1.34,kcal/mol,DGT
+N(CC)CC,diethylamine,73.14,-2.19,kcal/mol,DGT
+CNC,dimethylamine,45.08,-2.41,kcal/mol,DGT
+N(CCC)CCC,dipropylamine,101.19,-1.76,kcal/mol,DGT
+NCC,ethylamine,45.08,-2.61,kcal/mol,DGT
+NC,methylamine,31.06,-2.68,kcal/mol,DGT
+N1CCCCC1,piperidine,85.15,-0.83,kcal/mol,DGT
+NCCC,propylamine,59.11,-2.51,kcal/mol,DGT
+n1ccccc1,pyridine,79.1,-0.42,kcal/mol,DGT
+N1CCCC1,pyrrolidine,71.12,-1.21,kcal/mol,DGT
+N(CC)(CC)CC,triethylamine,101.19,-1.15,kcal/mol,DGT
+N(C)(C)C,trimethylamine,59.11,-1.34,kcal/mol,DGT
+N(CCC)(CCC)CCC,tripropylamine,143.27,-0.8,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.129510629,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.037275122,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.362071416,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.181817565,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.261464386,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.195395672,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.125623572,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.185173428,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.075332688,kcal/mol,DGT
+O=S=O,sulfur dioxide,64.06,-0.032548822,kcal/mol,DGT
+OCCCC,1-butanol,74.12,3.49,kcal/mol,DGB
+OCCCC,1-butanol,74.12,4.14,kcal/mol,DGB
+OCCCCC,1-pentanol,88.15,3.73,kcal/mol,DGB
+OCCCCC,1-pentanol,88.15,4.44,kcal/mol,DGB
+OCCC,1-propanol,60.1,3.38,kcal/mol,DGB
+OC(CC)C,2-butanol,74.12,3.59,kcal/mol,DGB
+OC(CC)C,2-butanol,74.12,4.22,kcal/mol,DGB
+OCC(C)C,2-methyl-1-propanol,74.12,3.68,kcal/mol,DGB
+OC(CC)(C)C,2-methyl-2-butanol,88.151,3.77,kcal/mol,DGB
+OC(CC)(C)C,2-methyl-2-butanol,88.151,4.43,kcal/mol,DGB
+OC(C)(C)C,2-methyl-2-propanol,74.124,3.69,kcal/mol,DGB
+OC(C)C,2-propanol,60.1,3.45,kcal/mol,DGB
+O=C(C)C,acetone,58.08,4.29,kcal/mol,DGB
+O=C(C)C,acetone,58.08,4.76,kcal/mol,DGB
+OCC,ethanol,46.07,3.19,kcal/mol,DGB
+O(C(=O)C)CC,ethyl acetate,88.11,5.11,kcal/mol,DGB
+NCC,ethylamine,45.086,3.58,kcal/mol,DGB
+NCC,ethylamine,45.08,3.58,kcal/mol,DGB
+OC,methanol,32.04,3.09,kcal/mol,DGB
+ClC(Cl)Cl,trichloromethane,119.38,7.14,kcal/mol,DGB
+OCCO,"1,2-ethanediol",62.07,5.5,kcal/mol,DGB
+CCCCN,1-butanamine,73.14,1.85,kcal/mol,DGB
+OCCCC,1-butanol,74.12,3.49,kcal/mol,DGB
+OCCCC,1-butanol,74.12,3.49,kcal/mol,DGB
+OCCCCCCC,1-heptanol,116.205,3.96,kcal/mol,DGB
+OCCCCCC,1-hexanol,102.178,3.84,kcal/mol,DGB
+ OCCCCCCCC ,1-octanol ,130.23,4.11,kcal/mol,DGB
+OCCCCC,1-pentanol,88.15,3.73,kcal/mol,DGB
+OCCC,1-propanol,60.1,3.38,kcal/mol,DGB
+OCCC,1-propanol,60.1,3.38,kcal/mol,DGB
+O(CCC)CCC,1-propoxypropane,102.18,7.05,kcal/mol,DGB
+OC(CC)C,2-butanol,74.12,3.59,kcal/mol,DGB
+OCC(C)C,2-methyl-1-propanol,74.124,3.68,kcal/mol,DGB
+OC(CC)(C)C,2-methyl-2-butanol,88.151,3.77,kcal/mol,DGB
+OC(C)(C)C,2-methyl-2-propanol,74.124,3.69,kcal/mol,DGB
+OC(CCC)C,2-pentanol,88.15,3.81,kcal/mol,DGB
+OC(C)C,2-propanol,60.1,3.45,kcal/mol,DGB
+OCCC(C)C,3-methyl-1-butanol,88.15,3.78,kcal/mol,DGB
+OC(=O)C,acetic acid,60.05,1.5,kcal/mol,DGB
+OC(=O)C,acetic acid,60.05,1.5,kcal/mol,DGB
+O=C(C)C,acetone,58.08,4.29,kcal/mol,DGB
+CCCC,butane,58.12,10.46,kcal/mol,DGB
+CCCC,butane,58.12,10.46,kcal/mol,DGB
+N#CCCC,butanenitrile,73.14,4.56,kcal/mol,DGB
+N#CCCC,butanenitrile,73.14,4.56,kcal/mol,DGB
+OC(=O)CCC,Butanoic acid,88.11,1.85,kcal/mol,DGB
+OC(=O)CCC,Butanoic acid,88.11,1.85,kcal/mol,DGB
+NCCCC,butylamine,73.14,3.83,kcal/mol,DGB
+O(CC)CC,diethyl ether,74.12,6.24,kcal/mol,DGB
+CC,ethane,30.07,10.05,kcal/mol,DGB
+CC,ethane,30.07,10.0,kcal/mol,DGB
+OCC,ethanol,46.07,3.19,kcal/mol,DGB
+OCC,ethanol,46.07,3.19,kcal/mol,DGB
+C(C)C(CC)OC(CC)CC,ethy lpropyl ether,158.286,6.39,kcal/mol,DGB
+O(C(=O)C)CC,ethyl acetate,88.11,5.11,kcal/mol,DGB
+O(C(=O)C)CC,ethyl acetate,88.11,5.11,kcal/mol,DGB
+NCC,ethylamine,45.08,3.58,kcal/mol,DGB
+C,methane,16.04,10.23,kcal/mol,DGB
+C,methane,16.04,10.08,kcal/mol,DGB
+OC,methanol,32.04,3.09,kcal/mol,DGB
+OC,methanol,32.04,3.09,kcal/mol,DGB
+O(C(=O)C)C,methyl acetate,74.08,4.89,kcal/mol,DGB
+O(C(=O)C)C,methyl acetate,74.08,4.89,kcal/mol,DGB
+N#CCC,propanenitrile,55.08,4.36,kcal/mol,DGB
+N#CCC,propanenitrile,55.08,4.36,kcal/mol,DGB
+OC(=O)CC,propanoic acid,74.08,1.73,kcal/mol,DGB
+OC(=O)CC,propanoic acid,74.08,1.73,kcal/mol,DGB
+O(C(=O)C)CCC,propyl acetate,102.13,5.35,kcal/mol,DGB
+O(C(=O)C)CCC,propyl acetate,102.13,5.35,kcal/mol,DGB
+NCCC,propylamine,59.11,3.72,kcal/mol,DGB
+NCCC,propylamine,59.113,3.72,kcal/mol,DGB
+ClC(Cl)Cl,trichloromethane,119.38,7.14,kcal/mol,DGB
+c1ccccc1C(C)(C)C,"(1,1-dimethylethyl)benzene",134.22,-1.83,kJ/mol,FEOH
+c1ccccc1C(CC)(C)C,"(1,1-dimethylpropyl)benzene",148.25,-0.74,kJ/mol,FEOH
+c1ccccc1C(C)C,(1-methylethyl)benzene ,120.195,-1.26,kJ/mol,FEOH
+CCC(C)c1ccccc1,(1-methylpropyl)benzene ,134.22,-1.88,kJ/mol,FEOH
+O=C\C=C\C=C\C,"(E),(E)-2,4-hexadienal",96.13,-19.39,kJ/mol,FEOH
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.952,-3.2,kJ/mol,FEOH
+O=C\C=C\C,(E)-2-Butenal ,70.092,-17.68,kJ/mol,FEOH
+C\C=C\CCCC,(E)-2-heptene,98.19,6.96,kJ/mol,FEOH
+O=C\C=C\CCC,(E)-2-hexenal,98.14,-15.4,kJ/mol,FEOH
+O=C\C=C\CCCCC,(E)-2-octenal ,126.2,-14.4,kJ/mol,FEOH
+C/C=C/CC,(E)-2-Pentene ,70.14,5.59,kJ/mol,FEOH
+CSc1ccccc1,(methylthio)benzene,124.207,-11.42,kJ/mol,FEOH
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.94,-4.91,kJ/mol,FEOH
+FC(F)(F)C(O)C(F)(F)F,"1,1,1,3,3,3-hexafluoro-2-propanol",168.04,-15.77,kJ/mol,FEOH
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,-1.03,kJ/mol,FEOH
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-17.4,kJ/mol,FEOH
+ClC(Cl)(F)C(Cl)(Cl)F,"1,1,2,2-tetrachlorodifluoroethane",203.83,0.15,kJ/mol,FEOH
+ClC(Cl)C(Cl)Cl,"1,1,2,2-tetrachloroethane",167.85,-9.87,kJ/mol,FEOH
+ClC(F)(F)C(Cl)(Cl)F,"1,1,2-trichloro-1,2,2-trifluoroethane",187.38,7.42,kJ/mol,FEOH
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-6.16,kJ/mol,FEOH
+ClC(Cl)(F)C(F)(F)F,"1,1-dichloro-1,2,2,2-tetrafluoroethane",170.936,10.5,kJ/mol,FEOH
+ClC(Cl)CCC,"1,1-dichlorobutane",127.01,-2.91,kJ/mol,FEOH
+ClC(Cl)C,"1,1-dichloroethane",98.96,-3.54,kJ/mol,FEOH
+O(C(OCC)C)CC,"1,1-diethoxyethane",118.18,-13.7,kJ/mol,FEOH
+FC(F)C,"1,1-difluoroethane",66.05,-0.46,kJ/mol,FEOH
+COC(OC)C,"1,1-Dimethoxyethane ",90.124,-20.23,kJ/mol,FEOH
+OC(CO)CO,"1,2,3-propanetriol",92.09,-38.56,kJ/mol,FEOH
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-3.6,kJ/mol,FEOH
+BrCCBr,"1,2-dibromoethane",187.86,-8.79,kJ/mol,FEOH
+BrC(CBr)C,"1,2-dibromopropane",201.89,-8.1,kJ/mol,FEOH
+ClC(F)(F)C(Cl)(F)F,"1,2-dichloro-1,1,2,2-tetrafluoroethane",170.92,9.7,kJ/mol,FEOH
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-5.71,kJ/mol,FEOH
+ClCCCl,"1,2-dichloroethane",98.96,-7.25,kJ/mol,FEOH
+ClC(CCl)C,"1,2-dichloropropane",112.99,-5.25,kJ/mol,FEOH
+O(CCOCC)CC,"1,2-diethoxyethane",118.18,-14.78,kJ/mol,FEOH
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-3.77,kJ/mol,FEOH
+c1ccccc1CCc1ccccc1,"1,2-diphenylethane",182.27,-11.78,kJ/mol,FEOH
+NCCN,"1,2-Ethanediamine ",60.102,-31.78,kJ/mol,FEOH
+OCCO,"1,2-ethanediol",62.07,-32.03,kJ/mol,FEOH
+C1C=CC=CC=C1,"1,3,5-Cycloheptatriene ",92.141,-4.14,kJ/mol,FEOH
+C=CC=C,"1,3-butadiene ",54.09,2.57,kJ/mol,FEOH
+BrCCCBr,"1,3-dibromopropane",201.89,-8.22,kJ/mol,FEOH
+Clc1cc(Cl)ccc1,"1,3-dichlorobenzene",147.0,-4.11,kJ/mol,FEOH
+ClCCCCl,"1,3-dichloropropane",112.99,-7.93,kJ/mol,FEOH
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-3.5,kJ/mol,FEOH
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-10.35,kJ/mol,FEOH
+O1COCC1,"1,3-dioxolane",74.08,-17.14,kJ/mol,FEOH
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-9.64,kJ/mol,FEOH
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-4.22,kJ/mol,FEOH
+Cc1ccc(cc1)C,"1,4-Dimethylbenzene ",106.16,-3.37,kJ/mol,FEOH
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-11.79,kJ/mol,FEOH
+CN1CCN(CC1)C,"1,4-Dimethylpiperazine ",114.194,-31.7,kJ/mol,FEOH
+O1CCOCC1,"1,4-dioxane",88.11,-21.15,kJ/mol,FEOH
+C(C=C)C=C,"1,4-pentadiene",68.12,3.94,kJ/mol,FEOH
+C=CCCC=C,"1,5-hexadiene",82.15,4.22,kJ/mol,FEOH
+Brc1c(cccc1)C(C)C,1-Bromo-2-(1-methylethyl)benzene ,199.103,-3.54,kJ/mol,FEOH
+BrCCCl,1-bromo-2-chloroethane,143.41,-8.16,kJ/mol,FEOH
+Brc1ccccc1CC,1-bromo-2-ethylbenzene,185.06,-4.97,kJ/mol,FEOH
+BrCC(C)C,1-bromo-2-methylpropane,137.02,-0.11,kJ/mol,FEOH
+BrCCC(C)C,1-Bromo-3-methylbutane ,151.05,0.86,kJ/mol,FEOH
+Brc1ccc(cc1)C,1-Bromo-4-methylbenzene ,171.049,-5.82,kJ/mol,FEOH
+BrCCCC,1-bromobutane,137.02,-1.71,kJ/mol,FEOH
+BrCCC,1-bromopropane,122.99,-2.34,kJ/mol,FEOH
+OCCCC,1-butanol,74.12,-19.73,kJ/mol,FEOH
+C=CCC,1-butene,56.11,5.77,kJ/mol,FEOH
+C#CCC,1-butyne,54.09,-0.68,kJ/mol,FEOH
+ClCC(F)(F)F,"1-Chloro-2,2,2-trifluoroethane ",118.495,0.23,kJ/mol,FEOH
+ClCC=C,1-chloro-2-propene,76.53,-2.4,kJ/mol,FEOH
+ClCCCC,1-chlorobutane,92.57,-0.57,kJ/mol,FEOH
+ClCCCCC,1-chloropentane,106.6,-0.29,kJ/mol,FEOH
+ClCCC,1-chloropropane,78.54,-1.14,kJ/mol,FEOH
+O(CCC)CC,1-Ethoxypropane ,88.151,-7.59,kJ/mol,FEOH
+CCc1c2c(ccc1)cccc2,1-ethylnaphthalene,156.23,-10.02,kJ/mol,FEOH
+OCCCCCCC,1-heptanol,116.2,-17.76,kJ/mol,FEOH
+C#CCCCCC,1-heptyne,96.17,2.51,kJ/mol,FEOH
+OCCCCCC,1-hexanol,102.18,-18.26,kJ/mol,FEOH
+C=CCCCC,1-hexene,84.16,7.02,kJ/mol,FEOH
+NCCCCCC,1-hexylamine,101.19,-16.87,kJ/mol,FEOH
+C#CCCCC,1-hexyne,82.15,1.2,kJ/mol,FEOH
+ICCCC,1-iodobutane,184.02,-1.08,kJ/mol,FEOH
+ICCC,1-iodopropane,169.99,-2.45,kJ/mol,FEOH
+O(CCC)C,1-methoxypropane,74.12,-6.96,kJ/mol,FEOH
+N(=O)(=O)c1cc(ccc1)C,1-methyl-3-nitrobenzene ,135.125,-14.44,kJ/mol,FEOH
+C1CCCC=C1C,1-methylcyclohexene,96.17,2.8,kJ/mol,FEOH
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-9.91,kJ/mol,FEOH
+CN1CCNCC1,1-methylpiperazine ,100.167,-32.53,kJ/mol,FEOH
+CN1CCCCC1,1-methylpiperidine ,99.178,-16.29,kJ/mol,FEOH
+CN1CCCC1,1-methylpyrrolidine ,85.151,-16.65,kJ/mol,FEOH
+N(=O)(=O)CCC,1-nitropropane,89.09,-13.98,kJ/mol,FEOH
+C#CCCCCCCC,1-nonyne,124.23,4.4,kJ/mol,FEOH
+OCCCCCCCC,1-octanol,130.23,-17.13,kJ/mol,FEOH
+C=CCCCCCC,1-octene,112.22,9.08,kJ/mol,FEOH
+C#CCCCCCC,1-octyne,110.2,2.97,kJ/mol,FEOH
+OCCCCC,1-pentanol,88.15,-10.72,kJ/mol,FEOH
+C=CCCC,1-pentene,70.14,6.96,kJ/mol,FEOH
+C#CCCC,1-pentyne,68.12,0.06,kJ/mol,FEOH
+OCCC,1-propanol,60.1,-20.19,kJ/mol,FEOH
+O(CCC)CCC,1-propoxypropane,102.18,-4.83,kJ/mol,FEOH
+C(C(C)C)c1nccnc1OC,2-(2-methylpropyl)-3-methoxypyrazine ,168.243,-15.41,kJ/mol,FEOH
+n1ccncc1CC(C)C,2-(2-methylpropyl)pyrazine ,138.216,-21.11,kJ/mol,FEOH
+FC(F)(F)CO,"2,2,2-trifluoroethanol",100.04,-18.02,kJ/mol,FEOH
+FC(F)(F)C(F)(F)CO,"2,2,3,3,3-pentafluoropropanol",150.05,-17.38,kJ/mol,FEOH
+FC(F)C(F)(F)CO,"2,2,3,3-tetrafluoropropanol",132.06,-20.41,kJ/mol,FEOH
+CC(CC(C)(C)C)C,"2,2,4-Trimethylpentane ",114.23,11.93,kJ/mol,FEOH
+C(CCC(C)C)(C)(C)C,"2,2,5-Trimethylhexane ",128.26,11.39,kJ/mol,FEOH
+CC(C)(C)CC,"2,2-dimethylbutane ",86.18,10.85,kJ/mol,FEOH
+CC(C)(C)C,"2,2-dimethylpropane",72.15,10.46,kJ/mol,FEOH
+C(C(C)=C)(C)=C,"2,3-dimethyl-1,3-butadiene ",82.15,1.66,kJ/mol,FEOH
+OC(C(C)C)(C)C,"2,3-dimethyl-2-butanol",102.18,-16.3,kJ/mol,FEOH
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-11.64,kJ/mol,FEOH
+n1cccc(C)c1C,"2,3-dimethylpyridine ",107.16,-20.19,kJ/mol,FEOH
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-11.46,kJ/mol,FEOH
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,12.04,kJ/mol,FEOH
+n1ccc(cc1C)C,"2,4-dimethylpyridine",107.16,-20.35,kJ/mol,FEOH
+n1cc(ccc1C)C,"2,5-dimethylpyridine",107.16,-19.74,kJ/mol,FEOH
+O1C(CCC1C)C,"2,5-dimethyltetrahydrofuran",100.16,-12.221,kJ/mol,FEOH
+CC(C)(C)c1nc(ccc1)C(C)(C)C,"2,6-bis(1,1-dimethylethyl)pyridine ",192.327,-1.7,kJ/mol,FEOH
+c1c2c(cc(cc2)C)ccc1C,"2,6-dimethylnaphthalene",156.23,-11.0,kJ/mol,FEOH
+n1c(cccc1C)C,"2,6-dimethylpyridine",107.16,-19.25,kJ/mol,FEOH
+BrC(C)C,2-bromopropane,122.99,-2.0,kJ/mol,FEOH
+OC(CC)C,2-butanol,74.12,-19.15,kJ/mol,FEOH
+O=C(CC)C,2-butanone,72.11,-15.22,kJ/mol,FEOH
+O(CCCC)CCO,2-butoxyethanol,118.18,-26.22,kJ/mol,FEOH
+ClC(C)CCC,2-chloropentane,106.6,0.29,kJ/mol,FEOH
+ClC(C)C,2-Chloropropane ,78.54,-1.03,kJ/mol,FEOH
+Clc1ncccc1,2-Chloropyridine ,113.55,-18.39,kJ/mol,FEOH
+O(CCO)CC,2-Ethoxyethanol,90.12,-27.64,kJ/mol,FEOH
+O(C)c1nccnc1CC,2-Ethyl-3-methoxypyrazine ,138.17,-18.39,kJ/mol,FEOH
+n1ccncc1CC,2-Ethylpyrazine ,108.14,-22.83,kJ/mol,FEOH
+n1ccccc1CC,2-Ethylpyridine ,107.16,-18.13,kJ/mol,FEOH
+O=C(CCCCC)C,2-Heptanone ,114.19,-12.72,kJ/mol,FEOH
+O=C(CCCC)C,2-hexanone,100.16,-13.76,kJ/mol,FEOH
+IC(C)C,2-Iodopropane ,169.99,-1.94,kJ/mol,FEOH
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-9.25,kJ/mol,FEOH
+COCCO,2-methoxyethanol,76.1,-28.31,kJ/mol,FEOH
+COCCN,2-methoxyethylamine,75.11,-27.39,kJ/mol,FEOH
+COC(C)C,2-methoxypropane,74.12,-8.39,kJ/mol,FEOH
+C(C=C)(C)=C,"2-methyl-1,3-butadiene ",68.12,2.85,kJ/mol,FEOH
+Cc1c(cccc1)N(=O)=O,2-methyl-1-nitrobenzene ,135.125,-15.01,kJ/mol,FEOH
+CC(=C)CCC,2-methyl-1-pentene ,84.16,6.15,kJ/mol,FEOH
+OCC(C)C,2-methyl-1-propanol ,74.12,-18.93,kJ/mol,FEOH
+C(=O)(C)OCC(C)C,2-methyl-1-propyl acetate,116.162,-9.87,kJ/mol,FEOH
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-18.54,kJ/mol,FEOH
+CC(=CC)C,2-methyl-2-butene ,70.14,5.48,kJ/mol,FEOH
+OC(CCC)(C)C,2-methyl-2-pentanol,102.18,-16.44,kJ/mol,FEOH
+OC(C)(C)C,2-methyl-2-propanol,74.124,-18.89,kJ/mol,FEOH
+OC(C(C)C)CC,2-methyl-3-pentanol ,102.18,-16.26,kJ/mol,FEOH
+CC(C)CC,2-methylbutane,72.15,9.97,kJ/mol,FEOH
+CC(C)CCC,2-methylpentane,86.18,10.56,kJ/mol,FEOH
+Oc1ccccc1C,2-methylphenol,108.14,-24.58,kJ/mol,FEOH
+CC(C)C,2-methylpropane ,58.12,9.7,kJ/mol,FEOH
+C(C)(C)=C,2-methylpropene,56.11,4.87,kJ/mol,FEOH
+C(=O)OCC(C)C,2-methylpropyl forMate,102.135,-9.3,kJ/mol,FEOH
+n1ccncc1C,2-methylpyrazine ,94.12,-23.09,kJ/mol,FEOH
+n1ccccc1C,2-methylpyridine ,93.13,-19.38,kJ/mol,FEOH
+O1CCCC1C,2-methyltetrahydrofuran ,86.13,-13.82,kJ/mol,FEOH
+N(=O)(=O)C(C)C,2-Nitropropane ,89.09,-13.13,kJ/mol,FEOH
+CC(=O)CCCCCCC,2-Nonanone ,142.24,-10.41,kJ/mol,FEOH
+CC(=O)CCCCCC,2-Octanone ,128.22,-12.06,kJ/mol,FEOH
+OC(CCC)C,2-Pentanol ,88.15,-10.38,kJ/mol,FEOH
+O=C(CCC)C,2-pentanone,86.13,-14.76,kJ/mol,FEOH
+OC(C)C,2-propanol,60.1,-19.9,kJ/mol,FEOH
+OCC=C,2-Propen-1-ol ,58.08,-21.06,kJ/mol,FEOH
+O(CCC)CCO,2-Propoxyethanol ,104.15,-26.84,kJ/mol,FEOH
+O(C(C)C)C(=O)C,2-propyl acetate,102.135,-11.07,kJ/mol,FEOH
+C(=O)OC(C)C,2-propyl forMate,88.11,-8.45,kJ/mol,FEOH
+O(C(C)C)C(=O)CC,2-propyl propanoate,116.16,-9.3,kJ/mol,FEOH
+CC(=O)CCCCCCCCC,2-Undecanone ,170.297,-9.05,kJ/mol,FEOH
+n1cc(C)c(cc1)C,"3,4-dimethylpyridine ",107.16,-21.84,kJ/mol,FEOH
+Cc1cc(cnc1)C,"3,5-dimethylpyridine ",107.16,-20.26,kJ/mol,FEOH
+ClC(CC)CC,3-Chloropentane ,106.6,0.17,kJ/mol,FEOH
+Clc1cccnc1,3-Chloropyridine ,113.55,-16.8,kJ/mol,FEOH
+n1cc(ccc1)CC,3-ethylpyridine,107.16,-19.26,kJ/mol,FEOH
+OC(CCC)CC,3-hexanol,102.18,-11.05,kJ/mol,FEOH
+Oc1cc(ccc1)C=O,3-Hydroxybenzaldehyde ,122.12,-39.81,kJ/mol,FEOH
+Oc1cc(ccc1)C#N,3-Hydroxybenzonitrile ,119.12,-40.44,kJ/mol,FEOH
+COCCCN,3-methoxy-1-propylamine ,89.14,-28.98,kJ/mol,FEOH
+OCCC(C)C,3-methyl-1-butanol,88.15,-10.5,kJ/mol,FEOH
+C(C=C)(C)C,3-methyl-1-butene,70.14,7.65,kJ/mol,FEOH
+CC(CCOC(=O)C)C,3-methyl-1-butyl acetate,130.189,-9.25,kJ/mol,FEOH
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-13.56,kJ/mol,FEOH
+C(=O)OCCC(C)C,3-methylbutyl ForMate,116.162,-8.9,kJ/mol,FEOH
+C(CC)(CC)C,3-methylpentane,86.18,10.5,kJ/mol,FEOH
+n1cc(ccc1)C,3-methylpyridine,93.13,-19.97,kJ/mol,FEOH
+N(=O)(=O)c1cc(ccc1)O,3-nitrophenol,139.11,-40.31,kJ/mol,FEOH
+OC(CC)CC,3-pentanol,88.15,-18.22,kJ/mol,FEOH
+O=C(CC)CC,3-pentanone,86.13,-14.28,kJ/mol,FEOH
+Oc1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)phenol",150.22,-24.79,kJ/mol,FEOH
+n1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)pyridine ",136.219,-18.68,kJ/mol,FEOH
+Brc1ccc(O)cc1,4-bromophenol,173.01,-29.85,kJ/mol,FEOH
+n1ccc(cc1)CC,4-ethylpyridine,107.16,-19.82,kJ/mol,FEOH
+OC(CCC)CCC,4-heptanol,116.2,-16.76,kJ/mol,FEOH
+O=C(CCC)CCC,4-heptanone,114.19,-12.24,kJ/mol,FEOH
+Oc1ccc(cc1)C=O,4-Hydroxybenzaldehyde ,122.12,-43.83,kJ/mol,FEOH
+Oc1ccc(cc1)C#N,4-Hydroxybenzonitrile ,119.12,-42.57,kJ/mol,FEOH
+C(CC=C)(C)C,4-methyl-1-pentene,84.16,7.99,kJ/mol,FEOH
+OC(CC(C)C)C,4-methyl-2-pentanol,102.18,-15.64,kJ/mol,FEOH
+O=C(CC(C)C)C,4-methyl-2-pentanone,100.16,-12.81,kJ/mol,FEOH
+CN1CCOCC1,4-methylmorpholine ,101.151,-26.51,kJ/mol,FEOH
+Oc1ccc(cc1)C,4-methylphenol,108.14,-25.67,kJ/mol,FEOH
+n1ccc(cc1)C,4-methylpyridine,93.13,-20.65,kJ/mol,FEOH
+N(=O)(=O)c1ccc(cc1)O,4-nitrophenol,139.11,-44.58,kJ/mol,FEOH
+O=C(CCCC)CCCC,5-nonanone,142.24,-11.18,kJ/mol,FEOH
+C1c2c(-c3c1cccc3)cccc2,9H-fluorene,166.22,-14.41,kJ/mol,FEOH
+C1Cc2c3c1cccc3ccc2,acenaphthene,154.21,-13.17,kJ/mol,FEOH
+O=CC,acetaldehyde,44.05,-14.66,kJ/mol,FEOH
+O=C(N)C,acetamide,59.07,-40.63,kJ/mol,FEOH
+OC(=O)C,acetic acid,60.05,-28.05,kJ/mol,FEOH
+O=C(C)C,acetone,58.08,-16.12,kJ/mol,FEOH
+N#CC,acetonitrile,41.05,-16.26,kJ/mol,FEOH
+O=C(C)c1ccccc1,acetophenone,120.15,-19.18,kJ/mol,FEOH
+C12C(=O)C3CC(C1)CC(C2)C3,AdaMantanone,150.222,-18.66,kJ/mol,FEOH
+O(C)c1ccccc1,anisole,108.14,-4.34,kJ/mol,FEOH
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-11.7,kJ/mol,FEOH
+N1CCC1,azetidine,57.1,-23.25,kJ/mol,FEOH
+N1CC1,Aziridine,43.07,-22.66,kJ/mol,FEOH
+c1(ccccc1)C=O,benzaldehyde,106.12,-16.84,kJ/mol,FEOH
+c1ccccc1,benzene,78.11,-3.62,kJ/mol,FEOH
+Sc1ccccc1,Benzenethiol ,110.18,-10.67,kJ/mol,FEOH
+c1ccccc1-c1ccccc1,Biphenyl ,154.212,-11.06,kJ/mol,FEOH
+ClCCSCCCl,bis-(2-chloroethyl) sulfide,159.08,-16.4,kJ/mol,FEOH
+Brc1ccccc1,bromobenzene,157.01,-6.11,kJ/mol,FEOH
+BrCC,bromoethane,108.97,-2.91,kJ/mol,FEOH
+BrC,bromomethane ,94.94,-3.43,kJ/mol,FEOH
+BrC(F)(F)F,bromotrifluoromethane,148.91,7.48,kJ/mol,FEOH
+O=CCCC,butanal,72.11,-13.29,kJ/mol,FEOH
+CCCC,butane,58.12,8.7,kJ/mol,FEOH
+N#CCCC,Butanenitrile,69.11,-15.25,kJ/mol,FEOH
+OC(=O)CCC,Butanoic acid,88.11,-26.59,kJ/mol,FEOH
+C=CC#C,butenyne,52.08,0.17,kJ/mol,FEOH
+O(C(=O)C)CCCC,butyl acetate,116.16,-10.67,kJ/mol,FEOH
+NCCCC,butylamine,73.14,-17.97,kJ/mol,FEOH
+c1ccccc1CCCC,butylbenzene,134.22,-1.66,kJ/mol,FEOH
+Clc1ccccc1,Chlorobenzene ,112.56,-4.69,kJ/mol,FEOH
+ClC(F)F,Chlorodifluoromethane ,86.47,-2.08,kJ/mol,FEOH
+ClCC,chloroethane,64.51,-2.63,kJ/mol,FEOH
+ClC=C,chloroethene,62.5,-2.48,kJ/mol,FEOH
+ClCF,Chlorofluoromethane ,68.484,-3.24,kJ/mol,FEOH
+ClC,Chloromethane ,50.49,-2.33,kJ/mol,FEOH
+ClC(F)(F)C(F)(F)F,chloropentafluoroethane,154.47,11.99,kJ/mol,FEOH
+ClC(F)(F)F,chlorotrifluoromethane,104.46,10.56,kJ/mol,FEOH
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,6.62,kJ/mol,FEOH
+C1CCCCCC1,Cycloheptane ,98.19,3.331,kJ/mol,FEOH
+OC1CCCCCC1,cycloheptanol,114.19,-22.95,kJ/mol,FEOH
+C1CCCCC1,Cyclohexane,84.16,5.14,kJ/mol,FEOH
+OC1CCCCC1,cyclohexanol,100.16,-22.91,kJ/mol,FEOH
+C1CCC=CC1,cyclohexene,82.15,1.54,kJ/mol,FEOH
+C1CCCCCCC1,Cyclooctane ,112.22,3.5,kJ/mol,FEOH
+C1CCCC1,Cyclopentane ,70.14,5.02,kJ/mol,FEOH
+OC1CCCC1,cyclopentanol,86.13,-22.99,kJ/mol,FEOH
+C1CC=CC1,cyclopentene,68.12,2.34,kJ/mol,FEOH
+C1=CC1,Cyclopropene ,40.065,3.13,kJ/mol,FEOH
+BrCBr,dibromomethane,173.83,-8.82,kJ/mol,FEOH
+O(CCCC)CCCC,dibutyl ether,130.23,-3.48,kJ/mol,FEOH
+N(CCCC)CCCC,dibutylamine,129.25,-13.92,kJ/mol,FEOH
+ClC(Cl)(F)F,dichlorodifluoromethane,120.91,7.08,kJ/mol,FEOH
+ClCCl,Dichloromethane ,84.93,-5.88,kJ/mol,FEOH
+O(CC)CC,diethyl ether,74.12,-6.84,kJ/mol,FEOH
+S(CC)CC,diethyl sulfide,90.19,-5.99,kJ/mol,FEOH
+N(CC)CC,diethylamine,73.14,-17.02,kJ/mol,FEOH
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-2.23,kJ/mol,FEOH
+O(COC)C,dimethoxymethane,76.1,-12.27,kJ/mol,FEOH
+CSC,dimethyl sulfide,62.14,-6.45,kJ/mol,FEOH
+CNC,dimethylamine,45.08,-17.93,kJ/mol,FEOH
+CC(C)(C)N,Dimethylethylamine ,73.14,-13.55,kJ/mol,FEOH
+N(CCC)CCC,dipropylamine,101.19,-15.31,kJ/mol,FEOH
+CC,Ethane ,30.07,7.66,kJ/mol,FEOH
+SCC,ethanethiol,62.14,-5.42,kJ/mol,FEOH
+OCC,ethanol,46.07,-20.98,kJ/mol,FEOH
+C=C,ethene,28.05,5.32,kJ/mol,FEOH
+O(C(=O)C)CC,ethyl acetate,88.11,-12.95,kJ/mol,FEOH
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-10.44,kJ/mol,FEOH
+O(CC)C=O,ethyl formate,74.08,-11.07,kJ/mol,FEOH
+O(C(=O)CCCCCC)CC,Ethyl heptanoate,158.243,-9.64,kJ/mol,FEOH
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-10.56,kJ/mol,FEOH
+O(C(=O)CC)CC,ethyl propanoate,102.13,-11.7,kJ/mol,FEOH
+NCC,ethylamine,45.08,-18.84,kJ/mol,FEOH
+c1ccccc1CC,ethylbenzene,106.17,-3.33,kJ/mol,FEOH
+C#C,ethyne,26.04,-0.05,kJ/mol,FEOH
+FC,fluoromethane,34.03,-0.92,kJ/mol,FEOH
+O=CCCCCCC,heptanal,114.19,-11.18,kJ/mol,FEOH
+CCCCCCC,heptane,100.2,10.96,kJ/mol,FEOH
+ClC(Cl)(Cl)C(Cl)(Cl)Cl,hexachloroethane,236.74,-5.88,kJ/mol,FEOH
+FC(F)(F)C(=C(F)F)F,Hexafluoropropene ,150.033,9.67,kJ/mol,FEOH
+N1CCCCCC1,Hexahydro-1H-azepine,99.178,-20.54,kJ/mol,FEOH
+O=CCCCCC,hexanal,100.16,-11.76,kJ/mol,FEOH
+CCCCCC,hexane,86.18,10.4,kJ/mol,FEOH
+O(C(=O)C)CCCCCC,hexyl acetate,144.21,-9.47,kJ/mol,FEOH
+ICC,iodoethane,155.97,-3.03,kJ/mol,FEOH
+IC,iodomethane,141.94,-3.71,kJ/mol,FEOH
+C,Methane ,16.04,8.37,kJ/mol,FEOH
+SC,methanethiol,48.11,-5.19,kJ/mol,FEOH
+OC,methanol,32.04,-21.4,kJ/mol,FEOH
+COC,methoxymethane,46.07,-7.93,kJ/mol,FEOH
+O(C(=O)C)C,methyl acetate,74.08,-13.87,kJ/mol,FEOH
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-17.92,kJ/mol,FEOH
+O(C(=O)CCC)C,Methyl butanoate,102.13,-11.85,kJ/mol,FEOH
+O(C=O)C,methyl formate,60.05,-11.64,kJ/mol,FEOH
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-10.41,kJ/mol,FEOH
+O(C(=O)CCCCCCC)C,methyl octanoate,158.243,-8.53,kJ/mol,FEOH
+COC(=O)CCCC,methyl pentanoate,116.16,-10.77,kJ/mol,FEOH
+O(C(=O)CC)C,Methyl propanoate,88.11,-12.27,kJ/mol,FEOH
+NC,methylamine,31.06,-19.09,kJ/mol,FEOH
+C1CCCCC1C,methylcyclohexane,98.19,7.14,kJ/mol,FEOH
+C1CCCC1C,methylcyclopentane,84.16,6.68,kJ/mol,FEOH
+O1CCNCC1,Morpholine ,87.12,-30.02,kJ/mol,FEOH
+c12c(cccc1)cccc2,naphthalene,128.17,-10.01,kJ/mol,FEOH
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-17.23,kJ/mol,FEOH
+N(=O)(=O)CC,nitroethane,75.07,-15.52,kJ/mol,FEOH
+O=CCCCCCCCC,nonanal,142.24,-8.69,kJ/mol,FEOH
+N1CCCCCCC1,Octahydroazocine ,113.205,-18.43,kJ/mol,FEOH
+O=CCCCCCCC,octanal,128.22,-9.58,kJ/mol,FEOH
+CCCCCCCC,octane,114.23,12.1,kJ/mol,FEOH
+ClC(Cl)(Cl)C(Cl)Cl,Pentachloroethane ,202.3,-5.71,kJ/mol,FEOH
+O=CCCCC,pentanal,86.13,-12.68,kJ/mol,FEOH
+CCCCC,pentane,72.15,9.76,kJ/mol,FEOH
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-10.27,kJ/mol,FEOH
+O(C(=O)CC)CCCCC,pentyl propanoate,144.21,-8.33,kJ/mol,FEOH
+NCCCCC,pentylamine,87.17,-17.14,kJ/mol,FEOH
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-16.53,kJ/mol,FEOH
+Oc1ccccc1,phenol,94.11,-27.6,kJ/mol,FEOH
+N1CCNCC1,piperazine,86.14,-30.86,kJ/mol,FEOH
+N1CCCCC1,piperidine,85.15,-21.38,kJ/mol,FEOH
+O=CCC,propanal,58.08,-14.4,kJ/mol,FEOH
+CCC,propane,44.1,8.18,kJ/mol,FEOH
+N#CCC,propanenitrile,55.08,-16.09,kJ/mol,FEOH
+OC(=O)CC,propanoic acid,74.08,-27.09,kJ/mol,FEOH
+C=CC,Propene ,42.081,5.31,kJ/mol,FEOH
+O(C(=O)C)CCC,propyl acetate,102.13,-11.95,kJ/mol,FEOH
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-9.53,kJ/mol,FEOH
+O(CCC)C=O,propyl formate,88.11,-10.39,kJ/mol,FEOH
+O(C(=O)CC)CCC,propyl propanoate,116.162,-10.27,kJ/mol,FEOH
+NCCC,propylamine,59.11,-18.37,kJ/mol,FEOH
+c1ccccc1CCC,propylbenzene,120.2,-2.23,kJ/mol,FEOH
+C#CC,Propyne ,44.097,-1.28,kJ/mol,FEOH
+c12c3c4ccc1cccc2ccc3ccc4,pyrene,202.26,-18.6,kJ/mol,FEOH
+n1ccccc1,pyridine,79.1,-19.66,kJ/mol,FEOH
+N1CCCC1,pyrrolidine,71.12,-22.94,kJ/mol,FEOH
+ClC(Cl)=C(Cl)Cl,tetrachloroethene,165.83,0.23,kJ/mol,FEOH
+ClC(Cl)(Cl)Cl,Tetrachloromethane ,153.82,0.4,kJ/mol,FEOH
+FC(F)=C(F)F,tetrafluoroethene,100.01,5.76,kJ/mol,FEOH
+FC(F)(F)F,tetrafluoromethane,88.0,13.03,kJ/mol,FEOH
+O1CCCC1,tetrahydrofuran,72.11,-14.52,kJ/mol,FEOH
+O1CCCCC1,tetrahydropyran,86.13,-13.07,kJ/mol,FEOH
+c1ccccc1C,toluene,92.14,-3.71,kJ/mol,FEOH
+BrC(Br)Br,Tribromomethane ,252.73,-8.9,kJ/mol,FEOH
+ClC(Cl)=CCl,trichloroethene,131.39,-1.83,kJ/mol,FEOH
+ClC(Cl)Cl,trichloromethane,119.38,-4.46,kJ/mol,FEOH
+N(CC)(CC)CC,triethylamine,101.19,-12.65,kJ/mol,FEOH
+FC(F)F,Trifluoromethane ,70.01,3.37,kJ/mol,FEOH
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.94,-0.8,kcal/mol,DGS
+C/C=C/CC,(E)-2-pentene,70.14,1.3,kcal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.097,-10.0,kcal/mol,DGS
+CSc1ccccc1,(methylthio)benzene,124.21,-2.7,kcal/mol,DGS
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.952,-1.2,kcal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide ,73.097,-10.0,kcal/mol,DGS
+FC(F)(F)C(O)C(F)(F)F,"1,1,1,3,3,3-hexafluoro-2-propanol",168.04,-3.8,kcal/mol,DGS
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,-0.3,kcal/mol,DGS
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-4.2,kcal/mol,DGS
+ClC(F)(F)C(Cl)(Cl)F,"1,1,2-trichloro-1,2,2-trifluoroethane",187.38,1.8,kcal/mol,DGS
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-2.0,kcal/mol,DGS
+FC(F)C,"1,1-difluoroethane",66.05,-0.1,kcal/mol,DGS
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-1.4,kcal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.8,kcal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,DGS
+OCCO,"1,2-ethanediol",62.07,-9.3,kcal/mol,DGS
+C=CC=C,"1,3-butadiene ",54.09,0.6,kcal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-2.3,kcal/mol,DGS
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-1.0,kcal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+CN1CCN(CC1)C,"1,4-dimethylpiperazine",114.19,-7.6,kcal/mol,DGS
+O1CCOCC1,"1,4-dioxane",88.11,-5.1,kcal/mol,DGS
+BrC(F)C(F)(F)F,"1-Bromo-1,2,2,2-tetrafluoroethane ",180.93,0.5,kcal/mol,DGS
+BrC(Cl)C(F)(F)F,"1-Bromo-1-chloro-2,2,2-trifluoroethane ",197.38,-0.1,kcal/mol,DGS
+BrCCCC,1-bromobutane,137.032,-0.4,kcal/mol,DGS
+BrCCC,1-bromopropane,122.99,-0.6,kcal/mol,DGS
+OCCCC,1-butanol,74.12,-4.7,kcal/mol,DGS
+C=CCC,1-butene,56.11,1.4,kcal/mol,DGS
+C#CCC,1-butyne,54.09,-0.2,kcal/mol,DGS
+ClCC(F)(F)F,"1-chloro-2,2,2-trifluoroethane",118.495,0.1,kcal/mol,DGS
+ClC(C(F)(F)F)OC(F)F,"1-Chloro-2,2,2-trifluoroethyl difluoromethyl ether ",184.49,0.1,kcal/mol,DGS
+ClCCC,1-chloropropane,78.54,-0.3,kcal/mol,DGS
+OCCCCCCC,1-heptanol,116.2,-4.2,kcal/mol,DGS
+OCCCCCC,1-hexanol,102.18,-4.4,kcal/mol,DGS
+C=CCCCC,1-hexene,84.16,1.7,kcal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.3,kcal/mol,DGS
+ICCCC,1-iodobutane,184.02,-0.3,kcal/mol,DGS
+ICCCCC,1-iodopentane,198.05,-0.1,kcal/mol,DGS
+ICCC,1-iodopropane,169.99,-0.6,kcal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.7,kcal/mol,DGS
+CN1CCNCC1,1-methylpiperazine,100.17,-7.8,kcal/mol,DGS
+N(=O)(=O)CCCC,1-nitrobutane,103.12,-3.1,kcal/mol,DGS
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.3,kcal/mol,DGS
+OCCCCCCCC,1-octanol,130.23,-4.1,kcal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.5,kcal/mol,DGS
+C=CCCC,1-pentene,70.14,1.7,kcal/mol,DGS
+C#CCCC,1-pentyne,68.12,0.0,kcal/mol,DGS
+SCCC,1-propanethiol,76.16,-1.0,kcal/mol,DGS
+OCCC,1-propanol,60.1,-4.8,kcal/mol,DGS
+FC(F)(F)CO,"2,2,2-trifluoroethanol",100.046,-4.3,kcal/mol,DGS
+FC(F)(F)COC=C,"2,2,2-trifluoroethyl vinyl ether",126.08,-0.1,kcal/mol,DGS
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane ",114.23,2.9,kcal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kcal/mol,DGS
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.9,kcal/mol,DGS
+n1ccc(cc1C)C,"2,4-dimethylpyridine",107.16,-4.9,kcal/mol,DGS
+n1cc(ccc1C)C,"2,5-dimethylpyridine",107.16,-4.7,kcal/mol,DGS
+n1c(cccc1C)C,"2,6-dimethylpyridine",107.16,-4.6,kcal/mol,DGS
+BrC(C)C,2-bromopropane,122.99,-0.5,kcal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.6,kcal/mol,DGS
+ClC(C)C,2-chloropropane,78.54,-0.3,kcal/mol,DGS
+n1ccncc1CC,2-ethylpyrazine,108.14,-5.5,kcal/mol,DGS
+O=C(CCCCC)C,2-heptanone ,114.19,-3.0,kcal/mol,DGS
+O=C(CCCC)C,2-hexanone,100.16,-3.3,kcal/mol,DGS
+IC(C)C,2-iodopropane,169.99,-0.5,kcal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.2,kcal/mol,DGS
+COCCO,2-methoxyethanol,76.1,-6.8,kcal/mol,DGS
+COCCN,2-methoxyethylamine ,75.11,-6.5,kcal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.0,kcal/mol,DGS
+Cc1c(cccc1)N(=O)=O,2-methyl-1-nitrobenzene,135.125,-3.6,kcal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.124,-4.5,kcal/mol,DGS
+CC(C)CCC,2-methylpentane ,86.18,2.5,kcal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.9,kcal/mol,DGS
+CC(C)C,2-methylpropane ,58.12,2.3,kcal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.11,1.2,kcal/mol,DGS
+n1ccncc1C,2-methylpyrazine,94.12,-5.6,kcal/mol,DGS
+n1ccccc1C,2-methylpyridine,93.13,-4.6,kcal/mol,DGS
+N(=O)(=O)C(C)C,2-nitropropane,89.09,-3.1,kcal/mol,DGS
+CC(=O)CCCCCC,2-octanone ,128.22,-2.9,kcal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.5,kcal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.8,kcal/mol,DGS
+OCC=C,2-propen-1-ol,58.08,-5.1,kcal/mol,DGS
+O=C(C(C)(C)C)C,"3,3-dimethyl-2-butanone ",100.16,-2.9,kcal/mol,DGS
+ClCC=C,3-chloro-1-propene,76.53,-0.6,kcal/mol,DGS
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.5,kcal/mol,DGS
+Oc1cc(ccc1)C,3-methylphenol,108.14,-5.5,kcal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.8,kcal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.4,kcal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.9,kcal/mol,DGS
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-10.5,kcal/mol,DGS
+CN1CCOCC1,4-methylmorpholine,101.15,-6.3,kcal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.1,kcal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.9,kcal/mol,DGS
+O=C(CCCC)CCCC,5-nonanone,142.24,-2.7,kcal/mol,DGS
+O=CC,acetaldehyde,44.054,-3.5,kcal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.7,kcal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,DGS
+O=C(C)C,acetone,58.08,-3.9,kcal/mol,DGS
+N#CC,acetonitrile,41.05,-3.9,kcal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,4.6,kcal/mol,DGS
+N,Ammonia,17.03,-4.3,kcal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.5,kcal/mol,DGS
+O(C)c1ccccc1,anisole,108.14,-1.0,kcal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.2,kcal/mol,DGS
+N1CCC1,azetidine,57.1,-5.6,kcal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.0,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-0.9,kcal/mol,DGS
+Sc1ccccc1,benzenethiol,110.18,-2.6,kcal/mol,DGS
+N#Cc1ccccc1,benzonitrile,103.12,-4.1,kcal/mol,DGS
+ClCCSCCCl,bis-(2-chloroethyl) sulfide,159.08,-3.9,kcal/mol,DGS
+Brc1ccccc1,bromobenzene,157.01,-1.5,kcal/mol,DGS
+BrCC,bromoethane,108.97,-0.7,kcal/mol,DGS
+BrC,bromomethane,94.94,-0.8,kcal/mol,DGS
+BrC(F)(F)F,bromotrifluoromethane,148.91,1.8,kcal/mol,DGS
+O=CCCC,butanal,72.11,-3.2,kcal/mol,DGS
+CCCC,butane,58.12,2.1,kcal/mol,DGS
+N#CCCC,Butanenitrile,69.11,-3.6,kcal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.4,kcal/mol,DGS
+C=CC#C,butenyne ,56.108,0.0,kcal/mol,DGS
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.6,kcal/mol,DGS
+NCCCC,butylamine,73.14,-4.3,kcal/mol,DGS
+Clc1ccccc1,chlorobenzene,112.56,-1.1,kcal/mol,DGS
+ClC(F)F,chlorodifluoromethane,86.47,-0.5,kcal/mol,DGS
+ClCC,chloroethane,64.51,-0.6,kcal/mol,DGS
+ClC=C,chloroethene,62.5,-0.6,kcal/mol,DGS
+ClCF,chlorofluoromethane,68.484,-0.8,kcal/mol,DGS
+ClC,chloromethane,50.49,-0.6,kcal/mol,DGS
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,1.6,kcal/mol,DGS
+C1CCCCC1,cyclohexane ,84.16,1.2,kcal/mol,DGS
+C1CCCC1,cyclopentane ,70.14,1.2,kcal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.5,kcal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.7,kcal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.6,kcal/mol,DGS
+C1CC1,cyclopropane ,42.08,0.7,kcal/mol,DGS
+BrCBr,dibromomethane,173.83,-2.1,kcal/mol,DGS
+ClCCl,dichloromethane,84.93,-1.4,kcal/mol,DGS
+S(SCC)CC,diethyl disulfide,122.26,-1.6,kcal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.8,kcal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.4,kcal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.1,kcal/mol,DGS
+[H][H],dihydrogen,2.016,2.3,kcal/mol,DGS
+ICI,diiodomethane,267.83,-2.5,kcal/mol,DGS
+CSSC,dimethyl disulfide,94.2,-1.8,kcal/mol,DGS
+CSC,dimethyl sulfide,62.14,-1.5,kcal/mol,DGS
+CNC,dimethylamine,45.08,-4.3,kcal/mol,DGS
+S(CCC)CCC,dipropyl sulfide,118.24,-1.3,kcal/mol,DGS
+N(CCC)CCC,dipropylamine,101.19,-3.7,kcal/mol,DGS
+CC,ethane ,30.07,1.8,kcal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kcal/mol,DGS
+OCC,ethanol,46.07,-5.0,kcal/mol,DGS
+C=C,ethene,28.05,1.3,kcal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kcal/mol,DGS
+O(CC)C=O,ethyl formate,74.08,-2.6,kcal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kcal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kcal/mol,DGS
+C#C,ethyne,26.04,0.0,kcal/mol,DGS
+Fc1ccccc1,fluorobenzene,96.1,-0.8,kcal/mol,DGS
+FC,fluoromethane,34.03,-0.2,kcal/mol,DGS
+CCCCCCC,heptane,100.205,2.6,kcal/mol,DGS
+CCCCCC,hexane,86.18,2.5,kcal/mol,DGS
+OC(=O)CCCCC,hexanoic acid,116.16,-6.2,kcal/mol,DGS
+NN,hydrazine,32.048,-9.3,kcal/mol,DGS
+S,hydrogen sulfide,34.08,-0.7,kcal/mol,DGS
+IC(Br)CCl,I-bromo-2-chloroethane,269.329,-2.0,kcal/mol,DGS
+IC(Br)CCCC,I-bromopentane,276.961,-0.1,kcal/mol,DGS
+Ic1ccccc1,iodobenzene,204.016,-1.7,kcal/mol,DGS
+ICC,iodoethane,155.97,-0.7,kcal/mol,DGS
+IC,iodomethane,141.94,-0.9,kcal/mol,DGS
+C,methane ,16.04,2.0,kcal/mol,DGS
+SC,methanethiol,48.11,-1.2,kcal/mol,DGS
+OC,methanol,32.04,-5.1,kcal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kcal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.3,kcal/mol,DGS
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.8,kcal/mol,DGS
+O(C=O)C,methyl formate,60.05,-2.8,kcal/mol,DGS
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.5,kcal/mol,DGS
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-2.0,kcal/mol,DGS
+COC(=O)CCCC,methyl pentanoate,116.16,-2.6,kcal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.9,kcal/mol,DGS
+NC,methylamine,31.06,-4.6,kcal/mol,DGS
+C1CCCCC1C,methylcyclohexane,98.19,1.7,kcal/mol,DGS
+O1CCNCC1,morpholine,87.12,-7.2,kcal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.4,kcal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.1,kcal/mol,DGS
+N(=O)(=O)CC,nitroethane,75.07,-3.7,kcal/mol,DGS
+O=CCCCCCCC,octanal,128.22,-2.3,kcal/mol,DGS
+CCCCCCCC,octane ,114.232,2.9,kcal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.0,kcal/mol,DGS
+CCCCC,pentane,72.15,2.3,kcal/mol,DGS
+OC(=O)CCCC,pentanoic acid,102.13,-6.2,kcal/mol,DGS
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-2.5,kcal/mol,DGS
+NCCCCC,pentylamine,87.17,-4.1,kcal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kcal/mol,DGS
+N1CCNCC1,piperazine,86.14,-7.4,kcal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.1,kcal/mol,DGS
+O=CCC,propanal,58.08,-3.4,kcal/mol,DGS
+CCC,propane,44.1,2.0,kcal/mol,DGS
+N#CCC,propanenitrile,55.08,-3.8,kcal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.5,kcal/mol,DGS
+C=CC,Propene,42.08,1.3,kcal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.9,kcal/mol,DGS
+NCCC,propylamine,59.11,-4.4,kcal/mol,DGS
+C#CC,propyne,40.06,-0.3,kcal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kcal/mol,DGS
+N1CCCC1,pyrrolidine,71.12,-5.5,kcal/mol,DGS
+ClC(Cl)=C(Cl)Cl,tetrachloroethene,165.83,0.1,kcal/mol,DGS
+FC(F)(F)F,tetrafluoromethane,88.0,3.1,kcal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.5,kcal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kcal/mol,DGS
+BrC(Br)Br,tribromomethane,252.73,-2.0,kcal/mol,DGS
+ClC(Cl)=CCl,trichloroethene,131.39,-0.4,kcal/mol,DGS
+ClC(Cl)Cl,trichloromethane,119.38,-1.1,kcal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.2,kcal/mol,DGS
+O,water ,18.01,-6.3,kcal/mol,DGS
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.94,-1.2,kCal/mol,DGS
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-2.0,kCal/mol,DGS
+FC(F)C,"1,1-difluoroethane",66.05,-0.1,kCal/mol,DGS
+BrCCBr,"1,2-dibromoethane",187.86,-2.1,kCal/mol,DGS
+C=CC=C,"1,3-butadiene",54.09,0.6,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kCal/mol,DGS
+CN1CCN(CC1)C,"1,4-dimethylpiperazine",114.19,-7.6,kCal/mol,DGS
+O1CCOCC1,"1,4-dioxane",88.11,-5.1,kCal/mol,DGS
+C#CCC,1-butyne,54.09,-0.2,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.7,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.6,kCal/mol,DGS
+O(C)c1nccnc1CC,2-ethyl-3-methoxypyrazine,138.17,-4.4,kCal/mol,DGS
+n1ccncc1C,2-methylpyrazine,94.12,-5.5,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.9,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+N#CC,acetonitrile,41.05,-3.9,kCal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.0,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.9,kCal/mol,DGS
+ClCCSCCCl,bis-(2-chloroethyl) sulfide,159.08,-3.9,kCal/mol,DGS
+BrC,bromomethane,94.94,-0.8,kCal/mol,DGS
+O=CCCC,butanal,72.11,-3.2,kCal/mol,DGS
+ClCF,chlorofluoromethane,68.48,-0.8,kCal/mol,DGS
+C1CC1,cyclopropane,42.08,0.8,kCal/mol,DGS
+ClCCl,dichloromethane,84.93,-1.4,kCal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.3,kCal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kCal/mol,DGS
+OCC,ethanol,46.07,-5.0,kCal/mol,DGS
+C=C,ethene,28.05,1.3,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kCal/mol,DGS
+ICC,iodoethane,155.97,-0.7,kCal/mol,DGS
+SC,methanethiol,48.11,-1.2,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.3,kCal/mol,DGS
+O(C(=O)CCC)C,methyl butanoate,102.13,-2.8,kCal/mol,DGS
+O(C(=O)CC)C,methyl propanoate,88.11,-2.9,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.4,kCal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.1,kCal/mol,DGS
+O=CCC,propanal,58.08,-3.5,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.5,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+FC(F)(F)F,tetrafluoromethane,88.0,3.1,kCal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.5,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kCal/mol,DGS
+ClC(Cl)Cl,trichloromethane,119.38,-1.1,kCal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.2,kCal/mol,DGS
+ICCCC,1-iodobutane,184.02,-0.25,kCal/mol,DGS
+ICCCCC,1-iodopentane,198.05,-0.12,kCal/mol,DGS
+ICCC,1-iodopropane,169.99,-0.59,kCal/mol,DGS
+IC(C)C,2-iodopropane,169.99,-0.46,kCal/mol,DGS
+ICI,diiodomethane,267.83,-2.49,kCal/mol,DGS
+Ic1ccccc1,iodobenzene,204.01,-1.73,kCal/mol,DGS
+ICC,iodoethane,155.97,-0.72,kCal/mol,DGS
+IC,iodomethane,141.94,-0.89,kCal/mol,DGS
+[N+](#N)[NH-],hydrazoic acid,43.03,-2.05,kcal/mol,DGT
+[N+](#N)[NH-],hydrazoic acid,43.03,-1.47,kcal/mol,DGT
+[N+](#N)[NH-],hydrazoic acid,43.03,-1.2,kcal/mol,DGT
+[N+](#N)[NH-],hydrazoic acid,43.03,-0.94,kcal/mol,DGT
+NC#N,cyanamide,42.04,-3.23,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-5.6,kJ/mol,DGS
+c1ccccc1,benzene,78.11,-3.6,kJ/mol,DGS
+c1ccccc1,benzene,78.11,-1.7,kJ/mol,DGS
+c1ccccc1,benzene,78.11,-0.4,kJ/mol,DGS
+c1ccccc1,benzene,78.11,0.5,kJ/mol,DGS
+c1ccccc1C(C)(C)C,"(1,1-dimethylethyl)benzene",134.222,-0.44,kcal/mol,DGS
+c1ccccc1C(CC)(C)C,"(1,1-dimethylpropyl)benzene",148.249,-0.18,kcal/mol,DGS
+CCC(C)c1ccccc1,(1-methylpropyl)benzene ,134.22,-0.45,kcal/mol,DGS
+O=C\C=C\C=C\C,"(E),(E)-2,4-hexadienal",110.11,-4.64,kcal/mol,DGS
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.952,-0.76,kcal/mol,DGS
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.94,-1.73,kcal/mol,DGS
+O=C\C=C\C,(E)-2-butenal ,70.092,-4.23,kcal/mol,DGS
+C\C=C\CCCC,(E)-2-heptene,98.19,1.66,kcal/mol,DGS
+O=C\C=C\CCC,(E)-2-hexenal,98.14,-3.68,kcal/mol,DGS
+O=C\C=C\CCCCC,(E)-2-octenal ,126.2,-3.44,kcal/mol,DGS
+C/C=C/CC,(E)-2-pentene ,70.14,1.34,kcal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.097,-10.0,kcal/mol,DGS
+CSc1ccccc1,(methylthio)benzene,124.21,-2.73,kcal/mol,DGS
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.94,-1.17,kcal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide ,73.097,-10.0,kcal/mol,DGS
+ClC(Cl)(Cl)CCl,"1,1,1,2-tetrachloroethane",167.85,-1.15,kcal/mol,DGS
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,-0.25,kcal/mol,DGS
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-4.16,kcal/mol,DGS
+ClC(Cl)(F)C(Cl)(Cl)F,"1,1,2,2-tetrachlorodifluoroethane",203.83,0.82,kcal/mol,DGS
+ClC(Cl)C(Cl)Cl,"1,1,2,2-tetrachloroethane",167.85,-2.36,kcal/mol,DGS
+ClC(F)(F)C(Cl)(Cl)F,"1,1,2-trichloro-1,2,2-trifluoroethane",187.38,1.77,kcal/mol,DGS
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-1.95,kcal/mol,DGS
+ClC(Cl)(F)C(F)(F)F,"1,1-dichloro-1,2,2,2-tetrafluoroethane",170.936,2.5,kcal/mol,DGS
+ClC(Cl)CCC,"1,1-dichlorobutane",127.01,-0.7,kcal/mol,DGS
+ClC(Cl)C,"1,1-dichloroethane",98.96,-0.85,kcal/mol,DGS
+O(C(OCC)C)CC,"1,1-diethoxyethane",118.18,-3.27,kcal/mol,DGS
+FC(F)C,"1,1-difluoroethane",66.05,-0.11,kcal/mol,DGS
+O=C(Nc1ccccc1)N(C)C,"1,1-dimethyl-3-phenylurea ",164.21,-11.87,kcal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kcal/mol,DGS
+BrCCBr,"1,2-dibromoethane",187.86,-2.1,kcal/mol,DGS
+BrC(CBr)C,"1,2-dibromopropane",201.89,-1.94,kcal/mol,DGS
+ClC(F)(F)C(Cl)(F)F,"1,2-dichloro-1,1,2,2-tetrafluoroethane",170.936,2.31,kcal/mol,DGS
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-1.36,kcal/mol,DGS
+ClC(CCl)C,"1,2-dichloropropane",112.99,-1.25,kcal/mol,DGS
+O(CCOCC)CC,"1,2-diethoxyethane",118.18,-3.53,kcal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.84,kcal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,DGS
+NCCN,"1,2-ethanediamine",60.1,-9.75,kcal/mol,DGS
+OCCO,"1,2-ethanediiol",62.07,-9.3,kcal/mol,DGS
+C=CC=C,"1,3-butadiene ",54.09,0.61,kcal/mol,DGS
+BrCCCBr,"1,3-dibromopropane",201.89,-1.96,kcal/mol,DGS
+Clc1cc(Cl)ccc1,"1,3-dichlorobenzene",147.0,-0.98,kcal/mol,DGS
+ClCCCCl,"1,3-dichloropropane",112.99,-1.9,kcal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+O1COCC1,"1,3-dioxolane",74.08,-4.09,kcal/mol,DGS
+CC=CC=C,"1,3-pentadiene ",68.119,0.68,kcal/mol,DGS
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-2.3,kcal/mol,DGS
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-1.01,kcal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+CN1CCN(CC1)C,"1,4-dimethylpiperazine",114.19,-7.58,kcal/mol,DGS
+O1CCOCC1,"1,4-dioxane",88.11,-5.05,kcal/mol,DGS
+C(C=C)C=C,"1,4-pentadiene",68.12,0.94,kcal/mol,DGS
+C=CCCC=C,"1,5-hexadiene",82.15,1.01,kcal/mol,DGS
+BrC(F)C(F)(F)F,"1-Bromo-1,2,2,2-tetrafluoroethane ",180.93,0.52,kcal/mol,DGS
+BrC(Cl)C(F)(F)F,"1-Bromo-1-chloro-2,2,2-trifluoroethane ",197.38,-0.13,kcal/mol,DGS
+Brc1c(cccc1)C(C)C,1-bromo-2-(1-methylethyl)benzene,199.103,-0.85,kcal/mol,DGS
+BrCCCl,1-bromo-2-chloroethane,143.427,-1.95,kcal/mol,DGS
+Brc1ccccc1CC,1-bromo-2-ethylbenzene,185.06,-1.19,kcal/mol,DGS
+BrCC(C)C,1-bromo-2-methylpropane,137.02,-0.03,kcal/mol,DGS
+BrCC(C)C,1-bromo-2-methylpropane,137.032,-0.03,kcal/mol,DGS
+BrCCC(C)C,1-bromo-3-methylbutane ,151.05,0.2,kcal/mol,DGS
+BrCCCC,1-bromobutane,137.02,-0.41,kcal/mol,DGS
+BrCCCCC,1-bromopentane,151.05,-0.08,kcal/mol,DGS
+BrCCC,1-bromopropane,122.99,-0.56,kcal/mol,DGS
+OCCCC,1-butanol,74.12,-4.72,kcal/mol,DGS
+C=CCC,1-butene,56.11,1.38,kcal/mol,DGS
+C#CCC,1-butyne,54.09,-0.15,kcal/mol,DGS
+ClCC(F)(F)F,"1-Chloro-2,2,2-trifluoroethane ",118.495,0.05,kcal/mol,DGS
+ClC(C(F)(F)F)OC(F)F,"1-Chloro-2,2,2-trifluoroethyl difluoromethyl ether ",184.49,0.11,kcal/mol,DGS
+ClCCCC,1-chlorobutane,92.57,-0.14,kcal/mol,DGS
+ClCCC,1-chloropropane,78.54,-0.35,kcal/mol,DGS
+O(CCC)CC,1-ethoxypropane,88.15,-1.81,kcal/mol,DGS
+OCCCCCCC,1-heptanol,116.2,-4.25,kcal/mol,DGS
+C#CCCCCC,1-heptyne,96.17,0.6,kcal/mol,DGS
+OCCCCCC,1-hexanol,102.18,-4.36,kcal/mol,DGS
+C=CCCCC,1-hexene,84.16,1.66,kcal/mol,DGS
+NCCCCCC,1-hexylamine,101.19,-4.04,kcal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.01,kcal/mol,DGS
+ICCCC,1-iodobutane,184.02,-0.26,kcal/mol,DGS
+ICCCCC,1-iodopentane,198.05,-0.12,kcal/mol,DGS
+ICCC,1-iodopropane,169.99,-0.58,kcal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kcal/mol,DGS
+N(=O)(=O)c1c(cccc1)C,1-methyl-2-nitrobenzene,137.14,-3.59,kcal/mol,DGS
+N(=O)(=O)c1cc(ccc1)C,1-methyl-3-nitrobenzene,137.14,-3.45,kcal/mol,DGS
+C1CCCC=C1C,1-methylcyclohexene,96.17,0.67,kcal/mol,DGS
+CN1CCNCC1,1-methylpiperazine,100.17,-7.77,kcal/mol,DGS
+CN1CCCCC1,1-methylpiperidine,99.18,-3.89,kcal/mol,DGS
+CN1CCCC1,1-methylpyrrolidine,85.15,-3.97,kcal/mol,DGS
+Cn1c(=O)[nH]c(=O)c(c1)C,1-methylthymine,138.13,-10.4,kcal/mol,DGS
+N(=O)(=O)CCCC,1-nitrobutane,103.12,-3.08,kcal/mol,DGS
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.34,kcal/mol,DGS
+C#CCCCCCCC,1-nonyne,124.23,1.05,kcal/mol,DGS
+OCCCCCCCC,1-octanol,130.23,-4.1,kcal/mol,DGS
+C=CCCCCCC,1-octene,112.22,2.17,kcal/mol,DGS
+C#CCCCCCC,1-octyne,110.2,0.71,kcal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.49,kcal/mol,DGS
+C=CCCC,1-pentene,70.14,1.66,kcal/mol,DGS
+C#CCCC,1-pentyne,68.12,-0.16,kcal/mol,DGS
+SCCC,1-propanethiol,76.16,-1.05,kcal/mol,DGS
+OCCC,1-propanol,60.1,-4.85,kcal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.16,kcal/mol,DGS
+C(C(C)C)c1nccnc1OC,2-(2-methylpropyl)-3-methoxypyrazine,166.22,-3.68,kcal/mol,DGS
+n1ccncc1CC(C)C,2-(2-methylpropyl)pyrazine,138.216,-5.05,kcal/mol,DGS
+FC(F)(F)CO,"2,2,2-trifluoroethanol",100.04,-4.3,kcal/mol,DGS
+FC(F)(F)COC=C,"2,2,2-trifluoroethyl vinyl ether ",126.08,-0.12,kcal/mol,DGS
+FC(F)(F)C(F)(F)CO,"2,2,3,3,3-pentafluoropropanol ",150.057,-4.15,kcal/mol,DGS
+FC(F)C(F)(F)CO,"2,2,3,3-tetrafluoropropanol ",132.06,-4.9,kcal/mol,DGS
+Clc1c(cccc1Cl)-c1ccccc1Cl,"2,2',3-trichlorobiphenyl",257.55,-1.99,kcal/mol,DGS
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane",114.23,2.85,kcal/mol,DGS
+Clc1ccccc1-c1ccccc1Cl,"2,2'-dichlorobiphenyl",223.1,-2.73,kcal/mol,DGS
+ClC(Cl)=COP(OC)(OC)=O,"2,2-dichloroethenyl dimethyl phosphate ",218.973,-6.61,kcal/mol,DGS
+CC(C)(C)CC,"2,2-dimethylbutane",86.18,2.59,kcal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kcal/mol,DGS
+Clc1c(cccc1Cl)-c1ccccc1,"2,3-dichlorobiphenyl",223.1,-2.45,kcal/mol,DGS
+C(C(C)=C)(C)=C,"2,3-dimethyl-1,3-butadiene ",82.15,0.4,kcal/mol,DGS
+OCC(C(C)C)C,"2,3-dimethylbutanol ",102.18,-3.91,kcal/mol,DGS
+n1cccc(C)c1C,"2,3-dimethylpyridine ",107.16,-4.81,kcal/mol,DGS
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-2.74,kcal/mol,DGS
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.88,kcal/mol,DGS
+n1ccc(cc1C)C,"2,4-dimethylpyridine",107.16,-4.85,kcal/mol,DGS
+n1cc(ccc1C)C,"2,5-dimethylpyridine",107.16,-4.7,kcal/mol,DGS
+Clc1cccc(Cl)c1C#N,"2,6-dichlorobenzonitrile",172.01,-5.22,kcal/mol,DGS
+n1c(cccc1C)C,"2,6-dimethylpyridine",107.16,-4.6,kcal/mol,DGS
+BrC(C)C,2-bromopropane,122.99,-0.48,kcal/mol,DGS
+OC(CC)C,2-butanol,74.12,-4.61,kcal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.71,kcal/mol,DGS
+Clc1ccccc1C,2-Chloro-1-methylbenzene ,126.59,-1.15,kcal/mol,DGS
+ClC(CC)C,2-chlorobutane ,92.57,0.07,kcal/mol,DGS
+ClC(C)CCC,2-chloropentane,106.6,-0.07,kcal/mol,DGS
+ClC(C)CCC,2-chloropentane,106.6,0.07,kcal/mol,DGS
+ClC(C)C,2-chloropropane ,78.54,-0.24,kcal/mol,DGS
+O(C)c1nccnc1CC,2-ethyl-3-methoxypyrazine ,138.17,-4.39,kcal/mol,DGS
+n1ccncc1CC,2-ethylpyrazine ,108.14,-5.45,kcal/mol,DGS
+n1ccccc1CC,2-ethylpyridine ,107.16,-4.32,kcal/mol,DGS
+O=C(CCCCC)C,2-heptanone ,114.19,-3.04,kcal/mol,DGS
+O=C(CCCC)C,2-hexanone,100.16,-3.41,kcal/mol,DGS
+IC(C)C,2-iodopropane ,169.99,-0.46,kcal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kcal/mol,DGS
+COCCO,2-methoxyethanol,76.1,-6.77,kcal/mol,DGS
+COCCN,2-methoxyethylamine ,75.11,-6.55,kcal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.0,kcal/mol,DGS
+OCC(CC)C,2-methyl-1-butanol ,88.15,-4.42,kcal/mol,DGS
+OCC(CCC)C,2-methyl-1-pentanol ,102.18,-3.93,kcal/mol,DGS
+OCC(C)C,2-methyl-1-propanol ,74.12,-4.51,kcal/mol,DGS
+C(=O)(C)OCC(C)C,2-methyl-1-propyl acetate ,116.16,-2.36,kcal/mol,DGS
+O(CC(C)C)C=O,2-methyl-1-propyl forMate,102.13,-2.22,kcal/mol,DGS
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.43,kcal/mol,DGS
+CC(=CC)C,2-methyl-2-butene ,70.14,1.31,kcal/mol,DGS
+OC(CCC)(C)C,2-methyl-2-pentanol ,102.18,-3.93,kcal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.124,-4.51,kcal/mol,DGS
+OC(C(C)C)CC,2-methyl-3-pentanol ,102.18,-3.89,kcal/mol,DGS
+CC(C)CCC,2-methylpentane,86.18,2.52,kcal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.86,kcal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kcal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.11,1.16,kcal/mol,DGS
+n1ccncc1C,2-methylpyrazine ,94.12,-5.51,kcal/mol,DGS
+n1ccccc1C,2-methylpyridine ,93.13,-4.62,kcal/mol,DGS
+O1CCCC1C,2-methyltetrahydrofuran ,86.13,-3.3,kcal/mol,DGS
+N(=O)(=O)C(C)C,2-nitropropane ,89.09,-3.14,kcal/mol,DGS
+CC(=O)CCCCCCC,2-nonanone ,142.24,-2.48,kcal/mol,DGS
+CC(=O)CCCCCC,2-octanone ,128.22,-2.88,kcal/mol,DGS
+OC(CCC)C,2-pentanol ,88.15,-4.39,kcal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.52,kcal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.75,kcal/mol,DGS
+C(=C)CO,2-propene-1-ol,58.081,-5.03,kcal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.65,kcal/mol,DGS
+C(=O)OC(C)C,2-propyl forMate,88.11,-2.02,kcal/mol,DGS
+O(C(C)C)C(=O)CC,2-propyl propanoate,116.16,-2.54,kcal/mol,DGS
+CC(=O)CCCCCCCCC,2-undecanone ,170.297,-2.15,kcal/mol,DGS
+O=C(C(C)(C)C)C,"3,3-dimethyl-2-butanone ",100.16,-2.89,kcal/mol,DGS
+n1cc(C)c(cc1)C,"3,4-dimethylpyridine ",107.16,-5.21,kcal/mol,DGS
+Brc1c(c(cc(c1)C#N)Br)O,"3,5-dibromo-4-hydroxybenzonitrile ",276.92,-9.0,kcal/mol,DGS
+Cc1cc(cnc1)C,"3,5-dimethylpyridine ",107.16,-4.84,kcal/mol,DGS
+BrCC=C,3-bromo-1-propene,120.989,-0.86,kcal/mol,DGS
+ClC(CC)CC,3-chloropentane ,106.6,0.07,kcal/mol,DGS
+ClCC=C,3-chloropropene,76.53,-0.57,kcal/mol,DGS
+n1cc(ccc1)CC,3-ethylpyridine,107.16,-4.6,kcal/mol,DGS
+OC(CCC)CC,3-hexanol,102.18,-3.68,kcal/mol,DGS
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.51,kcal/mol,DGS
+OCCC(C)C,3-methyl-1-butanol ,88.151,-4.42,kcal/mol,DGS
+C(C=C)(C)C,3-methyl-1-butene,70.14,1.83,kcal/mol,DGS
+CC(CCOC(=O)C)C,3-methyl-1-butyl acetate,130.19,-2.21,kcal/mol,DGS
+O(CCC(C)C)C=O,3-methyl-1-butyl forMate,116.16,-2.13,kcal/mol,DGS
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-3.24,kcal/mol,DGS
+[nH]1cc(c2c1cccc2)C,3-methylindole,131.18,-5.91,kcal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kcal/mol,DGS
+Oc1cc(ccc1)C,3-methylphenol,108.141,-5.49,kcal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kcal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kcal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,DGS
+Oc1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)phenol",150.22,-5.92,kcal/mol,DGS
+Clc1c(N)c(Cl)c(Cl)nc1C(O)=O,"4-amino-3,5,6-trichloropyridine-2-carboxylic acid ",241.46,-11.96,kcal/mol,DGS
+Brc1ccc(O)cc1,4-bromophenol,173.01,-7.1,kcal/mol,DGS
+Brc1ccc(O)cc1,4-bromophenol,173.01,-7.13,kcal/mol,DGS
+Brc1ccc(cc1)C,4-bromotoluene,171.049,-1.39,kcal/mol,DGS
+Clc1ccc(cc1)C,4-chlorotoluene,126.59,-1.92,kcal/mol,DGS
+n1ccc(cc1)CC,4-ethylpyridine,107.16,-4.72,kcal/mol,DGS
+OC(CCC)CCC,4-heptanol,116.2,-4.01,kcal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kcal/mol,DGS
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-10.47,kcal/mol,DGS
+Cc1nc[nH]c1,4-methyl-1H-imidazole,82.11,-10.25,kcal/mol,DGS
+C(CC=C)(C)C,4-methyl-1-pentene,84.16,1.91,kcal/mol,DGS
+OC(CC(C)C)C,4-methyl-2-pentanol,102.18,-3.74,kcal/mol,DGS
+O=C(CC(C)C)C,4-methyl-2-pentanone,100.16,-3.06,kcal/mol,DGS
+CN1CCOCC1,4-methylmorpholine,101.15,-6.34,kcal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.12,kcal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.92,kcal/mol,DGS
+N(=O)(=O)c1ccc(cc1)O,4-nitrophenol,139.11,-10.6,kcal/mol,DGS
+O=C(CCCC)CCCC,5-nonanone,142.24,-2.67,kcal/mol,DGS
+Cn1c2ncnc(c2nc1)N,9-methyladenine,149.16,-13.6,kcal/mol,DGS
+O=CC,acetaldehyde,44.05,-3.5,kcal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.72,kcal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,DGS
+O=C(C)C,acetone,58.08,-3.8,kcal/mol,DGS
+N#CC,acetonitrile,41.05,-3.89,kcal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kcal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.49,kcal/mol,DGS
+O(C)c1ccccc1,anisole,108.14,-2.45,kcal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kcal/mol,DGS
+N1CCC1,azetidine,57.1,-5.56,kcal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-0.89,kcal/mol,DGS
+Sc1ccccc1,benzenethiol,110.18,-2.55,kcal/mol,DGS
+N#Cc1ccccc1,benzonitrile,103.12,-4.1,kcal/mol,DGS
+Brc1ccccc1,bromobenzene,157.01,-1.46,kcal/mol,DGS
+BrCC,bromoethane,108.97,-0.7,kcal/mol,DGS
+BrC,bromomethane ,94.94,-0.82,kcal/mol,DGS
+BrC(Cl)(Cl)Cl,bromotrichloromethane,198.27,-0.93,kcal/mol,DGS
+BrC(F)(F)F,bromotrifluoromethane,148.91,1.79,kcal/mol,DGS
+O=CCCC,butanal,72.11,-3.18,kcal/mol,DGS
+CCCC,butane,58.12,2.08,kcal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.35,kcal/mol,DGS
+C=CC#C,Butenyne ,56.108,0.04,kcal/mol,DGS
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.55,kcal/mol,DGS
+NCCCC,butylamine,73.14,-4.38,kcal/mol,DGS
+c1ccccc1CCCC,butylbenzene,134.22,-0.4,kcal/mol,DGS
+Clc1ccccc1,Chlorobenzene ,112.56,-1.01,kcal/mol,DGS
+ClC(F)F,Chlorodifluoromethane ,86.47,0.11,kcal/mol,DGS
+ClCC,chloroethane,64.51,-0.63,kcal/mol,DGS
+ClC=C,chloroethene,62.5,0.49,kcal/mol,DGS
+ClCF,Chlorofluoromethane ,68.484,-0.77,kcal/mol,DGS
+ClC,Chloromethane ,50.49,-0.56,kcal/mol,DGS
+ClC(F)(F)C(F)(F)F,chloropentafluoroethane,154.47,2.86,kcal/mol,DGS
+ClC(F)(F)F,chlorotrifluoromethane,104.46,2.52,kcal/mol,DGS
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,1.58,kcal/mol,DGS
+OC1CCCCCC1,cycloheptanol,114.19,-5.49,kcal/mol,DGS
+C1CCCCC1,Cyclohexane,84.16,1.23,kcal/mol,DGS
+OC1CCCCC1,cyclohexanol,100.16,-4.95,kcal/mol,DGS
+C1CCC=CC1,cyclohexene,82.15,0.37,kcal/mol,DGS
+C1CCCC1,Cyclopentane,70.14,1.2,kcal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.49,kcal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.68,kcal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.56,kcal/mol,DGS
+C1CC1,Cyclopropane,42.08,0.75,kcal/mol,DGS
+BrCBr,dibromomethane,173.83,-2.11,kcal/mol,DGS
+O(CCCC)CCCC,dibutyl ether,130.23,-0.83,kcal/mol,DGS
+N(CCCC)CCCC,dibutylamine,129.25,-3.31,kcal/mol,DGS
+ClC(Cl)(F)F,dichlorodifluoromethane,120.91,1.69,kcal/mol,DGS
+ClCCl,Dichloromethane ,84.93,-1.36,kcal/mol,DGS
+N(=O)(=O)c1ccc(cc1)P(=S)(OCC)OCC,Diethyl 4-nitrophenyl thiophosphonate ,275.26,-6.27,kcal/mol,DGS
+S(SCC)CC,diethyl disulfide,122.26,-1.63,kcal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.75,kcal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.43,kcal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.06,kcal/mol,DGS
+ICI,diiodomethane,267.83,-2.49,kcal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kcal/mol,DGS
+O(COC)C,dimethoxymethane,76.1,-2.93,kcal/mol,DGS
+CSSC,dimethyl disulfide,94.2,-1.83,kcal/mol,DGS
+CSC,dimethyl sulfide,62.14,-1.54,kcal/mol,DGS
+CNC,dimethylamine,45.08,-4.28,kcal/mol,DGS
+S(CCC)CCC,dipropyl sulfide,118.24,-1.27,kcal/mol,DGS
+N(CCC)CCC,dipropylamine,101.19,-3.65,kcal/mol,DGS
+CC,Ethane,30.07,1.83,kcal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kcal/mol,DGS
+OCC,ethanol,46.07,-4.9,kcal/mol,DGS
+C=C,ethene,28.05,1.27,kcal/mol,DGS
+S=P(Oc1ccc(cc1)C#N)(OCC)c1ccccc1,ethyl 4-cyanophenyl phenylthiophosphonate,303.32,-5.1,kcal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.08,kcal/mol,DGS
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-2.84,kcal/mol,DGS
+O(CC)C=O,ethyl formate,74.08,-2.65,kcal/mol,DGS
+O(C(=O)CCCCCC)CC,ethyl heptanoate,158.24,-2.3,kcal/mol,DGS
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.54,kcal/mol,DGS
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.52,kcal/mol,DGS
+O(CC)c1ccccc1,ethyl phenyl ether,122.17,-4.28,kcal/mol,DGS
+O(C(=O)CC)CC,ethyl propanoate,102.13,-2.8,kcal/mol,DGS
+NCC,ethylamine,45.08,-4.61,kcal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.61,kcal/mol,DGS
+C#C,ethyne,30.07,-0.01,kcal/mol,DGS
+Fc1ccccc1,fluorobenzene,96.1,-0.78,kcal/mol,DGS
+FC,fluoromethane,34.03,-0.22,kcal/mol,DGS
+O=CCCCCCC,heptanal,114.19,-2.67,kcal/mol,DGS
+CCCCCCC,heptane,100.205,2.62,kcal/mol,DGS
+ClC(Cl)(Cl)C(Cl)(Cl)Cl,hexachloroethane,236.74,-1.4,kcal/mol,DGS
+FC(O)(C(F)(F)F)C(F)F,Hexafluoro-2-propanol ,168.049,-3.76,kcal/mol,DGS
+FC(F)(F)C(F)(F)F,Hexafluoroethane ,138.01,3.94,kcal/mol,DGS
+O=CCCCCC,hexanal,100.16,-2.81,kcal/mol,DGS
+CCCCCC,hexane,86.18,2.49,kcal/mol,DGS
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kcal/mol,DGS
+O(C(=O)C)CCCCCC,hexyl acetate,144.21,-2.26,kcal/mol,DGS
+NN,Hydrazine,32.048,-9.3,kcal/mol,DGS
+Ic1ccccc1,Iodobenzene ,204.016,-1.73,kcal/mol,DGS
+ICC,iodoethane,155.97,-0.72,kcal/mol,DGS
+IC,iodomethane,141.94,-0.89,kcal/mol,DGS
+C,Methane,16.04,1.98,kcal/mol,DGS
+SC,methanethiol,48.11,-1.24,kcal/mol,DGS
+OC,methanol,32.04,-5.07,kcal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.31,kcal/mol,DGS
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-4.28,kcal/mol,DGS
+O(C(=O)CCC)C,Methyl butanoate,102.13,-1.99,kcal/mol,DGS
+O(C=O)C,methyl formate,60.05,-2.78,kcal/mol,DGS
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.48,kcal/mol,DGS
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-2.05,kcal/mol,DGS
+COC(=O)CCCC,methyl pentanoate,116.16,-2.28,kcal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.97,kcal/mol,DGS
+NC,methylamine,31.06,-4.6,kcal/mol,DGS
+C1CCCCC1C,methylcyclohexane,98.19,1.71,kcal/mol,DGS
+C1CCCC1C,methylcyclopentane,84.16,1.6,kcal/mol,DGS
+O1CCNCC1,Morpholine ,87.12,-7.17,kcal/mol,DGS
+N(C)(C)c1ccccc1,"N,N-dimethylaniline ",121.184,-2.9,kcal/mol,DGS
+O=CN(C)C,"N,N-dimethylformamide",73.1,-4.9,kcal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.41,kcal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.12,kcal/mol,DGS
+N(=O)(=O)CC,nitroethane,75.07,-3.71,kcal/mol,DGS
+O=CNC,N-methylformamide,59.07,-10.0,kcal/mol,DGS
+O=CCCCCCCCC,nonanal,142.24,-2.07,kcal/mol,DGS
+N(CCC)C(N)=N,N-propylguanidine ,101.156,-10.92,kcal/mol,DGS
+Clc1cc(Cl)ccc1OP(=S)(OCC)OCC,"O-(2,4-dichlorophenyl) O,O-diethyl  phosphorothioate",313.153,-3.86,kcal/mol,DGS
+Brc1cc(Cl)c(OP(=S)(OC)OC)cc1Cl,"O-(4-Bromo-2,5-dichlorophenyl) O,O-dimethyl phosphorothioate",364.007,-5.7,kcal/mol,DGS
+S(C)c1ccc(OP(=S)(OC)OC)cc1C,"O,O-Dimethyl O-(3-methyl-4-methylthiophenyl) thiophosphate",278.33,-6.92,kcal/mol,DGS
+Clc1cc(Cl)c(Cl)cc1OP(=S)(OC)OC,"O,O-dimethyl O-2,4,5-trichlorophenyl thiophosphate",321.545,-5.06,kcal/mol,DGS
+COP(=S)(Oc1ccc(cc1)N(=O)=O)OC,"O,O-dimethyl O-4-nitrophenyl thiophosphate",263.21,-7.62,kcal/mol,DGS
+FC(F)(C(F)(F)F)C(F)(F)F,octafluoropropane,188.02,4.28,kcal/mol,DGS
+O=CCCCCCCC,octanal,128.22,-2.29,kcal/mol,DGS
+CCCCCCCC,octane,114.23,2.8,kcal/mol,DGS
+ClC(Cl)(Cl)C(Cl)Cl,Pentachloroethane ,202.3,-1.36,kcal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.03,kcal/mol,DGS
+CCCCC,pentane,72.15,2.33,kcal/mol,DGS
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kcal/mol,DGS
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-2.45,kcal/mol,DGS
+O(C(=O)CC)CCCCC,pentyl propanoate,144.21,-2.22,kcal/mol,DGS
+NCCCCC,pentylamine,87.17,-4.09,kcal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-4.06,kcal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.4,kcal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.53,kcal/mol,DGS
+N1CCNCC1,piperazine,86.14,-7.4,kcal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.1,kcal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kcal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.42,kcal/mol,DGS
+CCC,propane,44.1,1.96,kcal/mol,DGS
+N#CCC,propanenitrile,55.08,-3.85,kcal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.46,kcal/mol,DGS
+C=CC,propene,42.081,1.27,kcal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.85,kcal/mol,DGS
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-2.5,kcal/mol,DGS
+O(CCC)C=O,propyl formate,88.11,-2.48,kcal/mol,DGS
+NCCC,propylamine,59.11,-4.5,kcal/mol,DGS
+c1ccccc1CCC,propylbenzene,120.2,-0.53,kcal/mol,DGS
+c1ccccc1CCC,propylbenzene,120.2,-0.3,kcal/mol,DGS
+C#CC,propyne,40.06,-0.48,kcal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.69,kcal/mol,DGS
+N1CCCC1,pyrrolidine,71.12,-5.47,kcal/mol,DGS
+ClC(Cl)=C(Cl)Cl,tetrachloroethene,165.83,0.05,kcal/mol,DGS
+ClC(Cl)(Cl)Cl,Tetrachloromethane ,153.82,0.1,kcal/mol,DGS
+FC(F)(F)F,tetrafluoromethane,88.0,3.16,kcal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.12,kcal/mol,DGS
+CSCC,thiomethoxyethane,76.163,-1.49,kcal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.76,kcal/mol,DGS
+BrC(Br)Br,Tribromomethane ,252.73,-1.98,kcal/mol,DGS
+ClC(Cl)=CCl,trichloroethene,131.39,-0.44,kcal/mol,DGS
+FC(Cl)(Cl)Cl,trichlorofluoromethane,137.382,0.82,kcal/mol,DGS
+ClC(Cl)Cl,trichloromethane,119.38,-1.07,kcal/mol,DGS
+P(OCC)(OCC)(OCC)=O,triethyl phosphate,182.16,-7.8,kcal/mol,DGS
+N(CC)(CC)CC,triethylamine,101.19,-3.03,kcal/mol,DGS
+FC(F)F,Trifluoromethane ,70.01,0.8,kcal/mol,DGS
+COP(=O)(OC)OC,trimethyl phosphate,140.08,-8.7,kcal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.23,kcal/mol,DGS
+P(OCCC)(OCCC)(OCCC)=O,tripropyl phosphate,224.24,-6.1,kcal/mol,DGS
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.94,-1.73,kCal/mol,DGS
+O=C\C=C\CCC,(E)-2-hexenal,98.14,-3.68,kCal/mol,DGS
+ClC(Cl)(F)C(Cl)(Cl)F,"1,1,2,2-tetrachlorodifluoroethane",203.83,0.82,kCal/mol,DGS
+ClC(F)(F)C(Cl)(F)F,"1,2-dichloro-1,1,2,2-tetrafluoroethane",170.92,2.31,kCal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kCal/mol,DGS
+Clc1cc(Cl)ccc1,"1,3-dichlorobenzene",147.0,-0.98,kCal/mol,DGS
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-2.3,kCal/mol,DGS
+C(C=C)C=C,"1,4-pentadiene",68.12,0.94,kCal/mol,DGS
+BrCCCl,1-bromo-2-chloroethane,143.41,-1.95,kCal/mol,DGS
+Brc1ccccc1CC,1-bromo-2-ethylbenzene,185.06,-1.19,kCal/mol,DGS
+BrCC(C)C,1-bromo-2-methylpropane,137.02,-0.03,kCal/mol,DGS
+ClC(C(F)(F)F)OC(F)F,"1-Chloro-2,2,2-trifluoroethyl difluoromethyl ether ",184.49,0.11,kCal/mol,DGS
+ClCCC,1-chloropropane,78.54,-0.57,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kCal/mol,DGS
+C#CCCCCCCC,1-nonyne,124.23,1.05,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.85,kCal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.16,kCal/mol,DGS
+FC(F)(F)C(F)(F)CO,"2,2,3,3,3-pentafluoropropanol",150.05,-4.15,kCal/mol,DGS
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane",114.23,2.88,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+Clc1c(cccc1Cl)-c1ccccc1,"2,3-dichlorobiphenyl",223.1,-2.45,kCal/mol,DGS
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-2.74,kCal/mol,DGS
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.59,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.71,kCal/mol,DGS
+ClC(C)C,2-chloropropane,78.54,-0.24,kCal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kCal/mol,DGS
+OCC(CC)C,2-methyl-1-butanol,88.15,-4.42,kCal/mol,DGS
+OCC(C)C,2-methyl-1-propanol,74.12,-4.51,kCal/mol,DGS
+CC(=CC)C,2-methyl-2-butene,70.14,1.31,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kCal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.11,1.16,kCal/mol,DGS
+O1CCCC1C,2-methyltetrahydrofuran,86.13,-3.3,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.52,kCal/mol,DGS
+Clc1c(N)c(Cl)c(Cl)nc1C(O)=O,"4-amino-3,5,6-trichloropyridine-2-carboxylic acid ",241.46,-11.96,kCal/mol,DGS
+Brc1ccc(O)cc1,4-bromophenol,173.01,-7.0,kCal/mol,DGS
+Clc1ccc(cc1)C,4-Chlorotoluene,126.59,-1.92,kCal/mol,DGS
+OC(CCC)CCC,4-heptanol,116.2,-4.01,kCal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kCal/mol,DGS
+OC(CC(C)C)C,4-methyl-2-pentanol,102.18,-3.74,kCal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.12,kCal/mol,DGS
+BrC(Cl)(Cl)Cl,bromotrichloromethane,198.27,-0.93,kCal/mol,DGS
+BrC(F)(F)F,bromotrifluoromethane,148.91,1.79,kCal/mol,DGS
+ClCF,chlorofluoromethane,68.48,-0.77,kCal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.49,kCal/mol,DGS
+BrCBr,dibromomethane,173.83,-2.11,kCal/mol,DGS
+ClCCl,dichloromethane,84.93,-1.36,kCal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kCal/mol,DGS
+O(COC)C,dimethoxymethane,76.1,-2.93,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.08,kCal/mol,DGS
+O=CCCCCCC,heptanal,114.19,-2.67,kCal/mol,DGS
+CCCCCCC,heptane,100.2,2.62,kCal/mol,DGS
+ClC(Cl)(Cl)C(Cl)(Cl)Cl,hexachloroethane,236.74,-1.4,kCal/mol,DGS
+Ic1ccccc1,iodobenzene,204.01,-1.73,kCal/mol,DGS
+ICC,iodoethane,155.97,-0.72,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.31,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.41,kCal/mol,DGS
+FC(F)(C(F)(F)F)C(F)(F)F,octafluoropropane,188.02,4.28,kCal/mol,DGS
+CCCCCCCC,octane,114.23,2.89,kCal/mol,DGS
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-2.45,kCal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.4,kCal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kCal/mol,DGS
+CCC,propane,44.1,1.96,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.46,kCal/mol,DGS
+c1ccccc1CCC,propylbenzene,120.2,-0.3,kCal/mol,DGS
+ClC(Cl)=CCl,trichloroethene,131.39,-0.44,kCal/mol,DGS
+c1ccccc1C(C)C,(1-methylethyl)benzene,120.2,-0.3,kCal/mol,DGS
+FC(F)C,"1,1-difluoroethane",66.05,-0.1,kCal/mol,DGS
+Cc1c(c(ccc1)C)C,"1,2,3-trimethylbenzene",120.2,-1.22,kCal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kCal/mol,DGS
+ClC(CCl)C,"1,2-dichloropropane",112.99,-1.27,kCal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kCal/mol,DGS
+c1c(cc(cc1C)C)C,"1,3,5-trimethylbenzene",120.2,-0.9,kCal/mol,DGS
+ClCCCCl,"1,3-dichloropropane",112.99,-1.89,kCal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kCal/mol,DGS
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-2.48,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kCal/mol,DGS
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-2.83,kCal/mol,DGS
+OCCCC,1-butanol,74.12,-4.74,kCal/mol,DGS
+C=CCC,1-butene,56.11,1.38,kCal/mol,DGS
+c1cccc(C)c1CC,1-ethyl-2-methylbenzene,120.2,-1.04,kCal/mol,DGS
+c1cc(ccc1CC)C,1-ethyl-4-methylbenzene,120.2,-0.96,kCal/mol,DGS
+CCc1c2c(ccc1)cccc2,1-ethylnaphthalene,156.23,-2.41,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kCal/mol,DGS
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-2.45,kCal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.47,kCal/mol,DGS
+C=CCCC,1-pentene,70.14,1.66,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.83,kCal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.15,kCal/mol,DGS
+CC(C)(C)CC,"2,2-dimethylbutane",86.18,2.59,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-2.79,kCal/mol,DGS
+O1C(CCC1C)C,"2,5-dimethyltetrahydrofuran",100.16,-2.93,kCal/mol,DGS
+c1c2c(cc(cc2)C)ccc1C,"2,6-dimethylnaphthalene",156.23,-2.64,kCal/mol,DGS
+OC(CC)C,2-butanol,74.12,-4.58,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kCal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kCal/mol,DGS
+OCC(C)C,2-methyl-1-propanol,74.12,-4.52,kCal/mol,DGS
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.45,kCal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.12,-4.52,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kCal/mol,DGS
+OC(CCC)C,2-pentanol,88.15,-4.39,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.53,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.76,kCal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.65,kCal/mol,DGS
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",107.16,-4.84,kCal/mol,DGS
+OCCC(C)C,3-methyl-1-butanol,88.15,-4.44,kCal/mol,DGS
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-3.26,kCal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kCal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kCal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kCal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.96,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.75,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.8,kCal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.87,kCal/mol,DGS
+BrCC,bromoethane,108.97,-0.74,kCal/mol,DGS
+BrC,bromomethane,94.94,-0.82,kCal/mol,DGS
+O=CCCC,butanal,72.11,-3.19,kCal/mol,DGS
+CCCC,butane,58.12,2.08,kCal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.38,kCal/mol,DGS
+NCCCC,butylamine,73.14,-4.26,kCal/mol,DGS
+ClCC,chloroethane,64.51,-0.63,kCal/mol,DGS
+ClC,chloromethane,50.49,-0.55,kCal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.72,kCal/mol,DGS
+O(CCCC)CCCC,dibutyl ether,130.23,-0.83,kCal/mol,DGS
+N(CCCC)CCCC,dibutylamine,129.25,-3.33,kCal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.64,kCal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.07,kCal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kCal/mol,DGS
+CNC,dimethylamine,45.08,-4.29,kCal/mol,DGS
+N(CCC)CCC,dipropylamine,101.19,-3.66,kCal/mol,DGS
+CC,ethane,30.07,1.83,kCal/mol,DGS
+OCC,ethanol,46.07,-5.01,kCal/mol,DGS
+C=C,ethene,28.05,1.27,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kCal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.79,kCal/mol,DGS
+Fc1ccccc1,fluorobenzene,96.1,-0.8,kCal/mol,DGS
+O=C,formaldehyde,30.03,-2.77,kCal/mol,DGS
+C,methane,16.04,2.0,kCal/mol,DGS
+OC,methanol,32.04,-5.11,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kCal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.94,kCal/mol,DGS
+NC,methylamine,31.06,-4.56,kCal/mol,DGS
+O=C(N(C)C)C,"N,N-dimethylacetamide",87.12,-8.54,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kCal/mol,DGS
+CCCCC,pentane,72.15,2.33,kCal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kCal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.42,kCal/mol,DGS
+CCC,propane,44.1,1.96,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.47,kCal/mol,DGS
+C=CC,Propene,42.08,1.27,kCal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kCal/mol,DGS
+NCCC,propylamine,59.11,-4.39,kCal/mol,DGS
+c1ccccc1CCC,propylbenzene,120.2,-0.53,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.49,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.89,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-3.5,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.9,kCal/mol,DGS
+N,Ammonia,17.03,-4.3,kCal/mol,DGS
+N#C,hydrogen cyanide,27.03,-3.2,kCal/mol,DGS
+OC,methanol,32.04,-5.1,kCal/mol,DGS
+NC,methylamine,31.06,-4.6,kCal/mol,DGS
+O,water,18.01,-6.3,kCal/mol,DGS
+O(N(=O)=O)CCC,1-propyl nitrate,105.09,0.063193117,kcal/mol,DGT
+C(C)(CC)ON(=O)=O,2-butyl nitrate,119.12,-0.251147228,kcal/mol,DGT
+O([N+](=O)[O-])CC(C)C,2-methyl-1-propyl nitrate,119.12,-0.201147228,kcal/mol,DGT
+O(N(=O)(=O))C(CCC)C,2-pentylnitrate,133.15,-0.586185468,kcal/mol,DGT
+O(N(=O)(=O))C(C)C,2-propylnitrate,105.09,-0.133221797,kcal/mol,DGT
+C(CCC)ON(=O)=O,butyl nitrate,119.12,0.010181644,kcal/mol,DGT
+O([N+](=O)[O-])CC,Ethyl nitrate,91.07,0.279875717,kcal/mol,DGT
+O([N+](=O)[O-])C,Methyl nitrate,77.04,0.41414914,kcal/mol,DGT
+CSc1ccccc1,(methylthio)benzene,124.21,-2.73,kCal/mol,DGS
+O(C(OCC)C)CC,"1,1-diethoxyethane",118.18,-3.27,kCal/mol,DGS
+OC(CO)CO,"1,2,3-propanetriol",92.09,-9.22,kCal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kCal/mol,DGS
+O(CCOCC)CC,"1,2-diethoxyethane",118.18,-3.53,kCal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.84,kCal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kCal/mol,DGS
+NCCN,"1,2-ethanediamine",60.1,-7.6,kCal/mol,DGS
+OCCO,"1,2-ethanediol",62.07,-7.66,kCal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kCal/mol,DGS
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-2.47,kCal/mol,DGS
+O1COCC1,"1,3-dioxolane",74.08,-4.1,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kCal/mol,DGS
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-2.82,kCal/mol,DGS
+CN1CCN(CC1)C,"1,4-dimethylpiperazine",114.19,-7.58,kCal/mol,DGS
+O1CCOCC1,"1,4-dioxane",88.11,-5.06,kCal/mol,DGS
+OCCCC,1-butanol,74.12,-4.72,kCal/mol,DGS
+O(CCC)CC,1-ethoxypropane,88.15,-1.81,kCal/mol,DGS
+OCCCCCC,1-hexanol,102.18,-4.36,kCal/mol,DGS
+NCCCCCC,1-hexylamine,101.19,-4.03,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kCal/mol,DGS
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-2.37,kCal/mol,DGS
+CN1CCNCC1,1-methylpiperazine,100.17,-7.78,kCal/mol,DGS
+CN1CCCCC1,1-methylpiperidine,99.18,-3.89,kCal/mol,DGS
+CN1CCCC1,1-methylpyrrolidine,85.15,-3.98,kCal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.47,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.83,kCal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.15,kCal/mol,DGS
+CC(C)(C)CC,"2,2-dimethylbutane",86.18,2.59,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+OC(C(C)C)(C)C,"2,3-dimethyl-2-butanol",102.18,-3.91,kCal/mol,DGS
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-2.78,kCal/mol,DGS
+n1cccc(C)c1C,"2,3-dimethylpyridine",107.16,-4.83,kCal/mol,DGS
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-2.74,kCal/mol,DGS
+O1C(CCC1C)C,"2,5-dimethyltetrahydrofuran",100.16,-2.92,kCal/mol,DGS
+c1c2c(cc(cc2)C)ccc1C,"2,6-dimethylnaphthalene",156.23,-2.63,kCal/mol,DGS
+OC(CC)C,2-butanol,74.12,-4.58,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kCal/mol,DGS
+O(CCCC)CCO,2-butoxyethanol,118.18,-6.27,kCal/mol,DGS
+O(CCO)CC,2-ethoxyethanol,90.12,-6.61,kCal/mol,DGS
+n1ccncc1CC,2-ethylpyrazine,108.14,-5.46,kCal/mol,DGS
+n1ccccc1CC,2-ethylpyridine,107.16,-4.33,kCal/mol,DGS
+O=C(CCCCC)C,2-heptanone,114.19,-3.04,kCal/mol,DGS
+O=C(CCCC)C,2-hexanone,100.16,-3.29,kCal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kCal/mol,DGS
+COCCO,2-methoxyethanol,76.1,-6.77,kCal/mol,DGS
+COCCN,2-methoxyethylamine,75.11,-6.55,kCal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.01,kCal/mol,DGS
+OCC(CC)C,2-methyl-1-butanol,88.15,-4.42,kCal/mol,DGS
+OCC(C)C,2-methyl-1-propanol,74.12,-4.52,kCal/mol,DGS
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.43,kCal/mol,DGS
+OC(CCC)(C)C,2-methyl-2-pentanol,102.18,-3.93,kCal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.12,-4.51,kCal/mol,DGS
+OC(C(C)C)CC,2-methyl-3-pentanol,102.18,-3.89,kCal/mol,DGS
+CC(C)CC,2-methylbutane,72.15,2.38,kCal/mol,DGS
+CC(C)CCC,2-methylpentane,86.18,2.52,kCal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.87,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kCal/mol,DGS
+n1ccncc1C,2-methylpyrazine,94.12,-5.52,kCal/mol,DGS
+n1ccccc1C,2-methylpyridine,93.13,-4.63,kCal/mol,DGS
+O1CCCC1C,2-methyltetrahydrofuran,86.13,-3.3,kCal/mol,DGS
+OC(CCC)C,2-pentanol,88.15,-4.39,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.53,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.76,kCal/mol,DGS
+O(CCC)CCO,2-Propoxyethanol,104.15,-6.42,kCal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.65,kCal/mol,DGS
+O(C(C)C)C(=O)CC,2-propyl propanoate,116.16,-2.22,kCal/mol,DGS
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",107.16,-4.84,kCal/mol,DGS
+n1cc(ccc1)CC,3-ethylpyridine,107.16,-4.6,kCal/mol,DGS
+OC(CCC)CC,3-hexanol,102.18,-4.08,kCal/mol,DGS
+COCCCN,3-methoxy-1-propylamine,89.14,-6.93,kCal/mol,DGS
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-3.24,kCal/mol,DGS
+[nH]1cc(c2c1cccc2)C,3-methylindole,131.18,-5.91,kCal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kCal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kCal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kCal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kCal/mol,DGS
+Oc1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)phenol",150.22,-5.92,kCal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kCal/mol,DGS
+Cc1nc[nH]c1,4-methyl-1H-imidazole,82.11,-10.25,kCal/mol,DGS
+OC(CC(C)C)C,4-methyl-2-pentanol,102.18,-3.74,kCal/mol,DGS
+O=C(CC(C)C)C,4-methyl-2-pentanone,100.16,-3.06,kCal/mol,DGS
+CN1CCOCC1,4-methylmorpholine,101.15,-6.34,kCal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.14,kCal/mol,DGS
+C1c2c(-c3c1cccc3)cccc2,9H-fluorene,166.22,-3.44,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.71,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.85,kCal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kCal/mol,DGS
+O(C)c1ccccc1,Anisole,108.14,-1.04,kCal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kCal/mol,DGS
+N1CCC1,azetidine,57.1,-5.56,kCal/mol,DGS
+N1CC1,aziridine,43.07,-5.41,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.87,kCal/mol,DGS
+Sc1ccccc1,benzenethiol,110.18,-2.55,kCal/mol,DGS
+c1ccccc1-c1ccccc1,biphenyl,154.21,-2.64,kCal/mol,DGS
+CCCC,butane,58.12,2.08,kCal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kCal/mol,DGS
+NCCCC,butylamine,73.14,-4.3,kCal/mol,DGS
+C1CCCCC1,cyclohexane,84.16,1.23,kCal/mol,DGS
+OC1CCCCC1,cyclohexanol,100.16,-5.48,kCal/mol,DGS
+C1CCCC1,cyclopentane,70.14,1.2,kCal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.49,kCal/mol,DGS
+C1CC1,cyclopropane,42.08,0.75,kCal/mol,DGS
+O(CCCC)CCCC,dibutyl ether,130.23,-0.83,kCal/mol,DGS
+N(CCCC)CCCC,Dibutylamine,129.25,-3.33,kCal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.64,kCal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.43,kCal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.07,kCal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kCal/mol,DGS
+O(COC)C,dimethoxymethane,76.1,-2.92,kCal/mol,DGS
+CSC,dimethyl sulfide,62.14,-1.54,kCal/mol,DGS
+CNC,dimethylamine,45.08,-4.29,kCal/mol,DGS
+N(CCC)CCC,dipropylamine,101.19,-3.66,kCal/mol,DGS
+CC,ethane,30.07,1.83,kCal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kCal/mol,DGS
+OCC,ethanol,46.07,-5.01,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kCal/mol,DGS
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-2.5,kCal/mol,DGS
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.52,kCal/mol,DGS
+O(C(=O)CC)CC,ethyl propanoate,102.13,-2.8,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kCal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kCal/mol,DGS
+CCCCCC,hexane,86.18,2.49,kCal/mol,DGS
+SC,methanethiol,48.11,-1.24,kCal/mol,DGS
+OC,methanol,32.04,-5.12,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.32,kCal/mol,DGS
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-4.28,kCal/mol,DGS
+O(C(=O)CCC)C,methyl butanoate,102.13,-2.83,kCal/mol,DGS
+COC(=O)CCCC,methyl pentanoate,116.16,-2.57,kCal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kCal/mol,DGS
+NC,methylamine,31.06,-4.56,kCal/mol,DGS
+C1CCCCC1C,methylcyclohexane,98.19,1.71,kCal/mol,DGS
+C1CCCC1C,methylcyclopentane,84.16,1.36,kCal/mol,DGS
+O1CCNCC1,morpholine,87.12,-7.18,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kCal/mol,DGS
+N(CCC)C(N)=N,N-propylguanidine,101.15,-10.92,kCal/mol,DGS
+CCCCC,pentane,72.15,2.33,kCal/mol,DGS
+NCCCCC,pentylamine,87.17,-4.1,kCal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.95,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.62,kCal/mol,DGS
+N1CCNCC1,piperazine,86.14,-7.38,kCal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.11,kCal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.41,kCal/mol,DGS
+CCC,propane,44.1,1.96,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.48,kCal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kCal/mol,DGS
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-2.28,kCal/mol,DGS
+O(C(=O)CC)CCC,propyl propanoate,116.16,-2.46,kCal/mol,DGS
+NCCC,propylamine,59.11,-4.39,kCal/mol,DGS
+c12c3c4ccc1cccc2ccc3ccc4,pyrene,202.26,-4.46,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+N1CCCC1,pyrrolidine,71.12,-5.48,kCal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.47,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.89,kCal/mol,DGS
+N(CC)(CC)CC,triethylamine,101.19,-3.02,kCal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.24,kCal/mol,DGS
+Cl\C=C\Cl,"(E)-1,2-dichloroethene",96.94,-0.76,kcal/mol,FEOH
+C/C=C/CC,(E)-2-pentene,70.14,1.34,kcal/mol,FEOH
+CNC(=O)C,(E)-N-methylacetamide,73.097,-10.0,kcal/mol,FEOH
+CSc1ccccc1,(methylthio)benzene,124.21,-2.73,kcal/mol,FEOH
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.952,-1.17,kcal/mol,FEOH
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide ,73.097,-10.0,kcal/mol,FEOH
+ClC(Cl)(Cl)CCl,"1,1,1,2-tetrachloroethane",167.85,-1.15,kcal/mol,FEOH
+FC(F)(F)C(O)C(F)(F)F,"1,1,1,3,3,3-hexafluoro-2-propanol",168.04,-3.77,kcal/mol,FEOH
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,-0.25,kcal/mol,FEOH
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-4.16,kcal/mol,FEOH
+ClC(F)(F)C(Cl)(Cl)F,"1,1,2-trichloro-1,2,2-trifluoroethane",187.38,1.77,kcal/mol,FEOH
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-1.95,kcal/mol,FEOH
+FC(F)C,"1,1-difluoroethane",66.05,-0.11,kcal/mol,FEOH
+O=C(Nc1ccccc1)N(C)C,"1,1-dimethyl-3-phenylurea",164.21,-9.63,kcal/mol,FEOH
+CN(C)N,"1,1-dimethylhydrazine",60.102,-4.48,kcal/mol,FEOH
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-1.36,kcal/mol,FEOH
+COCCOC,"1,2-dimethoxyethane",90.12,-4.84,kcal/mol,FEOH
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,FEOH
+NCCN,"1,2-ethanediamine",60.102,-9.72,kcal/mol,FEOH
+OCCO,"1,2-ethanediol",62.07,-9.3,kcal/mol,FEOH
+Nc1cc(N)ccc1,"1,3-benzenediamine",108.146,-9.92,kcal/mol,FEOH
+C=CC=C,"1,3-butadiene",54.092,0.61,kcal/mol,FEOH
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kcal/mol,FEOH
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-2.3,kcal/mol,FEOH
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-1.01,kcal/mol,FEOH
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kcal/mol,FEOH
+CN1CCN(CC1)C,"1,4-dimethylpiperazine",114.19,-7.58,kcal/mol,FEOH
+O1CCOCC1,"1,4-dioxane",88.11,-5.05,kcal/mol,FEOH
+BrC(F)C(F)(F)F,"1-Bromo-1,2,2,2-tetrafluoroethane ",180.93,0.52,kcal/mol,FEOH
+BrC(Cl)C(F)(F)F,"1-bromo-1-chloro-2,2,2-trifluoroethane",197.38,-0.13,kcal/mol,FEOH
+BrCCCl,1-bromo-2-chloroethane,143.41,-1.95,kcal/mol,FEOH
+BrCC(C)C,1-bromo-2-methylpropane,137.032,-0.03,kcal/mol,FEOH
+BrCCCC,1-bromobutane,137.02,-0.41,kcal/mol,FEOH
+BrCCCCC,1-bromopentane,151.05,-0.08,kcal/mol,FEOH
+BrCCC,1-bromopropane,122.99,-0.56,kcal/mol,FEOH
+OCCCC,1-butanol,74.12,-4.72,kcal/mol,FEOH
+C=CCC,1-butene,56.11,1.38,kcal/mol,FEOH
+C#CCC,1-butyne,54.09,-0.16,kcal/mol,FEOH
+ClCC(F)(F)F,"1-chloro-2,2,2-trifluoroethane",118.495,0.06,kcal/mol,FEOH
+ClC(C(F)(F)F)OC(F)F,"1-Chloro-2,2,2-trifluoroethyl difluoromethyl ether ",184.49,0.11,kcal/mol,FEOH
+ClCCCCC,1-chloropentane,106.6,0.07,kcal/mol,FEOH
+ClCCC,1-chloropropane,78.54,-0.27,kcal/mol,FEOH
+OCCCCCCC,1-heptanol,116.2,-4.24,kcal/mol,FEOH
+OCCCCCC,1-hexanol,102.18,-4.36,kcal/mol,FEOH
+C=CCCCC,1-hexene,84.16,1.68,kcal/mol,FEOH
+C#CCCCC,1-hexyne,82.15,0.29,kcal/mol,FEOH
+O(CCC)C,1-methoxypropane,74.12,-1.66,kcal/mol,FEOH
+CN1CCNCC1,1-methylpiperazine,100.17,-7.77,kcal/mol,FEOH
+Cn1c(=O)[nH]c(=O)c(c1)C,1-methylthymine,138.13,-10.4,kcal/mol,FEOH
+N(=O)(=O)CCCC,1-nitrobutane,103.12,-3.08,kcal/mol,FEOH
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.34,kcal/mol,FEOH
+OCCCCCCCC,1-octanol,130.23,-4.09,kcal/mol,FEOH
+OCCCCC,1-pentanol,88.15,-4.47,kcal/mol,FEOH
+C=CCCC,1-pentene,70.14,1.66,kcal/mol,FEOH
+C#CCCC,1-pentyne,68.12,0.01,kcal/mol,FEOH
+SCCC,1-propanethiol,76.16,-1.05,kcal/mol,FEOH
+OCCC,1-propanol,60.1,-4.83,kcal/mol,FEOH
+FC(F)(F)CO,"2,2,2-trifluoroethanol",100.046,-4.31,kcal/mol,FEOH
+FC(F)(F)COC=C,"2,2,2-trifluoroethyl vinyl ether",126.08,-0.12,kcal/mol,FEOH
+Clc1c(cccc1Cl)-c1ccccc1Cl,"2,2',3-trichlorobiphenyl",257.55,-1.99,kcal/mol,FEOH
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane",114.23,2.85,kcal/mol,FEOH
+Clc1ccccc1-c1ccccc1Cl,"2,2'-dichlorobiphenyl",223.1,-2.73,kcal/mol,FEOH
+ClC(Cl)=COP(OC)(OC)=O,"2,2-dichloroethenyl dimethyl phosphate",220.976,-6.61,kcal/mol,FEOH
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kcal/mol,FEOH
+Clc1c(cccc1Cl)-c1ccccc1,"2,3-dichlorobiphenyl",223.1,-2.45,kcal/mol,FEOH
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.88,kcal/mol,FEOH
+n1ccc(cc1C)C,"2,4-dimethylpyridine",107.16,-4.86,kcal/mol,FEOH
+n1cc(ccc1C)C,"2,5-dimethylpyridine",107.16,-4.72,kcal/mol,FEOH
+Clc1cccc(Cl)c1C#N,"2,6-dichlorobenzonitrile",172.01,-5.22,kcal/mol,FEOH
+Clc1cccc(Cl)c1C(=S)N,"2,6-Dichlorothiobenzamide ",206.1,-10.81,kcal/mol,FEOH
+n1c(cccc1C)C,"2,6-dimethylpyridine",107.16,-4.6,kcal/mol,FEOH
+BrC(C)C,2-bromopropane,122.99,-0.48,kcal/mol,FEOH
+O=C(CC)C,2-butanone,72.11,-3.64,kcal/mol,FEOH
+Clc1ccccc1C,2-Chloro-1-methylbenzene ,126.59,-1.15,kcal/mol,FEOH
+ClC(CC)C,2-chlorobutane,92.57,0.07,kcal/mol,FEOH
+ClC(C)CCC,2-chloropentane,106.6,0.07,kcal/mol,FEOH
+ClC(C)C,2-chloropropane,78.54,-0.25,kcal/mol,FEOH
+n1ccncc1CC,2-ethylpyrazine,108.14,-5.51,kcal/mol,FEOH
+O=C(CCCCC)C,2-heptanone,114.19,-3.04,kcal/mol,FEOH
+O=C(CCCC)C,2-hexanone,100.16,-3.29,kcal/mol,FEOH
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kcal/mol,FEOH
+COCCO,2-methoxyethanol,76.1,-6.77,kcal/mol,FEOH
+COCCN,2-methoxyethylamine ,75.11,-6.55,kcal/mol,FEOH
+COC(C)C,2-methoxypropane,74.12,-2.01,kcal/mol,FEOH
+Cc1c(cccc1)N(=O)=O,2-methyl-1-nitrobenzene,135.125,-3.59,kcal/mol,FEOH
+OC(C)(C)C,2-methyl-2-propanol,74.124,-4.51,kcal/mol,FEOH
+Nc1ccccc1C,2-methylaniline,107.16,-5.56,kcal/mol,FEOH
+CC(C)CCC,2-methylpentane,86.18,2.52,kcal/mol,FEOH
+Oc1ccccc1C,2-methylphenol,108.14,-5.87,kcal/mol,FEOH
+CC(C)C,2-methylpropane,58.12,2.32,kcal/mol,FEOH
+C(C)(C)=C,2-methylpropene,56.11,1.16,kcal/mol,FEOH
+n1ccncc1C,2-methylpyrazine,94.12,-5.57,kcal/mol,FEOH
+n1ccccc1C,2-methylpyridine,93.13,-4.63,kcal/mol,FEOH
+N(=O)(=O)C(C)C,2-nitropropane,89.09,-3.14,kcal/mol,FEOH
+CC(=O)CCCCCC,2-octanone,128.22,-2.88,kcal/mol,FEOH
+O=C(CCC)C,2-pentanone,86.13,-3.53,kcal/mol,FEOH
+OC(C)C,2-propanol,60.1,-4.76,kcal/mol,FEOH
+OCC=C,2-propen-1-ol,58.08,-5.08,kcal/mol,FEOH
+O=C(C(C)(C)C)C,"3,3-dimethyl-2-butanone ",100.16,-2.89,kcal/mol,FEOH
+n1cc(C)c(cc1)C,"3,4-dimethylpyridine",107.16,-5.22,kcal/mol,FEOH
+Brc1c(c(cc(c1)C#N)Br)O,"3,5-dibromo-4-hydroxybenzonitrile",276.92,-9.0,kcal/mol,FEOH
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",107.16,-4.84,kcal/mol,FEOH
+BrCC=C,3-bromo-1-propene,120.989,-0.86,kcal/mol,FEOH
+ClCC=C,3-chloro-1-propene,76.53,-0.57,kcal/mol,FEOH
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.51,kcal/mol,FEOH
+Nc1cc(ccc1)C,3-methylaniline,107.16,-5.67,kcal/mol,FEOH
+Oc1cc(ccc1)C,3-methylphenol,108.14,-5.49,kcal/mol,FEOH
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kcal/mol,FEOH
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,FEOH
+Clc1c(N)c(Cl)c(Cl)nc1C(O)=O,"4-amino-3,5,6-trichloropyridine-2-carboxylic acid ",241.46,-11.96,kcal/mol,FEOH
+Brc1ccc(O)cc1,4-bromophenol,173.01,-7.13,kcal/mol,FEOH
+Brc1ccc(cc1)C,4-bromotoluene,171.049,-1.39,kcal/mol,FEOH
+n1ccc(cc1)CC,4-ethylpyridine,107.16,-4.74,kcal/mol,FEOH
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kcal/mol,FEOH
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-10.48,kcal/mol,FEOH
+Nc1ccc(cc1)C,4-methylaniline,107.16,-5.55,kcal/mol,FEOH
+CN1CCOCC1,4-methylmorpholine,101.15,-6.34,kcal/mol,FEOH
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.14,kcal/mol,FEOH
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.94,kcal/mol,FEOH
+O=C(CCCC)CCCC,5-nonanone,142.24,-2.67,kcal/mol,FEOH
+Cn1c2ncnc(c2nc1)N,9-methyladenine,149.16,-13.6,kcal/mol,FEOH
+O=CC,acetaldehyde,44.054,-3.5,kcal/mol,FEOH
+O=C(N)C,acetamide,59.07,-9.71,kcal/mol,FEOH
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,FEOH
+O=C(C)C,acetone,58.08,-3.85,kcal/mol,FEOH
+N#CC,acetonitrile,41.05,-3.89,kcal/mol,FEOH
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kcal/mol,FEOH
+N,Ammonia,17.03,-4.29,kcal/mol,FEOH
+Nc1ccccc1,aniline,93.13,-5.49,kcal/mol,FEOH
+O(C)c1ccccc1,anisole,108.14,-2.45,kcal/mol,FEOH
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kcal/mol,FEOH
+N1CCC1,azetidine,57.1,-5.56,kcal/mol,FEOH
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kcal/mol,FEOH
+O=C(N)c1ccccc1,benzamide,121.14,-10.9,kcal/mol,FEOH
+c1ccccc1,benzene,78.11,-0.87,kcal/mol,FEOH
+Sc1ccccc1,benzenethiol,110.18,-2.55,kcal/mol,FEOH
+N#Cc1ccccc1,benzonitrile,103.12,-4.1,kcal/mol,FEOH
+ClCCSCCCl,bis-(2-chloroethyl) sulfide,159.08,-3.92,kcal/mol,FEOH
+Brc1ccccc1,bromobenzene,157.01,-1.46,kcal/mol,FEOH
+BrCC,bromoethane,108.97,-0.7,kcal/mol,FEOH
+BrC,bromomethane,94.94,-0.82,kcal/mol,FEOH
+BrC(Cl)(Cl)Cl,bromotrichloromethane,198.27,-0.93,kcal/mol,FEOH
+BrC(F)(F)F,bromotrifluoromethane,148.91,1.79,kcal/mol,FEOH
+O=CCCC,butanal,72.11,-3.18,kcal/mol,FEOH
+CCCC,butane,58.12,2.08,kcal/mol,FEOH
+N#CCCC,Butanenitrile,69.11,-3.64,kcal/mol,FEOH
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kcal/mol,FEOH
+C=CC#C,butenyne,56.108,0.04,kcal/mol,FEOH
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.55,kcal/mol,FEOH
+NCCCC,butylamine,73.14,-4.29,kcal/mol,FEOH
+Clc1ccccc1,chlorobenzene,112.56,-1.12,kcal/mol,FEOH
+ClC(F)F,chlorodifluoromethane,86.47,-0.5,kcal/mol,FEOH
+ClCC,chloroethane,64.51,-0.63,kcal/mol,FEOH
+ClC=C,chloroethene,62.5,-0.59,kcal/mol,FEOH
+ClCF,chlorofluoromethane,68.484,-0.77,kcal/mol,FEOH
+ClC,chloromethane,50.49,-0.56,kcal/mol,FEOH
+ClC(F)(F)C(F)(F)F,chloropentafluoroethane,154.47,2.86,kcal/mol,FEOH
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,1.58,kcal/mol,FEOH
+C1CCCCC1,cyclohexane,84.16,1.23,kcal/mol,FEOH
+C1CCCC1,cyclopentane,70.14,1.2,kcal/mol,FEOH
+OC1CCCC1,cyclopentanol,86.13,-5.49,kcal/mol,FEOH
+O=C1CCCC1,cyclopentanone,84.12,-4.68,kcal/mol,FEOH
+C1CC=CC1,cyclopentene,68.12,0.56,kcal/mol,FEOH
+C1CC1,cyclopropane,42.08,0.75,kcal/mol,FEOH
+BrCBr,dibromomethane,173.83,-2.11,kcal/mol,FEOH
+ClC(Cl)(F)F,dichlorodifluoromethane,120.91,1.69,kcal/mol,FEOH
+ClCCl,dichloromethane,84.93,-1.36,kcal/mol,FEOH
+N(=O)(=O)c1ccc(cc1)P(=S)(OCC)OCC,diethyl 4-nitrophenyl thiophosphonate,275.26,-6.27,kcal/mol,FEOH
+S(SCC)CC,diethyl disulfide,122.26,-1.63,kcal/mol,FEOH
+O(CC)CC,diethyl ether,74.12,-1.76,kcal/mol,FEOH
+C(C)OOCC,diethyl peroxide,90.124,-5.32,kcal/mol,FEOH
+S(CC)CC,diethyl sulfide,90.19,-1.43,kcal/mol,FEOH
+N(CC)CC,diethylamine,73.14,-4.07,kcal/mol,FEOH
+[H][H],dihydrogen,2.02,2.33,kcal/mol,FEOH
+O(C(C)C)C(C)C,diisopropyl ether,102.178,-0.53,kcal/mol,FEOH
+CSSC,dimethyl disulfide,94.2,-1.83,kcal/mol,FEOH
+COOC,dimethyl peroxide,62.07,-5.28,kcal/mol,FEOH
+CSC,dimethyl sulfide,62.14,-1.54,kcal/mol,FEOH
+CNC,dimethylamine,45.08,-4.29,kcal/mol,FEOH
+S(CCC)CCC,dipropyl sulfide,118.24,-1.27,kcal/mol,FEOH
+N(CCC)CCC,dipropylamine,101.19,-3.66,kcal/mol,FEOH
+CC,ethane,30.07,1.83,kcal/mol,FEOH
+CC,ethane,30.07,1.27,kcal/mol,FEOH
+SCC,ethanethiol,62.14,-1.3,kcal/mol,FEOH
+OCC,ethanol,46.07,-5.01,kcal/mol,FEOH
+S=P(Oc1ccc(cc1)C#N)(OCC)c1ccccc1,ethyl 4-cyanophenyl phenylthiophosphonate,303.32,-5.1,kcal/mol,FEOH
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kcal/mol,FEOH
+O(CC)C=O,ethyl formate,74.081,-2.65,kcal/mol,FEOH
+O(CC)c1ccccc1,ethyl phenyl ether,122.17,-2.22,kcal/mol,FEOH
+NCC,ethylamine,45.08,-4.5,kcal/mol,FEOH
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kcal/mol,FEOH
+C#C,ethyne,26.04,-0.01,kcal/mol,FEOH
+Fc1ccccc1,fluorobenzene,96.1,-0.78,kcal/mol,FEOH
+FC,fluoromethane,34.03,-0.22,kcal/mol,FEOH
+CCCCCCC,heptane,100.205,2.62,kcal/mol,FEOH
+ClC(Cl)(Cl)C(Cl)(Cl)Cl,hexachloroethane,236.74,-1.4,kcal/mol,FEOH
+FC(F)(F)C(F)(F)F,hexafluoroethane,138.01,3.94,kcal/mol,FEOH
+CCCCCC,hexane,86.18,2.49,kcal/mol,FEOH
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kcal/mol,FEOH
+NN,hydrazine,32.048,-6.26,kcal/mol,FEOH
+OO,hydrogen peroxide,34.01,-8.58,kcal/mol,FEOH
+S,hydrogen sulfide,34.08,-0.7,kcal/mol,FEOH
+C,methane,16.04,2.0,kcal/mol,FEOH
+SC,methanethiol,48.11,-1.24,kcal/mol,FEOH
+OC,methanol,32.04,-5.11,kcal/mol,FEOH
+COC,methoxymethane,46.07,-1.92,kcal/mol,FEOH
+O(C(=O)C)C,methyl acetate,74.08,-3.32,kcal/mol,FEOH
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-3.91,kcal/mol,FEOH
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.83,kcal/mol,FEOH
+O(C=O)C,methyl formate,60.05,-2.78,kcal/mol,FEOH
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.49,kcal/mol,FEOH
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-2.04,kcal/mol,FEOH
+COC(=O)CCCC,methyl pentanoate,116.16,-2.57,kcal/mol,FEOH
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kcal/mol,FEOH
+NC,methylamine,31.06,-4.56,kcal/mol,FEOH
+C1CCCCC1C,methylcyclohexane,98.19,1.71,kcal/mol,FEOH
+CNN,methylhydrazine,46.075,-5.31,kcal/mol,FEOH
+O1CCNCC1,morpholine,87.12,-7.17,kcal/mol,FEOH
+N(C)(C)c1ccccc1,"N,N-dimethylaniline",121.18,-3.58,kcal/mol,FEOH
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kcal/mol,FEOH
+N(CC)c1ccccc1,N-ethylaniline,121.18,-4.62,kcal/mol,FEOH
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.12,kcal/mol,FEOH
+N(=O)(=O)CC,nitroethane,75.07,-3.71,kcal/mol,FEOH
+N(=O)(=O)C,nitromethane,61.04,-3.95,kcal/mol,FEOH
+N(C)c1ccccc1,N-methylaniline,107.16,-4.68,kcal/mol,FEOH
+Clc1cc(Cl)ccc1OP(=S)(OCC)OCC,"O-(2,4-dichlorophenyl) O,O-diethyl  phosphorothioate",313.153,-3.86,kcal/mol,FEOH
+Brc1cc(Cl)c(OP(=S)(OC)OC)cc1Cl,"O-(4-Bromo-2,5-dichlorophenyl) O,O-dimethyl phosphorothioate",364.007,-5.7,kcal/mol,FEOH
+S(C)c1ccc(OP(=S)(OC)OC)cc1C,"O,O-Dimethyl O-(3-methyl-4-methylthiophenyl) thiophosphate",278.33,-6.92,kcal/mol,FEOH
+Clc1cc(Cl)c(Cl)cc1OP(=S)(OC)OC,"O,O-dimethyl O-2,4,5-trichlorophenyl thiophosphate",321.545,-5.06,kcal/mol,FEOH
+COP(=S)(Oc1ccc(cc1)N(=O)=O)OC,"O,O-dimethyl O-4-nitrophenyl thiophosphate",263.21,-7.62,kcal/mol,FEOH
+ClC1CCC2CCC12OP(OC)(OC)=O,"O,O-Dimethyl O-5-(4-chloro)bicyclo[3.2.0]heptyl phosphate ",254.65,-7.28,kcal/mol,FEOH
+FC(F)(C(F)(F)F)C(F)(F)F,octafluoropropane,188.02,4.28,kcal/mol,FEOH
+O=CCCCCCCC,octanal,128.22,-2.29,kcal/mol,FEOH
+CCCCCCCC,octane,114.23,2.89,kcal/mol,FEOH
+Brc1cc(Cl)c(OP(SCCC)(OCC)=O)cc1,O-ethyl O-4-bromo-2-chlorophenyl S-propyl phosphorothioate,371.639,-4.09,kcal/mol,FEOH
+O=CCCCC,pentanal,86.13,-3.03,kcal/mol,FEOH
+CCCCC,pentane,72.15,2.33,kcal/mol,FEOH
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kcal/mol,FEOH
+C(=O)(C)OCCCCC,pentyl acetate ,130.19,-2.45,kcal/mol,FEOH
+NCCCCC,pentylamine,87.17,-4.1,kcal/mol,FEOH
+Oc1ccccc1,phenol,94.11,-6.62,kcal/mol,FEOH
+P,phosphine,34.0,0.6,kcal/mol,FEOH
+N1CCNCC1,piperazine,86.14,-7.4,kcal/mol,FEOH
+N1CCCCC1,piperidine,85.15,-5.11,kcal/mol,FEOH
+O=CCC,propanal,58.08,-3.44,kcal/mol,FEOH
+CCC,propane,44.1,1.96,kcal/mol,FEOH
+N#CCC,propanenitrile,55.08,-3.85,kcal/mol,FEOH
+OC(=O)CC,propanoic acid,74.08,-6.47,kcal/mol,FEOH
+C=CC,Propene,42.08,1.27,kcal/mol,FEOH
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kcal/mol,FEOH
+NCCC,propylamine,59.11,-4.39,kcal/mol,FEOH
+C#CC,propyne,40.06,-0.31,kcal/mol,FEOH
+n1ccccc1,pyridine,79.1,-4.7,kcal/mol,FEOH
+N1CCCC1,pyrrolidine,71.12,-5.48,kcal/mol,FEOH
+ClC(Cl)=C(Cl)Cl,tetrachloroethene,165.83,0.05,kcal/mol,FEOH
+FC(F)(F)F,tetrafluoromethane,88.0,3.16,kcal/mol,FEOH
+O1CCCC1,tetrahydrofuran,72.11,-3.47,kcal/mol,FEOH
+O1CCCCC1,tetrahydropyran,86.13,-3.12,kcal/mol,FEOH
+s1cccc1,thiophene,84.14,-1.42,kcal/mol,FEOH
+c1ccccc1C,toluene,92.14,-0.89,kcal/mol,FEOH
+BrC(Br)Br,tribromomethane,252.73,-1.98,kcal/mol,FEOH
+ClC(Cl)=CCl,trichloroethene,131.39,-0.39,kcal/mol,FEOH
+FC(Cl)(Cl)Cl,trichlorofluoromethane,137.382,0.82,kcal/mol,FEOH
+ClC(Cl)Cl,trichloromethane,119.38,-1.07,kcal/mol,FEOH
+P(OCC)(OCC)(OCC)=O,triethyl phosphate,180.145,-7.8,kcal/mol,FEOH
+COP(=O)(OC)OC,trimethyl phosphate,140.08,-8.7,kcal/mol,FEOH
+N(C)(C)C,trimethylamine,59.11,-3.23,kcal/mol,FEOH
+P(OCCC)(OCCC)(OCCC)=O,tripropyl phosphate,224.24,-6.1,kcal/mol,FEOH
+O=C(N)N,urea,60.06,-13.8,kcal/mol,FEOH
+O,water,18.01,-6.31,kcal/mol,FEOH
+c1ccccc1C(C)(C)C,"(1,1-dimethylethyl)benzene",134.22,-0.44,kCal/mol,DGS
+c1ccccc1C(C)C,(1-methylethyl)benzene,120.2,-0.3,kCal/mol,DGS
+O=C\C=C\C=C\C,"(E),(E)-2,4-hexadienal",110.11,-4.63,kCal/mol,DGS
+O=C\C=C\C,(E)-2-butenal,70.09,-4.23,kCal/mol,DGS
+C/C=C/CC,(E)-2-pentene,70.14,1.93,kCal/mol,DGS
+CSc1ccccc1,(methylthio)benzene,124.21,-2.73,kCal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kCal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kCal/mol,DGS
+OCCO,"1,2-ethanediol",62.07,-9.6,kCal/mol,DGS
+C=CC=C,"1,3-butadiene",54.09,0.6,kCal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kCal/mol,DGS
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-2.47,kCal/mol,DGS
+O1COCC1,"1,3-dioxolane",74.08,-4.1,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kCal/mol,DGS
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-2.82,kCal/mol,DGS
+O1CCOCC1,"1,4-dioxane",88.11,-5.05,kCal/mol,DGS
+C(C=C)C=C,"1,4-pentadiene",68.12,0.94,kCal/mol,DGS
+OCCCC,1-butanol,74.12,-4.72,kCal/mol,DGS
+C=CCC,1-butene,56.11,1.38,kCal/mol,DGS
+C#CCC,1-butyne,54.09,-0.16,kCal/mol,DGS
+O(CCC)CC,1-ethoxypropane,88.15,-1.81,kCal/mol,DGS
+OCCCCCC,1-hexanol,102.18,-4.36,kCal/mol,DGS
+C=CCCCC,1-hexene,84.16,1.68,kCal/mol,DGS
+NCCCCCC,1-hexylamine,101.19,-4.03,kCal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.29,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kCal/mol,DGS
+Cn1c(=O)cccc1,1-methyl-2(1h)-pyridone,95.1,-10.0,kCal/mol,DGS
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-2.37,kCal/mol,DGS
+CN1CCCCC1,1-methylpiperidine,99.18,-3.89,kCal/mol,DGS
+CN1CCCC1,1-methylpyrrolidine,85.15,-3.98,kCal/mol,DGS
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.34,kCal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.47,kCal/mol,DGS
+C=CCCC,1-pentene,70.14,1.4,kCal/mol,DGS
+C#CCCC,1-pentyne,68.12,0.01,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.83,kCal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.15,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+OC(C(C)C)(C)C,"2,3-dimethyl-2-butanol",102.18,-3.91,kCal/mol,DGS
+C(C(C)C)(C)C,"2,3-dimethylbutane",86.18,2.59,kCal/mol,DGS
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-2.78,kCal/mol,DGS
+n1cccc(C)c1C,"2,3-dimethylpyridine",107.16,-4.83,kCal/mol,DGS
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-2.74,kCal/mol,DGS
+O1C(CCC1C)C,"2,5-dimethyltetrahydrofuran",100.16,-2.92,kCal/mol,DGS
+n1c(cccc1C)C,"2,6-dimethylpyridine",108.14,-4.6,kCal/mol,DGS
+n1c(cncc1C(C)(C)C)C(C)(C)C,"2,6-di-tert-Butylpyridine",192.31,-0.41,kCal/mol,DGS
+c1c2cc(ccc2ccc1C)C,"2,7-dimethylnaphthalene",156.23,-2.63,kCal/mol,DGS
+OC(CC)C,2-butanol,74.12,-4.58,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kCal/mol,DGS
+O(C)c1nccnc1CC,2-ethyl-3-methoxypyrazine,138.17,-4.4,kCal/mol,DGS
+n1ccncc1CC,2-ethylpyrazine,108.14,-5.46,kCal/mol,DGS
+n1ccccc1CC,2-ethylpyridine,107.16,-4.33,kCal/mol,DGS
+O=C(CCCCC)C,2-heptanone,114.19,-3.04,kCal/mol,DGS
+O=C(CCCC)C,2-hexanone,100.16,-3.29,kCal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kCal/mol,DGS
+COCCO,2-methoxyethanol,76.1,-6.8,kCal/mol,DGS
+COCCN,2-methoxyethylamine,75.11,-6.6,kCal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.01,kCal/mol,DGS
+C(C=C)(C)=C,"2-methyl-1,3-butadiene",68.12,0.68,kCal/mol,DGS
+OCC(C)C,2-methyl-1-propanol,74.12,-4.52,kCal/mol,DGS
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.43,kCal/mol,DGS
+CC(=CC)C,2-methyl-2-butene,70.14,1.31,kCal/mol,DGS
+OC(CCC)(C)C,2-methyl-2-pentanol,102.18,-3.93,kCal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.12,-4.51,kCal/mol,DGS
+OC(C(C)C)CC,2-methyl-3-pentanol,102.18,-3.89,kCal/mol,DGS
+CC(C)CC,2-methylbutane,72.15,2.38,kCal/mol,DGS
+CC(C)CCC,2-methylpentane,86.18,2.52,kCal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.87,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kCal/mol,DGS
+n1ccncc1C,2-methylpyrazine,94.12,-5.52,kCal/mol,DGS
+n1ccccc1C,2-methylpyridine,93.13,-4.63,kCal/mol,DGS
+O1CCCC1C,2-methyltetrahydrofuran,86.13,-3.3,kCal/mol,DGS
+N(=O)(=O)C(C)C,2-nitropropane,89.09,-3.14,kCal/mol,DGS
+OC(CCC)C,2-pentanol,88.15,-4.39,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.53,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.76,kCal/mol,DGS
+OCC=C,2-propen-1-ol,58.08,-4.8,kCal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.65,kCal/mol,DGS
+O(C(C)C)C(=O)CC,2-propyl propanoate,116.16,-2.22,kCal/mol,DGS
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",107.16,-4.84,kCal/mol,DGS
+n1cc(ccc1)CC,3-ethylpyridine,107.16,-4.6,kCal/mol,DGS
+OC(CCC)CC,3-hexanol,102.18,-4.08,kCal/mol,DGS
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.5,kCal/mol,DGS
+Oc1cc(ccc1)C#N,3-Hydroxybenzonitrile ,119.12,-9.67,kCal/mol,DGS
+OCCC(C)C,3-methyl-1-butanol,88.15,-4.42,kCal/mol,DGS
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-3.24,kCal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kCal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kCal/mol,DGS
+N(=O)(=O)c1cc(ccc1)O,3-nitrophenol,139.11,-9.63,kCal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kCal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kCal/mol,DGS
+Oc1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)phenol",150.22,-5.92,kCal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kCal/mol,DGS
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-10.48,kCal/mol,DGS
+Oc1ccc(cc1)C#N,4-Hydroxybenzonitrile ,119.12,-10.17,kCal/mol,DGS
+OC(CC(C)C)C,4-methyl-2-pentanol,102.18,-3.74,kCal/mol,DGS
+O=C(CC(C)C)C,4-methyl-2-pentanone,100.16,-3.06,kCal/mol,DGS
+CN1CCOCC1,4-methylmorpholine,101.15,-6.34,kCal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.14,kCal/mol,DGS
+N(=O)(=O)c1ccc(cc1)O,4-nitrophenol,139.11,-10.65,kCal/mol,DGS
+C1c2c(-c3c1cccc3)cccc2,9H-fluorene,166.22,-3.44,kCal/mol,DGS
+C1=Cc2c3c1cccc3ccc2,acenaphthylene,152.2,-3.15,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-3.5,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.71,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.85,kCal/mol,DGS
+N#CC,acetonitrile,41.05,-3.89,kCal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kCal/mol,DGS
+N,Ammonia,17.03,-4.31,kCal/mol,DGS
+Nc1ccccc1,aniline,93.13,-4.9,kCal/mol,DGS
+O(C)c1ccccc1,anisole,108.14,-1.04,kCal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kCal/mol,DGS
+N1CCC1,azetidine,57.1,-5.56,kCal/mol,DGS
+N1CC1,aziridine,43.07,-5.42,kCal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.87,kCal/mol,DGS
+Sc1ccccc1,benzenethiol,110.18,-2.55,kCal/mol,DGS
+c1ccccc1-c1ccccc1,biphenyl,154.21,-2.64,kCal/mol,DGS
+O=CCCC,butanal,72.11,-3.18,kCal/mol,DGS
+CCCC,butane,58.12,2.08,kCal/mol,DGS
+N#CCCC,Butanenitrile,69.11,-3.64,kCal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kCal/mol,DGS
+C=CC#C,butenyne,52.08,0.04,kCal/mol,DGS
+NCCCC,butylamine,73.14,-4.29,kCal/mol,DGS
+C1CCCCC1,cyclohexane,84.16,1.23,kCal/mol,DGS
+OC1CCCCC1,cyclohexanol,100.16,-5.48,kCal/mol,DGS
+C1CCCC1,cyclopentane,70.14,1.2,kCal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.49,kCal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.56,kCal/mol,DGS
+C1CC1,cyclopropane,42.08,0.75,kCal/mol,DGS
+O(CCCC)CCCC,dibutyl ether,130.23,-0.83,kCal/mol,DGS
+N(CCCC)CCCC,Dibutylamine,129.25,-3.33,kCal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.63,kCal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.43,kCal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.07,kCal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kCal/mol,DGS
+CSC,dimethyl sulfide,62.14,-1.54,kCal/mol,DGS
+CNC,dimethylamine,45.08,-4.29,kCal/mol,DGS
+N(CCC)CCC,dipropylamine,101.19,-3.66,kCal/mol,DGS
+CC,ethane,30.07,1.83,kCal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kCal/mol,DGS
+OCC,ethanol,46.07,-5.01,kCal/mol,DGS
+C=C,ethene,28.05,1.27,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kCal/mol,DGS
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-2.5,kCal/mol,DGS
+O(CC)C=O,ethyl formate,74.08,-2.65,kCal/mol,DGS
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.52,kCal/mol,DGS
+O(C(=O)CC)CC,ethyl propanoate,102.13,-2.8,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kCal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kCal/mol,DGS
+C#C,ethyne,26.04,-0.01,kCal/mol,DGS
+CCCCCCC,heptane,100.2,2.62,kCal/mol,DGS
+O=CCCCCC,hexanal,100.16,-2.81,kCal/mol,DGS
+CCCCCC,hexane,86.18,2.49,kCal/mol,DGS
+C,methane,16.04,1.91,kCal/mol,DGS
+SC,methanethiol,48.11,-1.24,kCal/mol,DGS
+OC,methanol,32.04,-5.11,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.32,kCal/mol,DGS
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-4.28,kCal/mol,DGS
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.83,kCal/mol,DGS
+COC(=O)CCCC,methyl pentanoate,116.16,-2.57,kCal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kCal/mol,DGS
+NC,methylamine,31.06,-4.56,kCal/mol,DGS
+C1CCCCC1C,methylcyclohexane,98.19,1.71,kCal/mol,DGS
+C1CCCC1C,methylcyclopentane,84.16,1.6,kCal/mol,DGS
+O1CCNCC1,morpholine,87.12,-7.17,kCal/mol,DGS
+O=C(N(C)C)C,"N,N-dimethylacetamide",87.12,-8.5,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kCal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.12,kCal/mol,DGS
+N(=O)(=O)CC,nitroethane,75.07,-3.71,kCal/mol,DGS
+O=C(NC)C,N-methylacetamide,73.1,-10.08,kCal/mol,DGS
+O=CNC,N-methylformamide,59.07,-10.0,kCal/mol,DGS
+CCCCCCCC,octane,114.23,2.89,kCal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.03,kCal/mol,DGS
+CCCCC,pentane,72.15,2.33,kCal/mol,DGS
+NCCCCC,pentylamine,87.17,-4.1,kCal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.95,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.62,kCal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.11,kCal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kCal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.41,kCal/mol,DGS
+CCC,propane,44.1,1.96,kCal/mol,DGS
+N#CCC,propanenitrile,55.08,-3.85,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.48,kCal/mol,DGS
+C=CC,Propene,42.08,1.27,kCal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kCal/mol,DGS
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-2.28,kCal/mol,DGS
+O(C(=O)CC)CCC,propyl propanoate,116.16,-2.45,kCal/mol,DGS
+NCCC,propylamine,59.11,-4.39,kCal/mol,DGS
+C#CC,propyne,40.06,-0.31,kCal/mol,DGS
+c12c3c4ccc1cccc2ccc3ccc4,pyrene,202.26,-4.46,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+N1CCCC1,pyrrolidine,71.12,-5.48,kCal/mol,DGS
+O1CCCC1,tetrahydrofuran,72.11,-3.47,kCal/mol,DGS
+O1CCCCC1,tetrahydropyran,86.13,-3.12,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.89,kCal/mol,DGS
+N(CC)(CC)CC,triethylamine,101.19,1.93,kCal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,1.93,kCal/mol,DGS
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-4.2,kCal/mol,DGS
+C=CC=C,"1,3-butadiene",54.09,0.6,kCal/mol,DGS
+O=C1C=CC(=O)C=C1,"1,4-benzoquinone",108.1,-6.5,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kCal/mol,DGS
+BrCCCCC,1-bromopentane,151.05,-0.1,kCal/mol,DGS
+ClCCCCC,1-chloropentane,106.6,-0.1,kCal/mol,DGS
+C=CCCC,1-pentene,70.14,1.7,kCal/mol,DGS
+SCCC,1-Propanethiol,76.16,-1.1,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.9,kCal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.9,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.3,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.5,kCal/mol,DGS
+[nH]1cc(c2c1cccc2)C,3-methylindole,131.18,-5.9,kCal/mol,DGS
+Cc1nc[nH]c1,4-methyl-1H-imidazole,82.11,-10.3,kCal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.1,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.7,kCal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.5,kCal/mol,DGS
+O=C(N)c1ccccc1,benzamide,121.14,-11.0,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.9,kCal/mol,DGS
+N#Cc1ccccc1,benzonitrile,103.12,-4.2,kCal/mol,DGS
+c1ccccc1-c1ccccc1,biphenyl,154.21,-2.7,kCal/mol,DGS
+CCCC,butane,58.12,2.1,kCal/mol,DGS
+C1CCCC1,cyclopentane,70.14,1.2,kCal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.6,kCal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.1,kCal/mol,DGS
+OCC,ethanol,46.07,-5.0,kCal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kCal/mol,DGS
+Fc1ccccc1,fluorobenzene,96.1,-0.8,kCal/mol,DGS
+C1Cc2c(C1)cccc2,indane,118.18,-1.5,kCal/mol,DGS
+C,methane,16.04,2.0,kCal/mol,DGS
+SC,methanethiol,48.11,-1.2,kCal/mol,DGS
+OC,methanol,32.04,-5.1,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.4,kCal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.1,kCal/mol,DGS
+CCCCC,pentane,72.15,2.3,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kCal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.4,kCal/mol,DGS
+CCC,propane,44.1,2.0,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+[nH]1cccc1,pyrrole,67.09,-4.8,kCal/mol,DGS
+CSCC,thiomethoxyethane,76.16,-1.5,kCal/mol,DGS
+s1cccc1,thiophene,84.14,-1.4,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kCal/mol,DGS
+P(OCC)(OCC)(OCC)=O,triethyl phosphate,182.16,-7.5,kCal/mol,DGS
+N,Ammonia,17.03,-4.31,kCal/mol,DGS
+NC,methylamine,31.06,-4.57,kCal/mol,DGS
+O,water,18.01,-6.32,kCal/mol,DGS
+c1ccccc1C(C)C,(1-methylethyl)benzene,120.2,-0.3,kcal/mol,DGS
+Cc1c(c(ccc1)C)C,"1,2,3-trimethylbenzene",120.2,-1.22,kcal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kcal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,DGS
+c1c(cc(cc1C)C)C,"1,3,5-trimethylbenzene",120.2,-0.9,kcal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kcal/mol,DGS
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-2.48,kcal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kcal/mol,DGS
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-2.83,kcal/mol,DGS
+OCCCC,1-butanol,74.12,-4.74,kcal/mol,DGS
+C=CCC,1-butene,56.11,1.38,kcal/mol,DGS
+c1cccc(C)c1CC,1-ethyl-2-methylbenzene,120.195,-1.04,kcal/mol,DGS
+CCc1c2c(ccc1)cccc2,1-ethylnaphthalene,156.23,-2.41,kcal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kcal/mol,DGS
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-2.45,kcal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.47,kcal/mol,DGS
+C=CCCC,1-pentene,70.14,1.66,kcal/mol,DGS
+OCCC,1-propanol,60.1,-4.83,kcal/mol,DGS
+O(CCC)CCC,1-propoxypropane,102.18,-1.15,kcal/mol,DGS
+CC(C)(C)CC,"2,2-dimethylbutane ",86.18,2.59,kcal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kcal/mol,DGS
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-2.79,kcal/mol,DGS
+c1c2c(cc(cc2)C)ccc1C,"2,6-dimethylnaphthalene",156.23,-2.64,kcal/mol,DGS
+OC(CC)C,2-butanol,74.12,-4.58,kcal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kcal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.01,kcal/mol,DGS
+OCC(C)C,2-methyl-1-propanol ,74.12,-4.52,kcal/mol,DGS
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.45,kcal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol ,74.124,-4.52,kcal/mol,DGS
+CC(C)C,2-methylpropane ,58.12,2.32,kcal/mol,DGS
+OC(CCC)C,2-Pentanol ,88.15,-4.39,kcal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.53,kcal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.76,kcal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.65,kcal/mol,DGS
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",108.165,-4.84,kcal/mol,DGS
+OCCC(C)C,3-methyl-1-butanol,88.15,-4.44,kcal/mol,DGS
+O=C(C(C)C)C,3-methyl-2-butanone,86.13,-3.26,kcal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kcal/mol,DGS
+n1cc(ccc1)C,3-methylpyridine,94.138,-4.77,kcal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kcal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,DGS
+C(C)c1ccc(cc1)C,4-ethyl-1-methylbenzene,120.195,-0.96,kcal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,94.138,-4.96,kcal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.75,kcal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,DGS
+O=C(C)C,acetone,58.08,-3.8,kcal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-0.87,kcal/mol,DGS
+O=CCCC,butanal,72.11,-3.19,kcal/mol,DGS
+CCCC,butane,58.12,2.08,kcal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.38,kcal/mol,DGS
+NCCCC,butylamine,73.14,-4.26,kcal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.72,kcal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.64,kcal/mol,DGS
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kcal/mol,DGS
+CC,Ethane ,30.07,1.83,kcal/mol,DGS
+OCC,ethanol,46.07,-5.01,kcal/mol,DGS
+C=C,ethene,28.05,1.27,kcal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kcal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kcal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.79,kcal/mol,DGS
+O=C,formaldehyde,30.03,-2.77,kcal/mol,DGS
+C,Methane ,16.04,2.0,kcal/mol,DGS
+OC,methanol,32.04,-5.11,kcal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kcal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.94,kcal/mol,DGS
+NC,methylamine,31.06,-4.56,kcal/mol,DGS
+O=C(N(C)C)C,"N,N-Dimethylacetamide",87.12,-8.54,kcal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kcal/mol,DGS
+O=C(NC)C,N-methylacetamide,73.1,-10.07,kcal/mol,DGS
+CCCCC,pentane,72.15,2.33,kcal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kcal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.42,kcal/mol,DGS
+CCC,propane,44.1,1.96,kcal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.47,kcal/mol,DGS
+C=CC,Propene ,42.081,1.27,kcal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kcal/mol,DGS
+NCCC,propylamine,59.11,-4.39,kcal/mol,DGS
+c1ccccc1CCC,propylbenzene,120.2,-0.53,kcal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kcal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.89,kcal/mol,DGS
+n1cc(ccc1)C1N(CCC1)C,nicotine,162.24,-7.35,kcal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-3.5,kJ/mol,FEOH
+Cc1ccc(cc1)C,"1,4-Dimethylbenzene",106.16,-3.37,kJ/mol,FEOH
+CCCCN,1-butanamine,75.15,-17.97,kJ/mol,FEOH
+OCCCC,1-butanol,74.12,-19.73,kJ/mol,FEOH
+OCCCCCC,1-hexanol,102.18,-18.26,kJ/mol,FEOH
+NCCCCCC,1-Hexylamine ,101.194,-16.87,kJ/mol,FEOH
+CCCCC.N,1-Pentanamine,87.167,-17.14,kJ/mol,FEOH
+OCCCCC,1-pentanol,88.15,-18.72,kJ/mol,FEOH
+OCCC,1-propanol,60.1,-20.19,kJ/mol,FEOH
+CC(C)(C)C,"2,2-dimethylpropane",72.15,10.46,kJ/mol,FEOH
+OC(CC)C,2-butanol,74.12,-19.1,kJ/mol,FEOH
+CC(C)C,2-methylpropane ,58.12,9.7,kJ/mol,FEOH
+OC(C)C,2-propanol,60.1,-19.9,kJ/mol,FEOH
+[nH]1cc(c2c1cccc2)C,3-methylindole ,131.18,-24.75,kJ/mol,FEOH
+Cc1nc[nH]c1,4-methyl-1H-imidazole,82.11,-42.92,kJ/mol,FEOH
+Oc1ccc(cc1)C,4-methylphenol,108.14,-25.67,kJ/mol,FEOH
+O=C(N)C,acetamide,59.07,-40.63,kJ/mol,FEOH
+OC(=O)C,acetic acid,60.05,-28.05,kJ/mol,FEOH
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-17.7,kJ/mol,FEOH
+c1ccccc1,benzene,78.11,-3.62,kJ/mol,FEOH
+Sc1ccccc1,Benzenethiol ,110.18,-10.67,kJ/mol,FEOH
+CCCC,butane,58.12,8.7,kJ/mol,FEOH
+OC(=O)CCC,Butanoic acid,88.11,-26.59,kJ/mol,FEOH
+CC,Ethane ,30.07,7.66,kJ/mol,FEOH
+SCC,ethanethiol,62.14,-5.42,kJ/mol,FEOH
+OCC,ethanol,46.07,-20.98,kJ/mol,FEOH
+O(C(=O)C)CC,ethyl acetate,88.11,-12.95,kJ/mol,FEOH
+NCC,ethylamine,45.08,-18.84,kJ/mol,FEOH
+c1ccccc1CC,ethylbenzene,106.17,-3.33,kJ/mol,FEOH
+CCCCCCC,heptane,100.2,10.96,kJ/mol,FEOH
+CCCCCC,hexane,86.18,10.4,kJ/mol,FEOH
+C,Methane,16.04,8.37,kJ/mol,FEOH
+SC,methanethiol,48.11,-5.19,kJ/mol,FEOH
+OC,methanol,32.04,-21.4,kJ/mol,FEOH
+O(C(=O)C)C,methyl acetate,74.08,-13.87,kJ/mol,FEOH
+NC,methylamine,31.06,-19.09,kJ/mol,FEOH
+c12c(cccc1)cccc2,naphthalene,128.17,-10.01,kJ/mol,FEOH
+N(CCC)C(N)=N,N-propylguanidine,101.15,-45.73,kJ/mol,FEOH
+CCCCCCCC,octane,114.23,12.1,kJ/mol,FEOH
+CCCCC,pentane,72.15,9.76,kJ/mol,FEOH
+Oc1ccccc1,phenol,94.11,-27.68,kJ/mol,FEOH
+O=C(N)CC,propanamide,73.1,-39.41,kJ/mol,FEOH
+CCC,propane,44.1,8.18,kJ/mol,FEOH
+OC(=O)CC,propanoic acid,74.08,-27.09,kJ/mol,FEOH
+NCCC,propylamine,59.113,-18.37,kJ/mol,FEOH
+c1ccccc1CCC,propylbenzene,120.2,-2.23,kJ/mol,FEOH
+c1ccccc1C,toluene,92.14,-3.77,kJ/mol,FEOH
+ClC(Cl)(Cl)CCl,"1,1,1,2-tetrachloroethane",167.85,2.3,kJ/mol,DGT
+FC(F)(F)CF,"1,1,1,2-tetrafluoroethane",102.03,10.2,kJ/mol,DGT
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,6.9,kJ/mol,DGT
+BrC(Br)C(Br)Br,"1,1,2,2-tetrabromoethane",345.65,-8.7,kJ/mol,DGT
+ClC(Cl)C(Cl)Cl,"1,1,2,2-tetrachloroethane",167.85,-1.7,kJ/mol,DGT
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-0.5,kJ/mol,DGT
+ClC(Cl)C,"1,1-dichloroethane",98.96,4.4,kJ/mol,DGT
+ClC(Cl)=C,"1,1-dichloroethene",96.94,8.2,kJ/mol,DGT
+FC(F)C,"1,1-difluoroethane",66.05,7.45,kJ/mol,DGT
+OC(CO)CO,"1,2,3-propanetriol",92.1,-51.2,kJ/mol,DGT
+BrCCBr,"1,2-dibromoethane",187.86,-1.0,kJ/mol,DGT
+ClC=CCl,"1,2-dichloroethene",96.94,0.5,kJ/mol,DGT
+COCCOC,"1,2-dimethoxyethane",90.12,-12.3,kJ/mol,DGT
+NCCN,"1,2-ethanediamine",60.1,-32.4,kJ/mol,DGT
+ClCCCCl,"1,3-dichloropropane",112.99,0.0,kJ/mol,DGT
+ClCCCCCl,"1,4-dichlorobutane",127.01,-1.7,kJ/mol,DGT
+O1CCOCC1,"1,4-dioxane",88.11,-13.2,kJ/mol,DGT
+OCCN,2-aminoethanol,61.08,-31.6,kJ/mol,DGT
+O=C(CC)C,2-butanone,72.11,-7.2,kJ/mol,DGT
+ClCCO,2-Chloroethanol ,80.51,-16.2,kJ/mol,DGT
+COCCO,2-methoxyethanol,76.1,-20.4,kJ/mol,DGT
+Oc1ccc(cc1)C,4-methylphenol,108.14,-17.7,kJ/mol,DGT
+n1ccc(cc1)C,4-methylpyridine,93.13,-12.7,kJ/mol,DGT
+O=C(N)C,acetamide,59.07,-32.7,kJ/mol,DGT
+OC(=O)C,acetic acid,60.05,-21.4,kJ/mol,DGT
+O=C(C)C,acetone,58.08,-8.2,kJ/mol,DGT
+N#CC,acetonitrile,41.05,-9.9,kJ/mol,DGT
+NC(C(=O)O)C,Alanine ,89.097,-70.6,kJ/mol,DGT
+N,Ammonia ,17.03,-10.1,kJ/mol,DGT
+Nc1ccccc1,aniline,93.13,-15.4,kJ/mol,DGT
+Brc1ccccc1,bromobenzene,157.01,2.3,kJ/mol,DGT
+BrC(Cl)Cl,bromodichloromethane,163.83,1.7,kJ/mol,DGT
+BrC,bromomethane ,94.94,4.5,kJ/mol,DGT
+O=C=O,Carbon dioxide,44.01,8.41,kJ/mol,DGT
+[O+]#[C-],Carbon monoxide,28.01,17.19,kJ/mol,DGT
+NCl,Chloramine ,51.481,-11.2,kJ/mol,DGT
+ClCl,Chlorine,70.91,6.9,kJ/mol,DGT
+O=Cl=O,Chlorine dioxide ,64.433,0.0,kJ/mol,DGT
+ClC(F)F,Chlorodifluoromethane ,86.47,8.4,kJ/mol,DGT
+ClCC,chloroethane,64.51,5.3,kJ/mol,DGT
+ClC=C,chloroethene,62.5,7.6,kJ/mol,DGT
+ClCF,Chlorofluoromethane ,68.484,4.7,kJ/mol,DGT
+ICCl,chloroiodomethane,176.38,0.3,kJ/mol,DGT
+ClC,Chloromethane ,50.49,5.6,kJ/mol,DGT
+ClC(F)(F)F,chlorotrifluoromethane,104.46,17.3,kJ/mol,DGT
+C1CCCCC1,Cyclohexane ,84.16,13.0,kJ/mol,DGT
+OC1CCCCC1,cyclohexanol,100.16,-15.1,kJ/mol,DGT
+C1CC1,Cyclopropane ,42.08,11.0,kJ/mol,DGT
+O1C(CO)C(O)C(O)C(O)C1O,d-glucose,180.16,-98.2,kJ/mol,DGT
+BrC(Br)Cl,dibromochloromethane,208.28,0.1,kJ/mol,DGT
+BrCBr,dibromomethane,173.83,-0.2,kJ/mol,DGT
+ClNCl,Dichloroamine ,85.93,-8.3,kJ/mol,DGT
+ClC(Cl)(F)F,dichlorodifluoromethane,120.91,14.4,kJ/mol,DGT
+ClCCl,Dichloromethane ,84.93,2.2,kJ/mol,DGT
+S(SCC)CC,diethyl disulfide,122.26,1.0,kJ/mol,DGT
+O(CC)CC,diethyl ether,74.12,1.1,kJ/mol,DGT
+S(CC)CC,diethyl sulfide,90.19,1.2,kJ/mol,DGT
+[H][H],Dihydrogen ,2.016,17.73,kJ/mol,DGT
+ICI,diiodomethane,267.83,-2.1,kJ/mol,DGT
+CSSC,dimethyl disulfide,94.2,0.1,kJ/mol,DGT
+CSC,dimethyl sulfide,62.136,1.5,kJ/mol,DGT
+S(=O)(C)C,dimethyl sulfoxide,78.14,-34.4,kJ/mol,DGT
+CNC,dimethylamine,45.08,-10.0,kJ/mol,DGT
+N#N,dinitrogen ,28.01,18.21,kJ/mol,DGT
+O=[N+]=[N-],Dinitrogen oxide ,44.016,9.2,kJ/mol,DGT
+O=O,Dioxygen ,32.0,16.55,kJ/mol,DGT
+O=C[C@H](O)[C@@H](O)[C@H](O)CO,d-Xylose ,150.135,-77.7,kJ/mol,DGT
+CC,Ethane ,30.07,15.57,kJ/mol,DGT
+C(C)(O)O,Ethanediol ,62.07,-33.0,kJ/mol,DGT
+SCC,ethanethiol,62.14,3.1,kJ/mol,DGT
+OCC,ethanol,46.07,-13.0,kJ/mol,DGT
+C=C,ethene,28.05,13.25,kJ/mol,DGT
+C#C,ethyne,26.04,7.89,kJ/mol,DGT
+FC,fluoromethane,34.03,7.0,kJ/mol,DGT
+OC=O,formic acid,46.02,-21.4,kJ/mol,DGT
+OC(=O)CN,glycine,75.07,-73.5,kJ/mol,DGT
+NN,Hydrazine ,32.048,-31.3,kJ/mol,DGT
+[N-]=[N+]=N,Hydrogen azide ,43.032,-6.2,kJ/mol,DGT
+OO,Hydrogen peroxide ,34.01,-28.5,kJ/mol,DGT
+S,hydrogen sulfide,34.08,-5.66,kJ/mol,DGT
+ClO,Hypochlorous acid ,52.465,-16.1,kJ/mol,DGT
+II,Iodine,253.81,-2.7,kJ/mol,DGT
+Ic1ccccc1,Iodobenzene,204.016,-0.3,kJ/mol,DGT
+IC,iodomethane,141.94,4.1,kJ/mol,DGT
+C,Methane ,16.04,16.26,kJ/mol,DGT
+SC,methanethiol,48.11,3.1,kJ/mol,DGT
+OC,methanol,32.04,-13.2,kJ/mol,DGT
+O(C(=O)C)C,methyl acetate,74.08,-5.1,kJ/mol,DGT
+NC,methylamine,31.06,-11.4,kJ/mol,DGT
+O1CCNCC1,Morpholine ,87.12,-24.7,kJ/mol,DGT
+O=N,Nitric oxide,31.01,15.49,kJ/mol,DGT
+N(Cl)(Cl)Cl,Nitrogen trichloride ,120.379,5.7,kJ/mol,DGT
+N(F)(F)F,Nitrogen trifluoride ,71.008,17.7,kJ/mol,DGT
+N(=O)(=O)C,nitromethane,61.04,-8.9,kJ/mol,DGT
+N(=O)O,Nitrous acid ,47.016,-9.6,kJ/mol,DGT
+O=CNC,N-methylformamide,59.07,-29.1,kJ/mol,DGT
+[O+](O)[O-],Ozone ,50.016,10.9,kJ/mol,DGT
+Oc1ccccc1,phenol,94.11,-18.3,kJ/mol,DGT
+CCC,propane,44.1,16.1,kJ/mol,DGT
+N#CCC,propanenitrile,55.08,-8.1,kJ/mol,DGT
+C=CC,Propene,42.08,12.9,kJ/mol,DGT
+NCCC,propylamine,59.11,-10.4,kJ/mol,DGT
+n1ccccc1,pyridine,79.1,-11.7,kJ/mol,DGT
+OC(=O)CCC(O)=O,succinic acid,118.09,-50.4,kJ/mol,DGT
+O=S=O,Sulfur dioxide ,62.05,-0.51,kJ/mol,DGT
+S(F)(F)(F)(F)(F)F,sulfur hexafluoride,148.07,20.62,kJ/mol,DGT
+ClC(Cl)(Cl)Cl,tetrachloromethane,153.839,8.2,kJ/mol,DGT
+FN(F)N(F)F,tetrafluorohydrazine,104.016,17.5,kJ/mol,DGT
+FC(F)(F)F,tetrafluoromethane,88.0,21.0,kJ/mol,DGT
+O1CCCC1,tetrahydrofuran,72.11,-6.6,kJ/mol,DGT
+O1CCCC1,tetrahydrofuran,72.11,-51.5,kJ/mol,DGT
+BrC(Br)Br,Tribromomethane ,252.73,-1.6,kJ/mol,DGT
+ClC(Cl)=CCl,trichloroethene,131.39,5.3,kJ/mol,DGT
+ClC(Cl)Cl,trichloromethane,119.38,3.4,kJ/mol,DGT
+FC(F)C(F)O,Trifluoroethanol ,100.046,-10.1,kJ/mol,DGT
+FC(F)F,Trifluoromethane ,70.01,10.9,kJ/mol,DGT
+N(C)(C)C,trimethylamine,59.11,-5.6,kJ/mol,DGT
+O=C(N)N,urea,60.06,-51.3,kJ/mol,DGT
+CC(C)(C)OC(=O)C,"1,1-dimethylethyl acetate",116.16,-0.3,kJ/mol,DGT
+CCC(C)OC(=O)C,2-butyl acetate,115.15,-2.06,kJ/mol,DGT
+CC(COC(=O)C(C)C)C,2-methyl-1-propyl 2-methylpropanoate ,144.216,0.63,kJ/mol,DGT
+C(=O)(C)OCC(C)C,2-methyl-1-propyl acetate ,116.16,-2.13,kJ/mol,DGT
+O(CC(C)C)C=O,2-methyl-1-propyl forMate,102.13,-1.09,kJ/mol,DGT
+C(C(C)C)OC(=O)CC,2-methyl-1-propyl propanoate ,130.189,-1.04,kJ/mol,DGT
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.95,kJ/mol,DGT
+CCCC(=O)OC(C)C,2-propyl butanoate ,130.189,-1.47,kJ/mol,DGT
+C(=O)OC(C)C,2-propyl forMate ,88.108,-1.6,kJ/mol,DGT
+O(C(C)C)C(=O)CC,2-propyl propanoate,116.16,-1.51,kJ/mol,DGT
+CC(CCOC(=O)C)C,3-methyl-1-butyl acetate,130.189,-1.69,kJ/mol,DGT
+O(CCC(C)C)C=O,3-methyl-1-butyl forMate,116.162,-0.52,kJ/mol,DGT
+O(C(=O)C)CCCC,butyl acetate,116.16,-3.09,kJ/mol,DGT
+O(C(=O)CCC)CCCC,butyl butanoate,144.21,-1.2,kJ/mol,DGT
+O(CCCC)C=O,butyl forMate,102.13,-1.62,kJ/mol,DGT
+O(C(=O)CCCC)CCCC,Butyl pentanoate,158.24,0.04,kJ/mol,DGT
+O(C(=O)CC)CCCC,butyl propionate,130.19,-1.68,kJ/mol,DGT
+C(C)OC(=O)C(C)(C)C,"ethyl 2,2-dimethylpropanoate ",116.16,1.39,kJ/mol,DGT
+C(C)OC(=O)C(C)CC,ethyl 2-methylbutanoate ,116.16,-0.76,kJ/mol,DGT
+C(C)OC(=O)C(C)C,ethyl 2-methylpropanoate ,116.162,-1.33,kJ/mol,DGT
+O(C(=O)CC(C)C)CC,ethyl 3-methylbutanoate ,116.16,-0.78,kJ/mol,DGT
+O(C(=O)C)CC,ethyl acetate,88.11,-4.56,kJ/mol,DGT
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-2.63,kJ/mol,DGT
+O(C(=O)CCCCCCCCC)CC,ethyl decanoate,200.32,-0.55,kJ/mol,DGT
+O(CC)C=O,ethyl formate,74.08,-3.11,kJ/mol,DGT
+O(C(=O)CCCCC)CC,ethyl hexanoate,144.21,-1.65,kJ/mol,DGT
+O(C(=O)CCCCCCC)CC,ethyl octanoate,172.27,-1.29,kJ/mol,DGT
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.1,kJ/mol,DGT
+O(C(=O)CC)CC,ethyl propanoate,102.13,-3.51,kJ/mol,DGT
+O(C(=O)C)CCCCCC,hexyl acetate,144.21,-1.29,kJ/mol,DGT
+C(CCCCC)OC=O,hexyl formate ,130.189,-0.11,kJ/mol,DGT
+COC(=O)C(C)(C)C,"methyl 2,2-dimethylpropanoate ",116.162,0.14,kJ/mol,DGT
+COC(=O)C(C)C,methyl 2-methylpropanoate ,102.135,-2.4,kJ/mol,DGT
+O(C(=O)C)C,methyl acetate,74.08,-5.18,kJ/mol,DGT
+O(C(=O)CCC)C,Methyl butanoate,102.13,-3.55,kJ/mol,DGT
+O(C=O)C,methyl formate,60.05,-3.53,kJ/mol,DGT
+COC(=O)CCCCCC,methyl heptanoate ,144.216,-1.45,kJ/mol,DGT
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.36,kJ/mol,DGT
+O(C(=O)CCCCCCCC)C,methyl nonanoate,172.27,0.49,kJ/mol,DGT
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-0.36,kJ/mol,DGT
+COC(=O)CCCC,methyl pentanoate,116.16,-2.69,kJ/mol,DGT
+O(C(=O)CC)C,Methyl propanoate,88.11,-4.21,kJ/mol,DGT
+C(=O)(C)OCCCCC,pentyl acetate ,130.19,-2.43,kJ/mol,DGT
+O(CCCCC)C=O,pentyl formate ,116.16,-1.11,kJ/mol,DGT
+O(C(=O)CC)CCCCC,pentyl propanoate,144.21,-1.56,kJ/mol,DGT
+O(C(=O)C)CCC,propyl acetate,102.13,-3.72,kJ/mol,DGT
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-1.97,kJ/mol,DGT
+O(CCC)C=O,propyl formate,88.11,-2.57,kJ/mol,DGT
+O(C(=O)CC)CCC,propyl propanoate,116.16,-2.6,kJ/mol,DGT
+N#CC(C)C,2-methylpropanenitrile,69.11,-5.7,kJ/mol,DGT
+N#CC,acetonitrile,41.05,-9.04,kJ/mol,DGT
+N#CCCC#N,butanedinitrile,88.156,-28.2,kJ/mol,DGT
+N#CCCC,butanenitrile,73.14,-7.18,kJ/mol,DGT
+N#CCCCCC#N,hexanedinitrile,116.21,-29.47,kJ/mol,DGT
+CCCCCC#N,hexanenitrile,101.194,-6.14,kJ/mol,DGT
+N#CCCCCCCC,octanenitrile,125.22,-4.3,kJ/mol,DGT
+N#CCCCC#N,pentanedinitrile,102.183,-27.93,kJ/mol,DGT
+N#CCCCC,Pentanenitrile,83.13,-6.5,kJ/mol,DGT
+N#CCC,propanenitrile,55.08,-7.91,kJ/mol,DGT
+c1ccccc1C(F)(F)F,"(1,1,1-trifluomethyl)benzene",149.13,-0.25,kcal/mol,FEOH
+c1ccccc1C(C)(C)C,"(1,1-dimethylethyl)benzene",134.222,-0.44,kcal/mol,FEOH
+c1ccccc1C(C)C,(1-methylethyl)benzene,120.2,-0.3,kcal/mol,FEOH
+CCC(C)c1ccccc1,(1-methylpropyl)benzene ,134.22,-0.45,kcal/mol,FEOH
+Cl\C=C\Cl,"(E)-1,2-Dichloroethene",96.94,-0.78,kcal/mol,FEOH
+O=C\C=C\C,(E)-2-butenal,70.09,-4.22,kcal/mol,FEOH
+C\C=C\CCCC,(E)-2-heptene,98.189,1.68,kcal/mol,FEOH
+O=C\C=C\CCC,(E)-2-hexenal,98.146,-3.68,kcal/mol,FEOH
+O=C\C=C\CCCCC,(E)-2-octenal,126.2,-3.43,kcal/mol,FEOH
+CSc1ccccc1,(methylthio)benzene,124.207,-2.73,kcal/mol,FEOH
+Cl\C=C/Cl,"(Z)-1,2-dichloroethene",96.94,-1.17,kcal/mol,FEOH
+C\C=C/CC,(Z)-2-pentene,70.135,1.31,kcal/mol,FEOH
+ClC(Cl)(Cl)CCl,"1,1,1,2-tetrachloroethane",167.85,-1.28,kcal/mol,FEOH
+ClC(Cl)(Cl)C,"1,1,1-trichloroethane",133.41,-0.19,kcal/mol,FEOH
+FC(F)(F)C(O)C,"1,1,1-trifluoro-2-propanol",114.07,-4.16,kcal/mol,FEOH
+ClC(Cl)C(Cl)Cl,"1,1,2,2-tetrachloroethane",167.85,-2.47,kcal/mol,FEOH
+ClC(F)(F)C(Cl)(Cl)F,"1,1,2-trichloro-1,2,2-trifluoroethane",187.38,1.77,kcal/mol,FEOH
+ClC(Cl)CCl,"1,1,2-trichloroethane",133.41,-1.99,kcal/mol,FEOH
+ClC(Cl)C,"1,1-dichloroethane",98.96,-0.84,kcal/mol,FEOH
+ClC(Cl)=C,"1,1-dichloroethene",96.94,0.25,kcal/mol,FEOH
+FC(F)C,"1,1-difluoroethane",66.05,-0.11,kcal/mol,FEOH
+Clc1c(Cl)c(Cl)ccc1Cl,"1,2,3,4-tetrachlorobenzene",215.89,-1.34,kcal/mol,FEOH
+Clc1c(Cl)cc(Cl)cc1Cl,"1,2,3,5-tetrachlorobenzene",215.89,-1.62,kcal/mol,FEOH
+Clc1c(Cl)cccc1Cl,"1,2,3-trichlorobenzene",181.45,-1.24,kcal/mol,FEOH
+Cc1c(c(ccc1)C)C,"1,2,3-trimethylbenzene",120.2,-1.21,kcal/mol,FEOH
+Clc1cc(Cl)c(Cl)cc1Cl,"1,2,4,5-tetrachlorobenzene",215.89,-1.34,kcal/mol,FEOH
+Clc1cc(Cl)ccc1Cl,"1,2,4-trichlorobenzene",181.45,-1.12,kcal/mol,FEOH
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kcal/mol,FEOH
+BrCCBr,"1,2-dibromoethane",187.86,-2.33,kcal/mol,FEOH
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-1.36,kcal/mol,FEOH
+ClCCCl,"1,2-dichloroethane",98.96,-1.79,kcal/mol,FEOH
+ClC(CCl)C,"1,2-dichloropropane",112.99,-1.27,kcal/mol,FEOH
+COCCOC,"1,2-dimethoxyethane",90.12,-4.84,kcal/mol,FEOH
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,FEOH
+OCCO,"1,2-ethanediol",62.07,-9.3,kcal/mol,FEOH
+C1C=CC=CC=C1,"1,3,5-cycloheptatriene",92.14,-0.99,kcal/mol,FEOH
+Clc1cc(Cl)cc(Cl)c1,"1,3,5-trichlorobenzene",181.45,-0.78,kcal/mol,FEOH
+c1c(cc(cc1C)C)C,"1,3,5-trimethylbenzene",120.2,-0.9,kcal/mol,FEOH
+C=CC=C,"1,3-butadiene",54.092,0.61,kcal/mol,FEOH
+Clc1cc(Cl)ccc1,"1,3-dichlorobenzene",147.0,-0.98,kcal/mol,FEOH
+ClCCCCl,"1,3-dichloropropane",112.99,-1.89,kcal/mol,FEOH
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.83,kcal/mol,FEOH
+c1c(c2c(cc1C)cccc2)C,"1,3-dimethylnaphthalene",156.23,-2.47,kcal/mol,FEOH
+Brc1ccc(Br)cc1,"1,4-dibromobenzene",235.91,-2.3,kcal/mol,FEOH
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-1.01,kcal/mol,FEOH
+ClCCCCCl,"1,4-dichlorobutane",127.01,-2.32,kcal/mol,FEOH
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kcal/mol,FEOH
+c12c(cccc1)c(ccc2C)C,"1,4-dimethylnaphthalene",156.23,-2.82,kcal/mol,FEOH
+O1CCOCC1,"1,4-dioxane",88.11,-5.06,kcal/mol,FEOH
+C(C=C)C=C,"1,4-pentadiene",68.12,0.93,kcal/mol,FEOH
+C=CCCC=C,"1,5-hexadiene",82.146,1.01,kcal/mol,FEOH
+BrC(F)C(F)(F)F,"1-Bromo-1,2,2,2-tetrafluoroethane ",180.946,0.5,kcal/mol,FEOH
+BrC(Cl)C(F)(F)F,"1-bromo-1-chloro-2,2,2-trifluoroethane",197.403,-0.11,kcal/mol,FEOH
+BrCCCl,1-bromo-2-chloroethane,143.41,-1.95,kcal/mol,FEOH
+BrCC(C)C,1-bromo-2-methylpropane,137.02,-0.03,kcal/mol,FEOH
+BrCCCC,1-bromobutane,137.02,-0.4,kcal/mol,FEOH
+BrCCCCCCC,1-bromoheptane,179.113,0.34,kcal/mol,FEOH
+BrCCCCCC,1-bromohexane,165.086,0.18,kcal/mol,FEOH
+BrCCCCCCCC,1-bromooctane,193.13,0.52,kcal/mol,FEOH
+BrCCCCC,1-bromopentane,151.05,-0.1,kcal/mol,FEOH
+BrCCC,1-bromopropane,122.99,-0.56,kcal/mol,FEOH
+SCCCC,1-butanethiol,90.19,-0.99,kcal/mol,FEOH
+OCCCC,1-butanol,74.12,-4.72,kcal/mol,FEOH
+OCCCC,1-butanol,74.12,-4.62,kcal/mol,FEOH
+C=CCC,1-Butene,56.108,1.38,kcal/mol,FEOH
+C#CCC,1-butyne,54.09,-0.16,kcal/mol,FEOH
+ClCC(F)(F)F,"1-chloro-2,2,2-trifluoroethane",118.495,0.06,kcal/mol,FEOH
+ClC(C(F)(F)F)OC(F)F,"1-Chloro-2,2,2-trifluoroethyl difluoromethyl ether ",184.5,0.1,kcal/mol,FEOH
+ClCCCC,1-chlorobutane,92.57,-0.16,kcal/mol,FEOH
+ClCCCCCCC,1-chloroheptane,134.654,0.29,kcal/mol,FEOH
+ClCCCCCC,1-chlorohexane,120.627,0.0,kcal/mol,FEOH
+ClCCCCC,1-chloropentane,106.6,-0.07,kcal/mol,FEOH
+ClCCC,1-chloropropane,78.54,-0.33,kcal/mol,FEOH
+OCCCCCCCCCC,1-decanol,158.29,-3.64,kcal/mol,FEOH
+c1cccc(C)c1CC,1-ethyl-2-methylbenzene,120.195,-1.04,kcal/mol,FEOH
+CCc1c2c(ccc1)cccc2,1-ethylnaphthalene,156.23,-2.4,kcal/mol,FEOH
+OCCCCCCC,1-Heptanol ,116.2,-4.21,kcal/mol,FEOH
+C=CCCCCC,1-heptene,98.189,1.66,kcal/mol,FEOH
+C#CCCCCC,1-heptyne,96.17,0.6,kcal/mol,FEOH
+OCCCCCC,1-hexanol,102.18,-4.4,kcal/mol,FEOH
+C=CCCCC,1-hexene,84.162,1.58,kcal/mol,FEOH
+NCCCCCC,1-hexylamine,101.19,-3.95,kcal/mol,FEOH
+C#CCCCC,1-hexyne,82.15,0.29,kcal/mol,FEOH
+ICCCC,1-iodobutane,184.02,-0.25,kcal/mol,FEOH
+ICCCCCCC,1-iodoheptane,226.1,0.27,kcal/mol,FEOH
+ICCCCCC,1-iodohexane,212.07,0.08,kcal/mol,FEOH
+ICCCCC,1-iodopentane,198.05,-0.14,kcal/mol,FEOH
+ICCC,1-iodopropane,169.999,-0.53,kcal/mol,FEOH
+c1cc(ccc1C(C)C)C,1-Isopropyl-4-methylbenzene,134.222,-0.68,kcal/mol,FEOH
+O(CCC)C,1-methoxypropane,74.12,-1.66,kcal/mol,FEOH
+N(=O)(=O)c1c(cccc1)C,1-methyl-2-nitrobenzene,137.14,-3.58,kcal/mol,FEOH
+N(=O)(=O)c1cc(ccc1)C,1-methyl-3-nitrobenzene,137.14,-3.45,kcal/mol,FEOH
+C1CCCC=C1C,1-methylcyclohexene,96.17,0.67,kcal/mol,FEOH
+Cn1cncc1,1-methylimidazole,83.116,-8.41,kcal/mol,FEOH
+c12c(cccc1C)cccc2,1-methylnaphthalene,142.2,-2.44,kcal/mol,FEOH
+CN1CCNCC1,1-methylpiperazine,100.17,-7.77,kcal/mol,FEOH
+CN1CCCCC1,1-methylpiperidine,99.18,-3.88,kcal/mol,FEOH
+Cn1cccc1,1-methylpyrrole,81.119,-2.89,kcal/mol,FEOH
+Oc1c2c(ccc1)cccc2,1-naphthol,144.17,-7.67,kcal/mol,FEOH
+Nc1c2c(ccc1)cccc2,1-naphthylamine,143.19,-7.28,kcal/mol,FEOH
+N(=O)(=O)CCCC,1-nitrobutane,103.12,-3.09,kcal/mol,FEOH
+N(=O)(=O)CCCCC,1-nitropentane,117.15,-2.82,kcal/mol,FEOH
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.34,kcal/mol,FEOH
+OCCCCCCCCC,1-Nonanol ,144.26,-3.88,kcal/mol,FEOH
+C=CCCCCCCC,1-nonene,126.24,2.06,kcal/mol,FEOH
+OCCCCCCCC,1-octanol,130.23,-4.09,kcal/mol,FEOH
+C=CCCCCCC,1-octene,112.22,1.92,kcal/mol,FEOH
+C#CCCCCCC,1-octyne,110.2,0.71,kcal/mol,FEOH
+OCCCCC,1-pentanol,88.15,-4.57,kcal/mol,FEOH
+C=CCCC,1-pentene,70.135,1.68,kcal/mol,FEOH
+C#CCCC,1-pentyne,68.12,0.01,kcal/mol,FEOH
+SCCC,1-propanethiol,76.163,-1.06,kcal/mol,FEOH
+OCCC,1-propanol,60.1,-4.85,kcal/mol,FEOH
+O(CCC)CCC,1-propoxypropane,102.18,-1.16,kcal/mol,FEOH
+n1ccncc1CC(C)C,2-(2-methylpropyl)pyrazine,138.216,-5.04,kcal/mol,FEOH
+FC(F)(F)CO,"2,2,2-trifluoroethanol",100.046,-4.31,kcal/mol,FEOH
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane",114.23,2.89,kcal/mol,FEOH
+C(CCC(C)C)(C)(C)C,"2,2,5-trimethylhexane",128.26,2.93,kcal/mol,FEOH
+ClC(Cl)C(F)(F)OC,"2,2-dichloro-1,1-difluoro-1-methoxyethane  ",164.97,-1.12,kcal/mol,FEOH
+CC(C)(C)CC,"2,2-dimethylbutane",86.18,2.51,kcal/mol,FEOH
+CC(C)(C)CCC,"2,2-dimethylpentane",100.2,2.88,kcal/mol,FEOH
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.51,kcal/mol,FEOH
+C(C(C)C)(C(C)C)C,"2,3,4-trimethylpentane",114.23,2.56,kcal/mol,FEOH
+C(C(C)=C)(C)=C,"2,3-dimethyl-1,3-butadiene",82.15,0.4,kcal/mol,FEOH
+C(C(C)C)(C)C,"2,3-dimethylbutane",86.18,2.34,kcal/mol,FEOH
+c1c2c(cc(C)c1C)cccc2,"2,3-dimethylnaphthalene",156.23,-2.78,kcal/mol,FEOH
+CC(C(C)C)CC,"2,3-dimethylpentane",100.2,2.52,kcal/mol,FEOH
+Oc1cccc(C)c1C,"2,3-dimethylphenol",122.17,-6.16,kcal/mol,FEOH
+n1cccc(C)c1C,"2,3-dimethylpyridine",107.16,-4.82,kcal/mol,FEOH
+O=C(C(C)C)C(C)C,"2,4-dimethyl-3-pentanone",114.19,-2.74,kcal/mol,FEOH
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.83,kcal/mol,FEOH
+Oc1ccc(cc1C)C,"2,4-dimethylphenol",122.17,-6.01,kcal/mol,FEOH
+n1ccc(cc1C)C,"2,4-dimethylpyridine",107.16,-4.86,kcal/mol,FEOH
+Oc1cc(ccc1C)C,"2,5-dimethylphenol",122.17,-5.91,kcal/mol,FEOH
+n1cc(ccc1C)C,"2,5-dimethylpyridine",107.16,-4.72,kcal/mol,FEOH
+O1C(CCC1C)C,"2,5-dimethyltetrahydrofuran",100.16,-2.92,kcal/mol,FEOH
+Nc1c(cccc1C)C,"2,6-dimethylaniline",121.18,-5.21,kcal/mol,FEOH
+c1c2c(cc(cc2)C)ccc1C,"2,6-dimethylnaphthalene",156.23,-2.63,kcal/mol,FEOH
+Oc1c(cccc1C)C,"2,6-dimethylphenol",122.17,-5.26,kcal/mol,FEOH
+n1c(cccc1C)C,"2,6-dimethylpyridine",107.16,-4.59,kcal/mol,FEOH
+BrC(C)(C)C,2-bromo-2-methylpropane,137.02,0.84,kcal/mol,FEOH
+BrC(C)C,2-bromopropane,122.99,-0.48,kcal/mol,FEOH
+O=C(CC)C,2-butanone,72.11,-3.71,kcal/mol,FEOH
+O(CCCC)CCO,2-butoxyethanol,118.18,-6.25,kcal/mol,FEOH
+Clc1ccccc1C,2-Chloro-1-methylbenzene ,126.59,-1.14,kcal/mol,FEOH
+ClC(C)(C)C,2-chloro-2-methylpropane,92.57,1.09,kcal/mol,FEOH
+Clc1ccccc1N,2-chloroaniline,127.57,-4.91,kcal/mol,FEOH
+ClC(CC)C,2-chlorobutane,92.57,0.001,kcal/mol,FEOH
+Clc1ccccc1O,2-chlorophenol,128.56,-4.55,kcal/mol,FEOH
+ClC(C)C,2-chloropropane,78.54,-0.25,kcal/mol,FEOH
+Clc1ncccc1,2-chloropyridine,113.55,-4.39,kcal/mol,FEOH
+CC(=O)CCCCCCCC,2-decanone,156.27,-2.34,kcal/mol,FEOH
+O(CCO)CC,2-ethoxyethanol,90.12,-6.69,kcal/mol,FEOH
+n1ccncc1CC,2-ethylpyrazine,108.14,-5.45,kcal/mol,FEOH
+n1ccccc1CC,2-ethylpyridine,107.16,-4.33,kcal/mol,FEOH
+Fc1ccccc1O,2-fluorophenol,112.1,-5.29,kcal/mol,FEOH
+O=C(CCCCC)C,2-Heptanone,114.189,-3.04,kcal/mol,FEOH
+O=C(CCCC)C,2-hexanone,100.16,-3.28,kcal/mol,FEOH
+Ic1ccccc1O,2-iodophenol,220.01,-6.2,kcal/mol,FEOH
+IC(C)C,2-iodopropane,169.99,-0.46,kcal/mol,FEOH
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kcal/mol,FEOH
+COc1c(cccc1)N,2-methoxyaniline,123.16,-6.12,kcal/mol,FEOH
+COCCO,2-methoxyethanol,76.1,-6.76,kcal/mol,FEOH
+COCCN,2-methoxyethylamine ,75.11,-6.55,kcal/mol,FEOH
+COc1c(cccc1)O,2-methoxyphenol,124.14,-5.57,kcal/mol,FEOH
+COC(C)C,2-methoxypropane,74.12,-2.01,kcal/mol,FEOH
+C(C=C)(C)=C,"2-methyl-1,3-butadiene",69.13,0.68,kcal/mol,FEOH
+OCC(CC)C,2-methyl-1-butanol ,88.15,-4.42,kcal/mol,FEOH
+CC(=C)CCC,2-methyl-1-pentene,84.162,1.47,kcal/mol,FEOH
+OCC(C)C,2-methyl-1-propanol,74.12,-4.5,kcal/mol,FEOH
+CC(COC(=O)C(C)C)C,2-methyl-1-propyl 2-methylpropanoate,144.21,-1.69,kcal/mol,FEOH
+C(=O)(C)OCC(C)C,2-methyl-1-propyl acetate ,116.16,-2.36,kcal/mol,FEOH
+O(CC(C)C)C=O,2-methyl-1-propyl forMate,102.13,-2.22,kcal/mol,FEOH
+c1ccccc1CC(C)C,2-methyl-1-propylbenzene,134.22,0.16,kcal/mol,FEOH
+OC(CC)(C)C,2-methyl-2-butanol,88.15,-4.43,kcal/mol,FEOH
+CC(=CC)C,2-methyl-2-butene,70.135,1.31,kcal/mol,FEOH
+OC(CCC)(C)C,2-methyl-2-pentanol,102.18,-3.92,kcal/mol,FEOH
+OC(C)(C)C,2-methyl-2-propanol,74.12,-4.47,kcal/mol,FEOH
+OC(C(C)C)CC,2-methyl-3-pentanol,102.18,-3.88,kcal/mol,FEOH
+Nc1ccccc1C,2-methylaniline,107.157,-5.53,kcal/mol,FEOH
+CC(C)CC,2-methylbutane,72.15,2.38,kcal/mol,FEOH
+CC(C)CCCC,2-methylhexane,100.2,2.93,kcal/mol,FEOH
+CC(C)CCC,2-methylpentane,86.18,2.51,kcal/mol,FEOH
+Oc1ccccc1C,2-methylphenol,108.14,-5.87,kcal/mol,FEOH
+O=CC(C)C,2-methylpropanal,72.11,-2.86,kcal/mol,FEOH
+CC(C)C,2-methylpropane,58.12,2.32,kcal/mol,FEOH
+C(C)(C)=C,2-methylpropene,56.11,1.16,kcal/mol,FEOH
+n1ccncc1C,2-methylpyrazine,94.12,-5.51,kcal/mol,FEOH
+n1ccccc1C,2-methylpyridine,93.13,-4.63,kcal/mol,FEOH
+O1CCCC1C,2-methyltetrahydrofuran,86.13,-3.3,kcal/mol,FEOH
+s1cccc1C,2-methylthiophene,98.17,-1.38,kcal/mol,FEOH
+Oc1cc2c(cc1)cccc2,2-naphthol,144.17,-8.11,kcal/mol,FEOH
+Nc1cc2c(cc1)cccc2,2-naphthylamine,143.19,-7.47,kcal/mol,FEOH
+Nc1ccccc1N(=O)=O,2-nitroaniline,138.13,-7.37,kcal/mol,FEOH
+N(=O)(=O)c1c(cccc1)O,2-nitrophenol,139.11,-4.58,kcal/mol,FEOH
+N(=O)(=O)C(C)C,2-nitropropane,89.09,-3.13,kcal/mol,FEOH
+CC(=O)CCCCCCC,2-nonanone,142.243,-2.49,kcal/mol,FEOH
+CC(=O)CCCCCC,2-octanone,128.216,-2.88,kcal/mol,FEOH
+OC(CCC)C,2-pentanol,88.15,-4.39,kcal/mol,FEOH
+O=C(CCC)C,2-pentanone,86.13,-3.52,kcal/mol,FEOH
+c1(ccccc1)CCO,2-phenyl-1-ethanol ,122.17,-6.79,kcal/mol,FEOH
+c1ccccc1C(C)=C,2-phenyl-1-propene,118.18,-1.24,kcal/mol,FEOH
+OC(C)C,2-propanol,60.1,-4.74,kcal/mol,FEOH
+OCC=C,2-propen-1-ol,58.08,-5.03,kcal/mol,FEOH
+O(CCC)CCO,2-propoxyethanol,104.15,-6.4,kcal/mol,FEOH
+O(C(C)C)C(=O)C,2-propyl acetate,102.13,-2.64,kcal/mol,FEOH
+C(=O)OC(C)C,2-propyl forMate,88.11,-2.02,kcal/mol,FEOH
+CC(=O)CCCCCCCCC,2-undecanone,170.3,-2.15,kcal/mol,FEOH
+O=C(C(C)(C)C)C,"3,3-dimethyl-2-butanone ",100.16,-3.11,kcal/mol,FEOH
+C(CC)(CC)(C)C,"3,3-dimethylpentane",100.2,2.56,kcal/mol,FEOH
+Cc1ccc(cc1C)O,"3,4-dimethylphenol",122.17,-6.5,kcal/mol,FEOH
+n1cc(C)c(cc1)C,"3,4-dimethylpyridine",107.16,-5.22,kcal/mol,FEOH
+Oc1cc(cc(c1)C)C,"3,5-dimethylphenol",122.17,-6.27,kcal/mol,FEOH
+Cc1cc(cnc1)C,"3,5-dimethylpyridine",107.16,-4.84,kcal/mol,FEOH
+O=C(C)c1cccnc1,3-acetylpyridine,121.14,-8.26,kcal/mol,FEOH
+ClCC=C,3-chloro-1-propene,76.53,-0.57,kcal/mol,FEOH
+Clc1cc(N)ccc1,3-chloroaniline,127.57,-5.82,kcal/mol,FEOH
+Clc1cc(ccc1)O,3-chlorophenol,128.56,-6.62,kcal/mol,FEOH
+Clc1cccnc1,3-Chloropyridine,113.55,-4.01,kcal/mol,FEOH
+Oc1cc(ccc1)CC,3-ethylphenol,122.17,-6.25,kcal/mol,FEOH
+n1cc(ccc1)CC,3-ethylpyridine,107.16,-4.59,kcal/mol,FEOH
+OC(CCC)CC,3-hexanol,102.18,-4.06,kcal/mol,FEOH
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.5,kcal/mol,FEOH
+Oc1cc(ccc1)C#N,3-Hydroxybenzonitrile ,119.12,-9.65,kcal/mol,FEOH
+O(C)c1cc(N)ccc1,3-methoxyaniline,123.16,-7.29,kcal/mol,FEOH
+O(C)c1cc(O)ccc1,3-methoxyphenol,124.14,-7.66,kcal/mol,FEOH
+OCCC(C)C,3-methyl-1-butanol,88.15,-4.42,kcal/mol,FEOH
+C(C=C)(C)C,3-methyl-1-butene,70.14,1.83,kcal/mol,FEOH
+CC(CCOC(=O)C)C,3-methyl-1-butyl acetate,130.19,-2.21,kcal/mol,FEOH
+O(CCC(C)C)C=O,3-methyl-1-butyl forMate,116.16,-2.13,kcal/mol,FEOH
+O=C(C(C)C)C,3-methyl-2-butanone,86.135,-3.24,kcal/mol,FEOH
+OC(=O)CC(C)C,3-methylbutanoic acid,102.13,-6.09,kcal/mol,FEOH
+C(CCCC)(CC)C,3-methylheptane,114.23,2.97,kcal/mol,FEOH
+C(CCC)(CC)C,3-methylhexane,100.2,2.71,kcal/mol,FEOH
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kcal/mol,FEOH
+Oc1cc(ccc1)C,3-methylphenol,108.14,-5.49,kcal/mol,FEOH
+n1cc(ccc1)C,3-methylpyridine,93.13,-4.77,kcal/mol,FEOH
+O=N(=O)c1cccc(N)c1,3-nitroaniline,138.13,-8.84,kcal/mol,FEOH
+N(=O)(=O)c1cc(ccc1)O,3-nitrophenol,139.11,-9.62,kcal/mol,FEOH
+OC(CC)CC,3-pentanol,88.15,-4.35,kcal/mol,FEOH
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,FEOH
+OCCCc1ccccc1,3-phenyl-1-propanol,136.19,-6.92,kcal/mol,FEOH
+n1cc(ccc1)C#N,3-pyridinecarbonitrile,104.11,-6.75,kcal/mol,FEOH
+O=Cc1cccnc1,3-pyridinecarboxaldehyde,107.11,-7.1,kcal/mol,FEOH
+Oc1ccc(cc1)C(C)(C)C,"4-(1,1-dimethylethyl)phenol",150.22,-5.91,kcal/mol,FEOH
+O=C(C)c1ccncc1,4-acetylpyridine,121.14,-7.62,kcal/mol,FEOH
+Brc1ccc(O)cc1,4-bromophenol,173.01,-7.13,kcal/mol,FEOH
+Brc1ccc(cc1)C,4-bromotoluene,171.04,-1.39,kcal/mol,FEOH
+Clc1ccc(O)cc1C,4-chloro-3-methylphenol,142.58,-6.79,kcal/mol,FEOH
+Clc1ccc(N)cc1,4-chloroaniline,127.57,-5.9,kcal/mol,FEOH
+Clc1ccc(O)cc1,4-chlorophenol,128.56,-7.03,kcal/mol,FEOH
+C(C)c1ccc(cc1)C,4-ethyl-1-methylbenzene,120.195,-0.95,kcal/mol,FEOH
+Oc1ccc(cc1)CC,4-ethylphenol,122.17,-6.13,kcal/mol,FEOH
+n1ccc(cc1)CC,4-ethylpyridine,107.16,-4.73,kcal/mol,FEOH
+Fc1ccc(O)cc1,4-fluorophenol,112.1,-6.19,kcal/mol,FEOH
+O=C(CCC)CCC,4-heptanone,114.189,-2.92,kcal/mol,FEOH
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-8.83,kcal/mol,FEOH
+Oc1ccc(cc1)C#N,4-Hydroxybenzonitrile ,119.12,-10.17,kcal/mol,FEOH
+O(C)c1ccc(cc1)C(=O)C,4-methoxyacetophenone,150.18,-4.4,kcal/mol,FEOH
+COc1ccc(cc1)N,4-methoxyaniline,123.16,-7.48,kcal/mol,FEOH
+OC(CC(C)C)C,4-methyl-2-pentanol ,102.18,-3.73,kcal/mol,FEOH
+O=C(CC(C)C)C,4-methyl-2-pentanone,100.162,-3.05,kcal/mol,FEOH
+Cc1ccc(cc1)C(=O)C,4-methylacetophenone,134.18,-4.7,kcal/mol,FEOH
+Nc1ccc(cc1)C,4-methylaniline,107.16,-5.57,kcal/mol,FEOH
+O=Cc1ccc(cc1)C,4-methylbenzaldehyde,120.15,-4.27,kcal/mol,FEOH
+CN1CCOCC1,4-methylmorpholine,101.15,-6.32,kcal/mol,FEOH
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.13,kcal/mol,FEOH
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.93,kcal/mol,FEOH
+c1cc(ccc1N)N(=O)=O,4-nitroaniline,138.13,-10.27,kcal/mol,FEOH
+N(=O)(=O)c1ccc(cc1)O,4-nitrophenol,139.11,-10.64,kcal/mol,FEOH
+Oc1ccc(cc1)CCC,4-propylphenol,136.19,-5.9,kcal/mol,FEOH
+n1ccc(cc1)C#N,4-pyridinecarbonitrile,104.11,-6.02,kcal/mol,FEOH
+O=Cc1ccncc1,4-pyridinecarboxaldehyde,107.11,-7.0,kcal/mol,FEOH
+O=C(CCCC)CCCC,5-nonanone,142.243,-2.64,kcal/mol,FEOH
+C1c2c(-c3c1cccc3)cccc2,9H-fluorene,166.22,-3.35,kcal/mol,FEOH
+C1Cc2c3c1cccc3ccc2,acenaphthene,154.21,-3.15,kcal/mol,FEOH
+O=CC,acetaldehyde,44.05,-3.5,kcal/mol,FEOH
+O=C(N)C,acetamide,59.07,-9.71,kcal/mol,FEOH
+OC(=O)C,acetic acid,60.05,-6.69,kcal/mol,FEOH
+O=C(C)C,acetone,58.08,-3.8,kcal/mol,FEOH
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kcal/mol,FEOH
+N,Ammonia,17.03,-4.29,kcal/mol,FEOH
+Nc1ccccc1,aniline,93.13,-5.49,kcal/mol,FEOH
+O(C)c1ccccc1,anisole,108.14,-2.45,kcal/mol,FEOH
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-3.95,kcal/mol,FEOH
+N1CCC1,azetidine,57.1,-5.56,kcal/mol,FEOH
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kcal/mol,FEOH
+O=C(N)c1ccccc1,benzamide,121.14,-11.0,kcal/mol,FEOH
+c1ccccc1,benzene,78.11,-0.86,kcal/mol,FEOH
+Sc1ccccc1,benzenethiol,110.18,-2.55,kcal/mol,FEOH
+N#Cc1ccccc1,benzonitrile,103.12,-4.21,kcal/mol,FEOH
+OCc1ccccc1,benzyl alcohol,108.14,-6.62,kcal/mol,FEOH
+c1ccccc1-c1ccccc1,biphenyl,154.21,-2.66,kcal/mol,FEOH
+Brc1ccccc1,bromobenzene,157.01,-1.46,kcal/mol,FEOH
+BrCC,bromoethane,108.97,-0.74,kcal/mol,FEOH
+BrC,bromomethane,94.94,-0.82,kcal/mol,FEOH
+BrC(F)(F)F,bromotrifluoromethane,148.91,1.79,kcal/mol,FEOH
+O=CCCC,butanal,72.11,-3.18,kcal/mol,FEOH
+CCCC,butane,58.12,2.07,kcal/mol,FEOH
+N#CCCC,butanenitrile,73.14,-3.64,kcal/mol,FEOH
+OC(=O)CCC,Butanoic acid,88.11,-6.35,kcal/mol,FEOH
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.64,kcal/mol,FEOH
+NCCCC,butylamine,73.14,-4.24,kcal/mol,FEOH
+c1ccccc1CCCC,butylbenzene,134.22,-0.4,kcal/mol,FEOH
+Clc1ccccc1,chlorobenzene,112.56,-1.12,kcal/mol,FEOH
+ClC(F)F,chlorodifluoromethane,86.47,-0.5,kcal/mol,FEOH
+ClCC,chloroethane,64.51,-0.63,kcal/mol,FEOH
+ClC=C,chloroethene,62.5,-0.59,kcal/mol,FEOH
+ClCF,chlorofluoromethane,68.484,-0.77,kcal/mol,FEOH
+ClC,chloromethane,50.49,-0.55,kcal/mol,FEOH
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,1.58,kcal/mol,FEOH
+OC1CCCCCC1,cycloheptanol,114.19,-5.48,kcal/mol,FEOH
+C1CCCCC1,cyclohexane,84.16,1.23,kcal/mol,FEOH
+OC1CCCCC1,cyclohexanol,100.16,-5.46,kcal/mol,FEOH
+O=C1CCCCC1,cyclohexanone,98.14,-4.91,kcal/mol,FEOH
+C1CCC=CC1,cyclohexene,82.15,0.37,kcal/mol,FEOH
+CC(=O)C1CCCCC1,cyclohexyl methyl ketone,126.2,-3.9,kcal/mol,FEOH
+NC1CCCCC1,cyclohexylamine,99.18,-4.59,kcal/mol,FEOH
+C1CCCC1,cyclopentane,70.14,1.2,kcal/mol,FEOH
+OC1CCCC1,cyclopentanol,86.13,-5.49,kcal/mol,FEOH
+O=C1CCCC1,cyclopentanone,84.12,-4.7,kcal/mol,FEOH
+C1CC=CC1,cyclopentene,68.12,0.56,kcal/mol,FEOH
+C1CC1,cyclopropane,42.08,0.75,kcal/mol,FEOH
+O=C(C)C1CC1,cyclopropyl methyl ketone,84.119,-4.61,kcal/mol,FEOH
+CCCCCCCCCC,decane,142.29,3.16,kcal/mol,FEOH
+BrCBr,dibromomethane,173.83,-1.96,kcal/mol,FEOH
+O(CCCC)CCCC,dibutyl ether,130.23,-0.83,kcal/mol,FEOH
+N(CCCC)CCCC,dibutylamine,129.25,-3.24,kcal/mol,FEOH
+ClCCl,dichloromethane,84.93,-1.31,kcal/mol,FEOH
+S(SCC)CC,diethyl disulfide,122.26,-1.64,kcal/mol,FEOH
+O(CC)CC,diethyl ether,74.12,-1.59,kcal/mol,FEOH
+S(CC)CC,diethyl sulfide,90.19,-1.46,kcal/mol,FEOH
+N(CC)CC,diethylamine,73.14,-4.07,kcal/mol,FEOH
+ICI,diiodomethane,267.83,-2.49,kcal/mol,FEOH
+O(C(C)C)C(C)C,diisopropyl ether,102.18,-0.53,kcal/mol,FEOH
+S(C(C)C)C(C)C,diisopropyl sulfide,118.24,-1.21,kcal/mol,FEOH
+N(C(C)C)C(C)C,diisopropylamine,101.19,-3.22,kcal/mol,FEOH
+CSSC,dimethyl disulfide,94.2,-1.83,kcal/mol,FEOH
+CSC,dimethyl sulfide,62.14,-1.61,kcal/mol,FEOH
+S(=O)(C)C,dimethyl sulfoxide,78.14,-10.1,kcal/mol,FEOH
+CNC,dimethylamine,45.08,-4.29,kcal/mol,FEOH
+S(CCC)CCC,dipropyl sulfide,118.24,-1.28,kcal/mol,FEOH
+N(CCC)CCC,dipropylamine,101.19,-3.65,kcal/mol,FEOH
+CC,ethane,30.07,1.83,kcal/mol,FEOH
+SCC,ethanethiol,62.14,-1.14,kcal/mol,FEOH
+OCC,ethanol,46.07,-5.0,kcal/mol,FEOH
+C=C,ethene,28.05,1.28,kcal/mol,FEOH
+O(C(=O)C)CC,ethyl acetate,88.11,-2.94,kcal/mol,FEOH
+O(C(=O)c1ccccc1)CC,ethyl benzoate,150.18,-3.64,kcal/mol,FEOH
+O(C(=O)CCC)CC,ethyl butanoate,116.16,-2.49,kcal/mol,FEOH
+O(CC)C=O,ethyl formate,74.08,-2.56,kcal/mol,FEOH
+O(C(=O)CCCCC)CC,ethyl hexanoate,144.21,-2.23,kcal/mol,FEOH
+O(C(=O)CCCC)CC,ethyl pentanoate,130.19,-2.49,kcal/mol,FEOH
+O(CC)c1ccccc1,ethyl phenyl ether,122.17,-2.22,kcal/mol,FEOH
+O(C(=O)CC)CC,ethyl propanoate,102.13,-2.68,kcal/mol,FEOH
+NCC,ethylamine,45.08,-4.5,kcal/mol,FEOH
+c1ccccc1CC,ethylbenzene,106.17,-0.79,kcal/mol,FEOH
+Fc1ccccc1,fluorobenzene,96.1,-0.8,kcal/mol,FEOH
+FC,fluoromethane,34.03,-0.22,kcal/mol,FEOH
+O=C,formaldehyde,30.03,-2.75,kcal/mol,FEOH
+O=CCCCCCC,heptanal,114.19,-2.67,kcal/mol,FEOH
+CCCCCCC,heptane,100.205,2.67,kcal/mol,FEOH
+NCCCCCCC,heptylamine,115.22,-3.79,kcal/mol,FEOH
+FC(F)(F)C(=C(F)F)F,hexafluoropropene,150.033,-3.76,kcal/mol,FEOH
+O=CCCCCC,hexanal,100.16,-2.81,kcal/mol,FEOH
+CCCCCC,hexane,86.18,2.48,kcal/mol,FEOH
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kcal/mol,FEOH
+O(C(=O)C)CCCCCC,hexyl acetate,144.21,-2.26,kcal/mol,FEOH
+c1ccccc1CCCCCC,hexylbenzene,162.28,-0.04,kcal/mol,FEOH
+NN,hydrazine,32.048,-9.3,kcal/mol,FEOH
+S,hydrogen sulfide,34.08,-0.7,kcal/mol,FEOH
+[nH]1ccnc1,Imidazole,68.08,-9.63,kcal/mol,FEOH
+C1Cc2c(C1)cccc2,indane,118.18,-1.46,kcal/mol,FEOH
+Ic1ccccc1,iodobenzene,204.016,-1.74,kcal/mol,FEOH
+ICC,iodoethane,155.97,-0.74,kcal/mol,FEOH
+IC,iodomethane,141.94,-0.89,kcal/mol,FEOH
+C,methane,16.04,1.99,kcal/mol,FEOH
+SC,methanethiol,48.11,-1.24,kcal/mol,FEOH
+OC,methanol,32.04,-5.1,kcal/mol,FEOH
+COCC,methoxyethane,60.097,-2.1,kcal/mol,FEOH
+COC,methoxymethane,46.07,-1.91,kcal/mol,FEOH
+COC(=O)C(C)(C)C,"methyl 2,2-dimethylpropanoate",116.16,-2.4,kcal/mol,FEOH
+O(C(=O)C)C,methyl acetate,74.08,-3.13,kcal/mol,FEOH
+O(C(=O)c1ccccc1)C,methyl benzoate,136.15,-3.92,kcal/mol,FEOH
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.83,kcal/mol,FEOH
+O(C(=O)C1CCCCC1)C,methyl cyclohexanecarboxylate,142.2,-3.3,kcal/mol,FEOH
+O(C(=O)C1CC1)C,methyl cyclopropanecarboxylate,100.12,-4.1,kcal/mol,FEOH
+O(C=O)C,methyl formate,60.05,-2.78,kcal/mol,FEOH
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.49,kcal/mol,FEOH
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-2.04,kcal/mol,FEOH
+COC(=O)CCCC,methyl pentanoate,116.16,-2.56,kcal/mol,FEOH
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kcal/mol,FEOH
+NC,methylamine,31.06,-4.55,kcal/mol,FEOH
+C1CCCCC1C,methylcyclohexane,98.19,1.7,kcal/mol,FEOH
+C1CCCC1C,methylcyclopentane,84.16,1.59,kcal/mol,FEOH
+O1CCNCC1,morpholine,87.12,-7.17,kcal/mol,FEOH
+N(C)(C)c1ccccc1,"N,N-dimethylaniline",121.18,-3.45,kcal/mol,FEOH
+O=CN(C)C,"N,N-dimethylformamide",73.1,-7.81,kcal/mol,FEOH
+O=C(N1CCCC1)C,N-Acetylpyrrolidine,113.16,-9.8,kcal/mol,FEOH
+c12c(cccc1)cccc2,naphthalene,128.17,-2.4,kcal/mol,FEOH
+C(CCC)NC(=O)C,N-butylacetamide,115.18,-9.31,kcal/mol,FEOH
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.12,kcal/mol,FEOH
+N(=O)(=O)CC,nitroethane,75.07,-3.71,kcal/mol,FEOH
+N(=O)(=O)C,nitromethane,61.04,-4.02,kcal/mol,FEOH
+O=C(NC)C,N-methylacetamide,73.1,-10.0,kcal/mol,FEOH
+N(C)c1ccccc1,N-methylaniline,107.16,-4.69,kcal/mol,FEOH
+O=CCCCCCCCC,nonanal,142.24,-2.07,kcal/mol,FEOH
+CCCCCCCCC,nonane,128.259,3.13,kcal/mol,FEOH
+O=CCCCCCCC,octanal,128.22,-2.29,kcal/mol,FEOH
+CCCCCCCC,octane,114.23,2.88,kcal/mol,FEOH
+NCCCCCCCC,octylamine,129.25,-3.65,kcal/mol,FEOH
+ClC(Cl)(Cl)C(Cl)Cl,pentachloroethane,202.315,-1.39,kcal/mol,FEOH
+O=CCCCC,pentanal,86.13,-3.03,kcal/mol,FEOH
+CCCCC,pentane,72.15,2.32,kcal/mol,FEOH
+N#CCCCC,Pentanenitrile,83.13,-3.52,kcal/mol,FEOH
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kcal/mol,FEOH
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-2.51,kcal/mol,FEOH
+O(C(=O)CC)CCCCC,pentyl propanoate,144.21,-2.11,kcal/mol,FEOH
+NCCCCC,pentylamine,87.17,-4.09,kcal/mol,FEOH
+c1ccccc1CCCCC,pentylbenzene,148.25,-0.23,kcal/mol,FEOH
+C1CCCC1CCCCC,pentylcyclopentane,140.27,2.55,kcal/mol,FEOH
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.88,kcal/mol,FEOH
+Oc1ccccc1,phenol,94.11,-6.61,kcal/mol,FEOH
+N1CCNCC1,piperazine,86.14,-7.4,kcal/mol,FEOH
+N1CCCCC1,piperidine,85.15,-5.11,kcal/mol,FEOH
+O=CCC,propanal,58.08,-3.43,kcal/mol,FEOH
+CCC,propane,44.1,1.96,kcal/mol,FEOH
+N#CCC,propanenitrile,55.08,-3.84,kcal/mol,FEOH
+OC(=O)CC,propanoic acid,74.08,-6.46,kcal/mol,FEOH
+C=CC,Propene,42.08,1.32,kcal/mol,FEOH
+O(C(=O)C)CCC,propyl acetate,102.13,-2.79,kcal/mol,FEOH
+O(C(=O)CCC)CCC,Propyl butanoate,130.19,-2.28,kcal/mol,FEOH
+O(CCC)C=O,propyl formate,88.11,-2.48,kcal/mol,FEOH
+O(C(=O)CC)CCC,propyl propanoate,116.16,-2.44,kcal/mol,FEOH
+NCCC,propylamine,59.11,-4.39,kcal/mol,FEOH
+c1ccccc1CCC,propylbenzene,120.2,-0.53,kcal/mol,FEOH
+C1CCCC1CCC,propylcyclopentane,112.22,2.13,kcal/mol,FEOH
+C#CC,propyne,40.06,-0.48,kcal/mol,FEOH
+c12c3c4ccc1cccc2ccc3ccc4,pyrene,202.26,-4.52,kcal/mol,FEOH
+n1ccccc1,pyridine,79.1,-4.69,kcal/mol,FEOH
+[nH]1cccc1,pyrrole,67.09,-4.78,kcal/mol,FEOH
+N1CCCC1,pyrrolidine,71.12,-5.48,kcal/mol,FEOH
+n1c2c(cccc2)ccc1,quinoline,129.16,-5.72,kcal/mol,FEOH
+c1ccccc1C=C,styrene,104.15,-1.24,kcal/mol,FEOH
+ClC(Cl)=C(Cl)Cl,tetrachloroethene,165.83,0.1,kcal/mol,FEOH
+ClC(Cl)(Cl)Cl,tetrachloromethane,153.82,0.08,kcal/mol,FEOH
+FC(F)(F)F,tetrafluoromethane,88.0,3.12,kcal/mol,FEOH
+O1CCCC1,tetrahydrofuran,72.11,-3.47,kcal/mol,FEOH
+O1CCCCC1,tetrahydropyran,86.13,-3.12,kcal/mol,FEOH
+CSCC,thiomethoxyethane,76.163,-1.5,kcal/mol,FEOH
+s1cccc1,thiophene,84.14,-1.42,kcal/mol,FEOH
+c1ccccc1C,toluene,92.14,-0.89,kcal/mol,FEOH
+C1CC(CCC1C)C,"trans-1,4-dimethylcyclohexane",112.22,2.11,kcal/mol,FEOH
+BrC(Br)Br,tribromomethane,252.73,-2.13,kcal/mol,FEOH
+ClC(Cl)=CCl,trichloroethene,131.39,-0.44,kcal/mol,FEOH
+ClC(Cl)Cl,trichloromethane,119.38,-1.08,kcal/mol,FEOH
+P(OCC)(OCC)(OCC)=O,triethyl phosphate,182.16,-7.54,kcal/mol,FEOH
+N(CC)(CC)CC,triethylamine,101.19,-3.22,kcal/mol,FEOH
+N(C)(C)C,trimethylamine,59.11,-3.2,kcal/mol,FEOH
+O,water,18.01,-6.32,kcal/mol,FEOH
+c1ccccc1C(C)C,(1-methylethyl)benzene,120.2,-0.31,kCal/mol,DGS
+OC(CO)CO,"1,2,3-propanetriol",92.09,-9.22,kCal/mol,DGS
+c1c(C)c(ccc1C)C,"1,2,4-trimethylbenzene",120.2,-0.86,kCal/mol,DGS
+Clc1ccccc1Cl,"1,2-dichlorobenzene",147.0,-1.38,kCal/mol,DGS
+ClCCCl,"1,2-dichloroethane",98.96,-1.75,kCal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.84,kCal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kCal/mol,DGS
+OCCO,"1,2-ethanediol",62.07,-9.6,kCal/mol,DGS
+C=CC=C,"1,3-butadiene",54.09,0.61,kCal/mol,DGS
+Clc1cc(Cl)ccc1,"1,3-dichlorobenzene",147.0,-0.99,kCal/mol,DGS
+ClCCCCl,"1,3-dichloropropane",112.99,-1.92,kCal/mol,DGS
+c1c(cccc1C)C,"1,3-dimethylbenzene",106.17,-0.84,kCal/mol,DGS
+Clc1ccc(Cl)cc1,"1,4-dichlorobenzene",147.0,-1.01,kCal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.81,kCal/mol,DGS
+C(C=C)C=C,"1,4-pentadiene",68.12,0.93,kCal/mol,DGS
+C=CCCC=C,"1,5-hexadiene",82.15,1.0,kCal/mol,DGS
+C(CC=C)CC=C,"1,6-heptadiene",96.17,1.23,kCal/mol,DGS
+OCCCC,1-butanol,74.12,-4.72,kCal/mol,DGS
+C=CCC,1-butene,56.11,1.38,kCal/mol,DGS
+C#CCC,1-butyne,54.09,-0.16,kCal/mol,DGS
+ClCCCC,1-chlorobutane,92.57,-0.14,kCal/mol,DGS
+ClCCCCC,1-chloropentane,106.6,-0.07,kCal/mol,DGS
+ClCCC,1-chloropropane,78.54,-0.36,kCal/mol,DGS
+OCCCCCCC,1-heptanol,116.2,-4.24,kCal/mol,DGS
+C#CCCCCC,1-heptyne,96.17,0.62,kCal/mol,DGS
+OCCCCCC,1-hexanol,102.18,-4.36,kCal/mol,DGS
+C=CCCCC,1-hexene,84.16,1.68,kCal/mol,DGS
+NCCCCCC,1-hexylamine,101.19,-4.03,kCal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.29,kCal/mol,DGS
+O(CCC)C,1-methoxypropane,74.12,-1.66,kCal/mol,DGS
+N(=O)(=O)c1c(cccc1)C,1-methyl-2-nitrobenzene,137.14,-3.63,kCal/mol,DGS
+N(=O)(=O)c1cc(ccc1)C,1-methyl-3-nitrobenzene,137.14,-3.5,kCal/mol,DGS
+N(=O)(=O)CCCC,1-nitrobutane,103.12,-3.08,kCal/mol,DGS
+N(=O)(=O)CCC,1-nitropropane,89.09,-3.38,kCal/mol,DGS
+C#CCCCCCCC,1-nonyne,124.23,1.04,kCal/mol,DGS
+OCCCCCCCC,1-octanol,130.23,-4.09,kCal/mol,DGS
+C=CCCCCCC,1-octene,112.22,2.16,kCal/mol,DGS
+C#CCCCCCC,1-octyne,110.2,0.69,kCal/mol,DGS
+OCCCCC,1-pentanol,88.15,-4.47,kCal/mol,DGS
+C=CCCC,1-pentene,70.14,1.66,kCal/mol,DGS
+C#CCCC,1-pentyne,68.12,0.01,kCal/mol,DGS
+OCCC,1-propanol,60.1,-4.83,kCal/mol,DGS
+CC(CC(C)(C)C)C,"2,2,4-trimethylpentane",114.23,2.85,kCal/mol,DGS
+C(CCC(C)C)(C)(C)C,"2,2,5-trimethylhexane",128.26,2.72,kCal/mol,DGS
+Clc1ccccc1-c1ccccc1Cl,"2,2'-dichlorobiphenyl",223.1,-2.73,kCal/mol,DGS
+CC(C)(C)CC,"2,2-dimethylbutane",86.18,2.6,kCal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.15,2.5,kCal/mol,DGS
+CC(CC(C)C)C,"2,4-dimethylpentane ",100.205,2.89,kCal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kCal/mol,DGS
+ClC(CC)C,2-chlorobutane,92.57,0.07,kCal/mol,DGS
+ClC(C)CCC,2-chloropentane,106.6,0.07,kCal/mol,DGS
+ClC(C)C,2-chloropropane,78.54,-0.25,kCal/mol,DGS
+O=C(CCCCC)C,2-heptanone,114.19,-3.04,kCal/mol,DGS
+O=C(CCCC)C,2-hexanone,100.16,-3.29,kCal/mol,DGS
+COC(C)(C)C,2-methoxy-2-methylpropane,88.15,-2.21,kCal/mol,DGS
+COCCO,2-methoxyethanol,76.1,-6.77,kCal/mol,DGS
+COC(C)C,2-methoxypropane,74.12,-2.01,kCal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.12,-4.51,kCal/mol,DGS
+CC(C)CC,2-methylbutane,72.15,2.38,kCal/mol,DGS
+CC(C)CCC,2-methylpentane,86.18,2.52,kCal/mol,DGS
+Oc1ccccc1C,2-methylphenol,108.14,-5.87,kCal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.32,kCal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.11,1.16,kCal/mol,DGS
+N(=O)(=O)C(C)C,2-nitropropane,89.09,-3.18,kCal/mol,DGS
+CC(=O)CCCCCCC,2-nonanone,142.24,-2.49,kCal/mol,DGS
+CC(=O)CCCCCC,2-octanone,128.22,-2.88,kCal/mol,DGS
+OC(CCC)C,2-pentanol,88.15,-4.39,kCal/mol,DGS
+O=C(CCC)C,2-pentanone,86.13,-3.53,kCal/mol,DGS
+CC=CCC,2-pentene,70.14,1.34,kCal/mol,DGS
+O=C(C(C)(C)C)C,"3,3-dimethyl-2-butanone",100.16,-2.89,kCal/mol,DGS
+ClC(CC)CC,3-chloropentane,106.6,0.04,kCal/mol,DGS
+Oc1cc(ccc1)C=O,3-hydroxybenzaldehyde,122.12,-9.51,kCal/mol,DGS
+C(C=C)(C)C,3-methyl-1-butene,70.14,1.82,kCal/mol,DGS
+C(CC)(CC)C,3-methylpentane,86.18,2.51,kCal/mol,DGS
+Oc1cc(ccc1)C,3-methylphenol,108.14,-5.49,kCal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.35,kCal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kCal/mol,DGS
+O=C(CCC)CCC,4-heptanone,114.19,-2.93,kCal/mol,DGS
+Oc1ccc(cc1)C=O,4-hydroxybenzaldehyde,122.12,-10.48,kCal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.14,kCal/mol,DGS
+N(=O)(=O)c1ccc(cc1)O,4-nitrophenol,139.11,-10.74,kCal/mol,DGS
+O=C(CCCC)CCCC,5-nonanone,142.24,-2.67,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-3.5,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.71,kCal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.85,kCal/mol,DGS
+N#CC,acetonitrile,41.05,-3.94,kCal/mol,DGS
+O=C(C)c1ccccc1,acetophenone,120.15,-4.58,kCal/mol,DGS
+N,Ammonia,17.03,-4.29,kCal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.49,kCal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kCal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.87,kCal/mol,DGS
+Sc1ccccc1,benzenethiol,110.18,-2.55,kCal/mol,DGS
+N#Cc1ccccc1,benzonitrile,103.12,-4.1,kCal/mol,DGS
+c1ccccc1-c1ccccc1,biphenyl,154.21,-2.63,kCal/mol,DGS
+O=CCCC,butanal,72.11,-3.18,kCal/mol,DGS
+CCCC,butane,58.12,2.08,kCal/mol,DGS
+N#CCCC,Butanenitrile,69.11,-3.69,kCal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kCal/mol,DGS
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.55,kCal/mol,DGS
+NCCCC,butylamine,73.14,-4.29,kCal/mol,DGS
+Clc1ccccc1,chlorobenzene,112.56,-1.12,kCal/mol,DGS
+ClCC,chloroethane,64.51,-0.63,kCal/mol,DGS
+ClC,chloromethane,50.49,-0.56,kCal/mol,DGS
+Cl[C@H]1CCCC[C@H]1Cl,"cis-1,2-dimethylcyclohexane",153.05,1.58,kCal/mol,DGS
+C1CCCCCC1,cycloheptane,98.19,0.8,kCal/mol,DGS
+OC1CCCCCC1,cycloheptanol,114.19,-5.49,kCal/mol,DGS
+C1CCCCC1,cyclohexane,84.16,1.23,kCal/mol,DGS
+OC1CCCCC1,cyclohexanol,100.16,-5.47,kCal/mol,DGS
+C1CCCCCCC1,cyclooctane,112.22,0.84,kCal/mol,DGS
+C1CCCC1,cyclopentane,70.14,1.2,kCal/mol,DGS
+OC1CCCC1,cyclopentanol,86.13,-5.49,kCal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.56,kCal/mol,DGS
+C1CC1,cyclopropane,42.08,0.75,kCal/mol,DGS
+ClCCl,dichloromethane,84.93,-1.42,kCal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.76,kCal/mol,DGS
+CNC,dimethylamine,45.08,-4.29,kCal/mol,DGS
+CC,ethane,30.07,1.83,kCal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kCal/mol,DGS
+OCC,ethanol,46.07,-5.01,kCal/mol,DGS
+C=C,ethene,28.05,1.27,kCal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kCal/mol,DGS
+O(CC)C=O,ethyl formate,74.08,-2.65,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kCal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kCal/mol,DGS
+C#C,ethyne,26.04,-0.01,kCal/mol,DGS
+O=CCCCCCC,heptanal,114.19,-2.67,kCal/mol,DGS
+CCCCCCC,heptane,100.2,2.62,kCal/mol,DGS
+O=CCCCCC,hexanal,100.16,-2.81,kCal/mol,DGS
+CCCCCC,hexane,86.18,2.49,kCal/mol,DGS
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kCal/mol,DGS
+C,methane,16.04,2.0,kCal/mol,DGS
+OC,methanol,32.04,-5.11,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.92,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.32,kCal/mol,DGS
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.83,kCal/mol,DGS
+O(C=O)C,methyl formate,60.05,-2.78,kCal/mol,DGS
+O(C(=O)CCCCC)C,methyl hexanoate,130.19,-2.49,kCal/mol,DGS
+O(C(=O)CCCCCCC)C,methyl octanoate,158.24,-2.04,kCal/mol,DGS
+COC(=O)CCCC,methyl pentanoate,116.16,-2.57,kCal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kCal/mol,DGS
+NC,methylamine,31.06,-4.56,kCal/mol,DGS
+C1CCCCC1C,methylcyclohexane,98.19,1.71,kCal/mol,DGS
+C1CCCC1C,methylcyclopentane,84.16,1.6,kCal/mol,DGS
+O1CCNCC1,morpholine,87.12,-7.17,kCal/mol,DGS
+O=C(N(C)C)C,"N,N-dimethylacetamide",87.12,-8.55,kCal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kCal/mol,DGS
+O=[N+]([O-])c1ccccc1,nitrobenzene,123.11,-4.17,kCal/mol,DGS
+N(=O)(=O)CC,nitroethane,75.07,-3.76,kCal/mol,DGS
+O=C(NC)C,N-methylacetamide,73.1,-10.08,kCal/mol,DGS
+O=CCCCCCCCC,nonanal,142.24,-2.08,kCal/mol,DGS
+O=CCCCCCCC,octanal,128.22,-2.29,kCal/mol,DGS
+CCCCCCCC,octane,114.23,2.89,kCal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.03,kCal/mol,DGS
+CCCCC,pentane,72.15,2.33,kCal/mol,DGS
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kCal/mol,DGS
+C(=O)(C)OCCCCC,pentyl acetate,130.19,-2.45,kCal/mol,DGS
+NCCCCC,pentylamine,87.17,-4.1,kCal/mol,DGS
+c12c3c(ccc1cccc2)cccc3,phenanthrene,178.23,-3.95,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.62,kCal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.11,kCal/mol,DGS
+O=CCC,propanal,58.08,-3.44,kCal/mol,DGS
+CCC,propane,44.1,1.96,kCal/mol,DGS
+N#CCC,propanenitrile,55.08,-3.9,kCal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.47,kCal/mol,DGS
+C=CC,Propene,42.08,1.27,kCal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.86,kCal/mol,DGS
+NCCC,propylamine,59.11,-4.39,kCal/mol,DGS
+C#CC,propyne,40.06,-0.31,kCal/mol,DGS
+c12c3c4ccc1cccc2ccc3ccc4,pyrene,202.26,-4.57,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+N1CCCC1,pyrrolidine,71.12,-5.48,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.89,kCal/mol,DGS
+ClC(Cl)Cl,trichloromethane,119.38,-1.07,kCal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.23,kCal/mol,DGS
+O,water,18.01,-6.31,kCal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.1,-7.3,kCal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.1,-9.9,kCal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.1,-9.0,kCal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.1,-10.1,kCal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide,73.1,-7.8,kCal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide,73.1,-8.7,kCal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide,73.1,-8.7,kCal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide,73.1,-10.1,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-3.8,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.1,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.4,kCal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.8,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.9,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.6,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-5.1,kCal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.9,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-6.5,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-6.6,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-7.3,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-7.7,kCal/mol,DGS
+O=CC,acetaldehyde,44.05,-6.7,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-10.3,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.8,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-11.0,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-11.9,kCal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.7,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-4.3,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-4.2,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-4.5,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.6,kCal/mol,DGS
+O=C(C)C,acetone,58.08,-3.8,kCal/mol,DGS
+N#CC,Acetonitrile,41.05,-4.3,kCal/mol,DGS
+N#CC,Acetonitrile,41.05,-4.5,kCal/mol,DGS
+N#CC,Acetonitrile,41.05,-5.0,kCal/mol,DGS
+N#CC,Acetonitrile,41.05,-3.9,kCal/mol,DGS
+N,Ammonia,17.03,-4.3,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-1.0,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-1.1,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.8,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-2.9,kCal/mol,DGS
+c1ccccc1,benzene,78.11,-0.8,kCal/mol,DGS
+CNC,dimethylamine,45.08,-4.3,kCal/mol,DGS
+CC,ethane,30.07,1.2,kCal/mol,DGS
+CC,ethane,30.07,1.3,kCal/mol,DGS
+CC,ethane,30.07,2.5,kCal/mol,DGS
+CC,ethane,30.07,1.9,kCal/mol,DGS
+OCC,ethanol,46.07,-4.9,kCal/mol,DGS
+OCC,ethanol,46.07,-4.8,kCal/mol,DGS
+OCC,ethanol,46.07,-4.5,kCal/mol,DGS
+OCC,ethanol,46.07,-5.0,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.7,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.2,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.7,kCal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kCal/mol,DGS
+C,methane,16.04,2.0,kCal/mol,DGS
+C,methane,16.04,2.1,kCal/mol,DGS
+C,methane,16.04,2.0,kCal/mol,DGS
+OC,methanol,32.04,-5.4,kCal/mol,DGS
+OC,methanol,32.04,-5.4,kCal/mol,DGS
+OC,methanol,32.04,-5.2,kCal/mol,DGS
+OC,methanol,32.04,-4.4,kCal/mol,DGS
+OC,methanol,32.04,-5.1,kCal/mol,DGS
+COC,methoxymethane,46.07,-2.4,kCal/mol,DGS
+COC,methoxymethane,46.07,-2.2,kCal/mol,DGS
+COC,methoxymethane,46.07,-2.6,kCal/mol,DGS
+COC,methoxymethane,46.07,-1.9,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-4.0,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.9,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-4.6,kCal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.3,kCal/mol,DGS
+NC,methylamine,31.06,-5.8,kCal/mol,DGS
+NC,methylamine,31.06,-5.1,kCal/mol,DGS
+NC,methylamine,31.06,-4.3,kCal/mol,DGS
+NC,methylamine,31.06,-6.5,kCal/mol,DGS
+NC,methylamine,31.06,-4.6,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.4,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-5.9,kCal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-5.0,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.9,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-5.1,kCal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.8,kCal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.8,kCal/mol,DGS
+N(C)(C)C,trimethylamine,59.11,-3.2,kCal/mol,DGS
+O,water,18.01,-9.5,kCal/mol,DGS
+O,water,18.01,-8.6,kCal/mol,DGS
+O,water,18.01,-7.3,kCal/mol,DGS
+O,water,18.01,-6.3,kCal/mol,DGS
+BrC,bromomethane,94.94,0.950796,kcal/mol,DGT
+ClC,chloromethane,50.49,1.1729195,kcal/mol,DGT
+FC,fluoromethane,34.03,1.540248,kcal/mol,DGT
+IC,iodomethane,141.94,0.8532375,kcal/mol,DGT
+C(F)(F)(F)c1c(=O)[nH]c(=O)[nH]c1,5-(trifluoromethyl)uracil,178.079,-46.83,kJ/mol,DGS
+Brc1c(=O)[nH]c(=O)[nH]c1,5-bromouracil,188.984,-59.64,kJ/mol,DGS
+Clc1c(=O)[nH]c(=O)[nH]c1,5-chlorouracil,144.525,-56.9,kJ/mol,DGS
+Fc1c(=O)[nH]c(=O)[nH]c1,5-fluorouracil,130.08,-54.56,kJ/mol,DGS
+Ic1c(=O)[nH]c(=O)[nH]c1,5-iodouracil,235.978,-60.95,kJ/mol,DGS
+Clc1[nH]c(=O)[nH]c(=O)c1,6-chlorouracil,144.525,-49.0,kJ/mol,DGS
+O=C1NC(=O)NC=C1,uracil,112.09,-52.65,kJ/mol,DGS
+C(=O)(C)OCC(C)C,2-methyl-1-propyl acetate,116.162,-2.37,kcal/mol,DGS
+C(=O)OCC(C)CC,2-methylbutyl forMate,116.162,-2.13,kcal/mol,DGS
+C(=O)OCC(C)C,2-methylpropyl forMate,102.135,-2.21,kcal/mol,DGS
+O(C(C)C)C(=O)C,2-propyl acetate,102.135,-2.64,kcal/mol,DGS
+C(=O)OC(C)C,2-propyl forMate,88.11,-2.02,kcal/mol,DGS
+O(C(=O)C)CCCC,butyl acetate,116.16,-2.55,kcal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.09,kcal/mol,DGS
+O(CC)C=O,ethyl formate,74.08,-2.64,kcal/mol,DGS
+O(C(=O)CC)CC,ethyl propanoate,102.13,-2.8,kcal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.31,kcal/mol,DGS
+O(C(=O)CCC)C,Methyl butanoate,102.13,-2.83,kcal/mol,DGS
+O(C=O)C,methyl formate,60.05,-2.78,kcal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.93,kcal/mol,DGS
+O(C(=O)C)CCC,propyl acetate,102.13,-2.85,kcal/mol,DGS
+O(CCC)C=O,propyl formate,88.11,-2.48,kcal/mol,DGS
+O(C(=O)CC)CCC,propyl propanoate,116.162,-2.45,kcal/mol,DGS
+NC,methylamine,31.06,-4.007,kCal/mol,DGS
+O=C(NC)C,N-methylacetamide,73.1,-9.507,kCal/mol,DGS
+O=C(N1CCCC1)C,N-acetylpyrrolidine,113.159,-9.77,kcal/mol,DGS
+C(CCC)NC(=O)C,N-butylacetamide,115.18,-9.28,kcal/mol,DGS
+CNC(=O)C,(E)-N-methylacetamide,73.097,-10.08,kcal/mol,DGS
+[O-]\C(=[NH+]/C)\C,(Z)-N-methylacetamide ,73.097,-10.1,kcal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.8,kcal/mol,DGS
+COCCOC,"1,2-dimethoxyethane",90.12,-4.8,kcal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,DGS
+c1cccc(C)c1C,"1,2-dimethylbenzene",106.17,-0.9,kcal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+Cc1ccc(cc1)C,"1,4-dimethylbenzene",106.17,-0.8,kcal/mol,DGS
+OCCCC,1-butanol,74.12,-4.72,kcal/mol,DGS
+OCCCC,1-butanol,74.12,-3.2,kcal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.3,kcal/mol,DGS
+C#CCCCC,1-hexyne,82.15,0.3,kcal/mol,DGS
+Cn1c(=O)nc(cc1)N,1-methylcytosine ,125.135,-18.4,kcal/mol,DGS
+Cn1c(=O)[nH]c(=O)c(c1)C,1-methylthymine ,138.13,-12.4,kcal/mol,DGS
+Cn1c(=O)[nH]c(=O)cc1,1-methyluracil ,126.12,-14.0,kcal/mol,DGS
+ OCCCCCCCC ,1-octanol ,130.23,-4.09,kcal/mol,DGS
+C=CCCC,1-pentene,70.14,1.66,kcal/mol,DGS
+C=CCCC,1-Pentene ,70.135,1.66,kcal/mol,DGS
+C#CCCC,1-pentyne,68.12,0.0,kcal/mol,DGS
+C#CCCC,1-pentyne,68.12,0.0,kcal/mol,DGS
+OCCC,1-propanol,60.1,-3.44,kcal/mol,DGS
+CC(C)(C)C,"2,2-dimethylpropane",72.151,2.5,kcal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kcal/mol,DGS
+O=C(CC)C,2-butanone,72.11,-3.64,kcal/mol,DGS
+OC(C)(C)C,2-methyl-2-propanol,74.124,-4.58,kcal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.28,kcal/mol,DGS
+CC(C)C,2-methylpropane,58.12,2.28,kcal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.108,2.3,kcal/mol,DGS
+C(C)(C)=C,2-methylpropene,56.108,2.3,kcal/mol,DGS
+OC(C)C,2-propanol,60.1,-4.8,kcal/mol,DGS
+[nH]1cc(c2c1cccc2)C,3-methylindole ,131.18,-5.91,kcal/mol,DGS
+[nH]1cc(c2c1cccc2)C,3-methylindole ,131.18,-5.91,kcal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.3,kcal/mol,DGS
+OC(CC)CC,3-pentanol,88.15,-4.3,kcal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,DGS
+O=C(CC)CC,3-pentanone,86.13,-3.41,kcal/mol,DGS
+Cc1nc[nH]c1,4-methyl-1H-imidazole,82.11,-10.25,kcal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.13,kcal/mol,DGS
+Oc1ccc(cc1)C,4-methylphenol,108.14,-6.13,kcal/mol,DGS
+n1ccc(cc1)C,4-methylpyridine,93.13,-4.9,kcal/mol,DGS
+Cn1c2ncnc(c2nc1)N,9-methyladenine,149.16,-13.6,kcal/mol,DGS
+CN1c2nc([nH]c(=O)c2NC1)N,9-methylguanine ,167.178,-22.4,kcal/mol,DGS
+O=C(N)C,acetamide,59.07,-9.71,kcal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,DGS
+OC(=O)C,acetic acid,60.05,-6.7,kcal/mol,DGS
+O=C(C)C,acetone,58.08,-3.9,kcal/mol,DGS
+O=C(C)C,acetone,58.08,-3.9,kcal/mol,DGS
+N#CC,acetonitrile,41.05,-3.9,kcal/mol,DGS
+N#CC,acetonitrile,41.05,-3.9,kcal/mol,DGS
+N,Ammonia,17.03,-4.29,kcal/mol,DGS
+N,Ammonia ,17.03,-4.29,kcal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.49,kcal/mol,DGS
+Nc1ccccc1,aniline,93.13,-5.49,kcal/mol,DGS
+c12c(cc3c(c1)cccc3)cccc2,Anthracene,178.23,-4.23,kcal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kcal/mol,DGS
+c1(ccccc1)C=O,benzaldehyde,106.12,-4.02,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-0.9,kcal/mol,DGS
+c1ccccc1,benzene,78.11,-0.9,kcal/mol,DGS
+Sc1ccccc1,Benzenethiol ,110.18,-2.55,kcal/mol,DGS
+O=CCCC,butanal,72.11,-3.2,kcal/mol,DGS
+CCCC,butane,58.12,2.08,kcal/mol,DGS
+CCCC,butane,58.12,2.15,kcal/mol,DGS
+CCCC,butane,58.12,2.08,kcal/mol,DGS
+CCCC,butane,58.12,2.15,kcal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kcal/mol,DGS
+OC(=O)CCC,Butanoic acid,88.11,-6.36,kcal/mol,DGS
+NCCCC,butylamine,73.14,-4.29,kcal/mol,DGS
+NCCCC,butylamine,73.14,-4.29,kcal/mol,DGS
+C1CCCCC1,Cyclohexane ,84.16,1.23,kcal/mol,DGS
+C1CCCCC1,Cyclohexane ,84.16,1.23,kcal/mol,DGS
+C1CCCC1,Cyclopentane ,70.14,1.2,kcal/mol,DGS
+C1CCCC1,Cyclopentane ,70.14,1.2,kcal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.54,kcal/mol,DGS
+O=C1CCCC1,cyclopentanone,84.12,-4.54,kcal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.56,kcal/mol,DGS
+C1CC=CC1,cyclopentene,68.12,0.56,kcal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.63,kcal/mol,DGS
+O(CC)CC,diethyl ether,74.12,-1.63,kcal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.4,kcal/mol,DGS
+S(CC)CC,diethyl sulfide,90.19,-1.4,kcal/mol,DGS
+N(CC)CC,diethylamine,73.14,-4.1,kcal/mol,DGS
+N(CC)CC,Diethylamine,73.14,-4.1,kcal/mol,DGS
+CSSC,dimethyl disulfide,94.2,-1.83,kcal/mol,DGS
+CNC,dimethylamine,45.08,-4.3,kcal/mol,DGS
+CNC,dimethylamine,45.08,-4.3,kcal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kcal/mol,DGS
+SCC,ethanethiol,62.14,-1.3,kcal/mol,DGS
+OCC,ethanol,46.07,-5.01,kcal/mol,DGS
+OCC,ethanol,46.07,-3.5,kcal/mol,DGS
+OCC,ethanol,46.07,-5.01,kcal/mol,DGS
+OCC,ethanol,46.07,-3.5,kcal/mol,DGS
+C=C,ethene,28.05,1.27,kcal/mol,DGS
+C=C,ethene,28.05,1.27,kcal/mol,DGS
+O(C(=O)C)CC,ethyl acetate,88.11,-3.1,kcal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kcal/mol,DGS
+NCC,ethylamine,45.08,-4.5,kcal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kcal/mol,DGS
+c1ccccc1CC,ethylbenzene,106.17,-0.8,kcal/mol,DGS
+CCCCCCC,heptane,100.205,2.62,kcal/mol,DGS
+CCCCCCC,heptane,100.2,2.62,kcal/mol,DGS
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kcal/mol,DGS
+OC(=O)CCCCC,hexanoic acid,116.16,-6.21,kcal/mol,DGS
+S,hydrogen sulfide,34.08,-0.7,kcal/mol,DGS
+S,hydrogen sulfide,34.08,-0.7,kcal/mol,DGS
+C,Methane,16.04,1.93,kcal/mol,DGS
+C,Methane ,16.04,1.93,kcal/mol,DGS
+SC,methanethiol,48.11,-1.24,kcal/mol,DGS
+SC,methanethiol,48.11,-1.24,kcal/mol,DGS
+OC,methanol,32.04,-5.11,kcal/mol,DGS
+OC,methanol,32.04,-5.11,kcal/mol,DGS
+COC,methoxymethane,46.07,-1.92,kcal/mol,DGS
+COC,methoxymethane,46.07,-1.92,kcal/mol,DGS
+O(C(=O)C)C,methyl acetate,74.08,-3.3,kcal/mol,DGS
+O(C(=O)CC)C,Methyl propanoate,88.11,-2.9,kcal/mol,DGS
+NC,methylamine,31.06,-4.5,kcal/mol,DGS
+NC,methylamine,31.06,-4.5,kcal/mol,DGS
+O1CCNCC1,Morpholine ,87.12,-7.17,kcal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kcal/mol,DGS
+c12c(cccc1)cccc2,naphthalene,128.17,-2.39,kcal/mol,DGS
+N(CCC)C(N)=N,N-propylguanidine,101.15,-10.91,kcal/mol,DGS
+N(CCC)C(N)=N,N-propylguanidine,101.15,-10.91,kcal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.03,kcal/mol,DGS
+O=CCCCC,pentanal,86.13,-3.03,kcal/mol,DGS
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kcal/mol,DGS
+OC(=O)CCCC,pentanoic acid,102.13,-6.16,kcal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kcal/mol,DGS
+Oc1ccccc1,phenol,94.11,-6.6,kcal/mol,DGS
+N1CCNCC1,piperazine,86.14,-7.4,kcal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.1,kcal/mol,DGS
+N1CCCCC1,piperidine,85.15,-5.1,kcal/mol,DGS
+O=C(N)CC,propanamide,73.1,-9.41,kcal/mol,DGS
+CCC,propane,44.1,1.98,kcal/mol,DGS
+CCC,propane,44.1,1.98,kcal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.47,kcal/mol,DGS
+OC(=O)CC,propanoic acid,74.08,-6.47,kcal/mol,DGS
+C=CC,Propene,42.08,1.3,kcal/mol,DGS
+NCCC,propylamine,59.11,-4.4,kcal/mol,DGS
+NCCC,propylamine,59.11,-4.4,kcal/mol,DGS
+C#CC,propyne,40.06,-0.3,kcal/mol,DGS
+n1ccccc1,pyridine,79.1,-4.7,kcal/mol,DGS
+CSCC,thiomethoxyethane,76.163,-1.49,kcal/mol,DGS
+CSCC,thiomethoxyethane,76.163,-1.49,kcal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kcal/mol,DGS
+c1ccccc1C,toluene,92.14,-0.9,kcal/mol,DGS
+N(CC)(CC)CC,triethylamine,101.19,-3.04,kcal/mol,DGS

@@ -1,0 +1,12 @@
+,ਵੇਰਵਾ,Config ਡਿਫਾਲਟ,Optuna best,ਫ਼ਰਕ %
+g0,apolar zeroth-order,1.884,1.8842791231644282,0.01
+gs,apolar surface,0.0467,0.046698073586512054,-0.0
+gr,apolar ring,-3.643,-3.6429426011852524,0.0
+gpi1,pi term (sp),-1.602,-1.6022604035599135,-0.02
+gpi2,pi term (sp2),-1.174,-1.1740853831959548,-0.01
+gd,H-bond donor,-0.908,-0.9076664181509553,0.04
+ga,H-bond acceptor,-16.131,-16.13143317348325,-0.0
+expd,donor exponent,0.5,0.5041243951898653,0.82
+expa,acceptor exponent,0.34,0.3436880638589098,1.08
+gi,interaction,4.9996,4.999560447432514,-0.0
+f,gamma correction,0.514,0.5143359987215719,0.07
